@@ -45,7 +45,7 @@
     <icon src="" />
   </channel>
   <channel id="mastro.cartoonnetwork">
-    <display-name lang="馬來西亞">Cartoon Network HD</display-name>
+    <display-name lang="Malaysia">Cartoon Network HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609091749240561_71.png" />
   </channel>
   <channel id="mastro.citra">
@@ -353,7 +353,7 @@
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609090714567371_37.png" />
   </channel>
   <channel id="mastro.bloomberg">
-    <display-name lang="馬來西亞">Bloomberg TV HD</display-name>
+    <display-name lang="Malaysia">Bloomberg TV HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609102618373574_12.png" />
   </channel>
   <channel id="mastro.8tv">
@@ -389,7 +389,7 @@
     <icon src="" />
   </channel>
   <channel id="mastro.axn">
-    <display-name lang="馬來西亞">AXN HD</display-name>
+    <display-name lang="Malaysia">AXN HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609080814582790_35.png" />
   </channel>
   <channel id="mastro.hitsnow">
@@ -13867,6 +13867,166 @@
     <desc>Full coverage of the U21s match against Crystal Palace.</desc>
     <date>2026-11-30</date>
   </programme>
+  <programme channel="mastro.mutv" start="20261201010500 +0000" stop="20261201013000 +0000">
+    <title lang="zh">A Day in the Life</title>
+    <desc>Get to know our women's team captain Maya Le Tissier in the latest episode of A Day in the Life.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201013000 +0000" stop="20261201020000 +0000">
+    <title lang="zh">UEFA Champions League Highlights 26/27</title>
+    <desc>Highlights of the UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201020000 +0000" stop="20261201023000 +0000">
+    <title lang="zh">MUW 26/27</title>
+    <desc>Highlights of our Women's League Cup match against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201023000 +0000" stop="20261201030000 +0000">
+    <title lang="zh">UEFA Youth League Highlights</title>
+    <desc>Highlights of the U19s UEFA Youth League match against Sporting CP.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201030000 +0000" stop="20261201033000 +0000">
+    <title lang="zh">U18s Highlights 26/27</title>
+    <desc>Highlights of the U18s game against Leeds United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201033000 +0000" stop="20261201040000 +0000">
+    <title lang="zh">U21s Highlights 26/27</title>
+    <desc>Highlights of the U21s match against Crystal Palace.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201040000 +0000" stop="20261201054500 +0000">
+    <title lang="zh">UEFA Champions League 26/27</title>
+    <desc>Full coverage of our UEFA Champions League game against Roma.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201054500 +0000" stop="20261201060000 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>Watch our salute to creativity; a countdown of United's greatest assists in Premier League history.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201060000 +0000" stop="20261201080000 +0000">
+    <title lang="zh">PL Match: Aston Villa (H) 26/27</title>
+    <desc>Full coverage of our Premier League match against Aston Villa.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201080000 +0000" stop="20261201100000 +0000">
+    <title lang="zh">The Impossible Dream</title>
+    <desc>20 years on, Manchester United's 1998/99 season remains the greatest campaign in English football history. In this documentary, those involved reveal how the Reds achieved the impossible Treble.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201100000 +0000" stop="20261201120000 +0000">
+    <title lang="zh">UEFA Champions League 26/27</title>
+    <desc>Full coverage of our UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201120000 +0000" stop="20261201123000 +0000">
+    <title lang="zh">U18s Highlights 26/27</title>
+    <desc>Highlights of the U18s game against Leeds United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201123000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">U21s Highlights 26/27</title>
+    <desc>Highlights of the U21s match against Crystal Palace.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201130000 +0000" stop="20261201131500 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>We've trawled through the MUTV archives to present our greatest Premier League goals via the woodwork.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201131500 +0000" stop="20261201133000 +0000">
+    <title lang="zh">Live: Press Conference</title>
+    <desc>Live press conference ahead of our Premier League match against Newcastle United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201133000 +0000" stop="20261201134500 +0000">
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Newcastle United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201134500 +0000" stop="20261201140000 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>Watch our salute to creativity; a countdown of United's greatest assists in Premier League history.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201140000 +0000" stop="20261201160000 +0000">
+    <title lang="zh">PL Match: Brentford (H) 26/27</title>
+    <desc>Full coverage of our Premier League match against Brentford.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201160000 +0000" stop="20261201161500 +0000">
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Newcastle United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201161500 +0000" stop="20261201163000 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>We've trawled through the MUTV archives to present our greatest Premier League goals via the woodwork.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201163000 +0000" stop="20261201170000 +0000">
+    <title lang="zh">MUW 26/27</title>
+    <desc>Highlights of our Women's League Cup match against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201170000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">UEFA Champions League 26/27</title>
+    <desc>Full coverage of our UEFA Champions League game against Sporting CP.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201190000 +0000" stop="20261201193000 +0000">
+    <title lang="zh">UEFA Youth League Highlights</title>
+    <desc>Highlights of the U19s UEFA Youth League match against Sporting CP.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201193000 +0000" stop="20261201194500 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>Watch our salute to creativity; a countdown of United's greatest assists in Premier League history.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201194500 +0000" stop="20261201200000 +0000">
+    <title lang="zh">Press Conference</title>
+    <desc>Pre-match press conference ahead of our Premier League match against Newcastle United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201200000 +0000" stop="20261201220000 +0000">
+    <title lang="zh">PL Match: Brentford (H) 26/27</title>
+    <desc>Full coverage of our Premier League match against Brentford.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201220000 +0000" stop="20261201223000 +0000">
+    <title lang="zh">MUW 26/27</title>
+    <desc>Highlights of our Women's League Cup match against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201223000 +0000" stop="20261201224500 +0000">
+    <title lang="zh">Press Conference</title>
+    <desc>In full &amp; uncut: pre-match press conference, including the embargoed sections, ahead of our Premier League match against Newcastle United.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201224500 +0000" stop="20261201230000 +0000">
+    <title lang="zh">Top 20</title>
+    <desc>We've trawled through the MUTV archives to present our greatest Premier League goals via the woodwork.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201230000 +0000" stop="20261201233000 +0000">
+    <title lang="zh">PL: Newcastle v United 95/96</title>
+    <desc>United Archives 4/3/96. The Reds faced a crunch game in the title race as they sought to overhaul Newcastle, victory would close the gap to just one point with nine games to go.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261201233000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">PL: Newcastle v United 97/98</title>
+    <desc>United Archives 21/12/97. The Reds were sitting a point clear at the top of the table ahead of a Christmas cracker against second-placed Newcastle.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mutv" start="20261202000000 +0000" stop="20261203000000 +0000">
+    <title lang="zh">PL: Newcastle v United 98/99</title>
+    <desc>United Archives: Andy Cole scores a brace against his former club to maintain the Reds' advantage at the top of the table.</desc>
+    <date>2026-12-02</date>
+  </programme>
   <programme channel="mastro.lfctv" start="20261130000000 +0000" stop="20261130020000 +0000">
     <title lang="zh">Everton v Liverpool: The Match</title>
     <desc>All the action as Liverpool take on Everton.</desc>
@@ -13986,6 +14146,176 @@
     <title lang="zh">Liverpool U18 v Everton: Shortcut</title>
     <desc>The best of the action as Liverpool U18 take on Everton.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201000000 +0000" stop="20261201020000 +0000">
+    <title lang="zh">Everton v Liverpool: The Match</title>
+    <desc>All the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201020000 +0000" stop="20261201024500 +0000">
+    <title lang="zh">Press Box</title>
+    <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201024500 +0000" stop="20261201030000 +0000">
+    <title lang="zh">Goal Rush: Premier League Season So Far</title>
+    <desc>All the goals from Liverpool's Premier League season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201030000 +0000" stop="20261201033000 +0000">
+    <title lang="zh">The Premier League Review Show</title>
+    <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201033000 +0000" stop="20261201040000 +0000">
+    <title lang="zh">Goal Rush: U18 Season So Far</title>
+    <desc>All the goals from Liverpool U18's season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201040000 +0000" stop="20261201060000 +0000">
+    <title lang="zh">Everton v Liverpool: The Match</title>
+    <desc>All the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201060000 +0000" stop="20261201063000 +0000">
+    <title lang="zh">Premier League Heroes</title>
+    <desc>Quite simply a footballing phenomenon. How Luis Suarez arrived at Liverpool and took English football by storm.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201063000 +0000" stop="20261201071500 +0000">
+    <title lang="zh">Press Box</title>
+    <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201071500 +0000" stop="20261201073000 +0000">
+    <title lang="zh">Goal Rush: Premier League Season So Far</title>
+    <desc>All the goals from Liverpool's Premier League season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201073000 +0000" stop="20261201093000 +0000">
+    <title lang="zh">Everton v Liverpool: The Match</title>
+    <desc>All the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201093000 +0000" stop="20261201100000 +0000">
+    <title lang="zh">The Premier League Review Show</title>
+    <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201100000 +0000" stop="20261201120000 +0000">
+    <title lang="zh">Liverpool U18 v Everton: The Match</title>
+    <desc>All the action as Liverpool U18 take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201120000 +0000" stop="20261201140000 +0000">
+    <title lang="zh">Everton v Liverpool: The Match</title>
+    <desc>All the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201140000 +0000" stop="20261201143000 +0000">
+    <title lang="zh">The Premier League Review Show</title>
+    <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201143000 +0000" stop="20261201151500 +0000">
+    <title lang="zh">Press Box</title>
+    <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201151500 +0000" stop="20261201153000 +0000">
+    <title lang="zh">Liverpool U18 v Everton: Shortcut</title>
+    <desc>The best of the action as Liverpool U18 take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201153000 +0000" stop="20261201160000 +0000">
+    <title lang="zh">Kop 10: Sunderland</title>
+    <desc>Action from ten of the best Premier League wins over the Black Cats.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201160000 +0000" stop="20261201170000 +0000">
+    <title lang="zh">We are Liverpool: Rafa Benitez</title>
+    <desc>The man who masterminded the miracle of Istanbul discusses that night in 2005, his time at the club and taking charge at Goodison Park.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201170000 +0000" stop="20261201171500 +0000">
+    <title lang="zh">The Match</title>
+    <desc>The best of the action as Liverpool take on Manchester City.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201171500 +0000" stop="20261201173000 +0000">
+    <title lang="zh">Liverpool U18 v Everton: Shortcut</title>
+    <desc>The best of the action as Liverpool U18 take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201173000 +0000" stop="20261201174500 +0000">
+    <title lang="zh">Everton v Liverpool: Shortcut</title>
+    <desc>The best of the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201174500 +0000" stop="20261201180000 +0000">
+    <title lang="zh">Goal Rush: Premier League Season So Far</title>
+    <desc>All the goals from Liverpool's Premier League season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201180000 +0000" stop="20261201183000 +0000">
+    <title lang="zh">Goal Rush: U18 Season So Far</title>
+    <desc>All the goals from Liverpool U18's season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201183000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">The Premier League Review Show</title>
+    <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201190000 +0000" stop="20261201194500 +0000">
+    <title lang="zh">Press Box</title>
+    <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201194500 +0000" stop="20261201200000 +0000">
+    <title lang="zh">The Match</title>
+    <desc>The best of the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201200000 +0000" stop="20261201201500 +0000">
+    <title lang="zh">Goal Rush: U21 Season so Far</title>
+    <desc>All the goals from Liverpool U21s season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201201500 +0000" stop="20261201203000 +0000">
+    <title lang="zh">Liverpool U21 v Birmingham: Shortcut</title>
+    <desc>The best of the action as Liverpool U21 take on Birmingham.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201203000 +0000" stop="20261201204500 +0000">
+    <title lang="zh">Liverpool U18 v Everton: Shortcut</title>
+    <desc>The best of the action as Liverpool U18 take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201204500 +0000" stop="20261201210000 +0000">
+    <title lang="zh">Press Conference</title>
+    <desc>Coverage of Andoni Iraola's press conference ahead of Liverpool's match against Sunderland.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201210000 +0000" stop="20261201230000 +0000">
+    <title lang="zh">Everton v Liverpool: The Match</title>
+    <desc>All the action as Liverpool take on Everton.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201230000 +0000" stop="20261201234500 +0000">
+    <title lang="zh">Press Box</title>
+    <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261201234500 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Goal Rush: Premier League Season So Far</title>
+    <desc>All the goals from Liverpool's Premier League season so far.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261202000000 +0000" stop="20261203000000 +0000">
+    <title lang="zh">The Premier League Review Show</title>
+    <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Everton.</desc>
+    <date>2026-12-02</date>
   </programme>
   <programme channel="mastro.beinsports3" start="20261130001000 +0000" stop="20261130020000 +0000">
     <title lang="zh">(D) TotalEnergies CAF Champions League : Al Hilal Club Vs Horoya</title>
@@ -15397,10 +15727,155 @@
     <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261130160000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.ten1" start="20261130160000 +0000" stop="20261130163000 +0000">
     <title lang="zh">1st Test: New Zealand vs India; Test Cricket</title>
     <desc>The national cricket teams of New Zealand and India compete against each other for victory in the first Test match.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130163000 +0000" stop="20261130170000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130170000 +0000" stop="20261130180000 +0000">
+    <title lang="zh">2026: Final: Sri Lanka A vs. Pakistan A; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130180000 +0000" stop="20261130183000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130183000 +0000" stop="20261130190000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130190000 +0000" stop="20261130193000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130193000 +0000" stop="20261130200000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130200000 +0000" stop="20261130210000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130210000 +0000" stop="20261130213000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130213000 +0000" stop="20261130220000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130220000 +0000" stop="20261130223000 +0000">
+    <title lang="zh">Live - 2nd Test, Day 1: New Zealand vs. India; Test Cricket</title>
+    <desc>Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261130223000 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Live - 2nd Test, Day 1: New Zealand vs. India; Test Cricket</title>
+    <desc>Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201000000 +0000" stop="20261201003000 +0000">
+    <title lang="zh">Live - Extraaa Innings</title>
+    <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201003000 +0000" stop="20261201024500 +0000">
+    <title lang="zh">Live - 2nd Test, Day 1: New Zealand vs. India; Test Cricket</title>
+    <desc>Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201024500 +0000" stop="20261201030000 +0000">
+    <title lang="zh">Live - Extraaa Innings</title>
+    <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201030000 +0000" stop="20261201053000 +0000">
+    <title lang="zh">Live - 2nd Test, Day 1: New Zealand vs. India; Test Cricket</title>
+    <desc>Professional players from two cricket teams compete against each other to emerge victorious in a Test match to win the title.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201053000 +0000" stop="20261201063000 +0000">
+    <title lang="zh">Live - Extraaa Innings</title>
+    <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201063000 +0000" stop="20261201070000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201070000 +0000" stop="20261201073000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201073000 +0000" stop="20261201080000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201080000 +0000" stop="20261201090000 +0000">
+    <title lang="zh">2026: India vs United Emirates Arab; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201090000 +0000" stop="20261201100000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201100000 +0000" stop="20261201103000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201103000 +0000" stop="20261201110000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201110000 +0000" stop="20261201113000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201113000 +0000" stop="20261201120000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201120000 +0000" stop="20261201123000 +0000">
+    <title lang="zh">2nd Test, New Zealand vs India; Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201123000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201130000 +0000" stop="20261201150000 +0000">
+    <title lang="zh">Live - Prime Volleyball League</title>
+    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261201150000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Live - Prime Volleyball League</title>
+    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.usanetwork" start="20261130000000 +0000" stop="20261130010000 +0000">
     <title lang="zh">Law &amp; Order: Special Victims Unit</title>
@@ -28817,9 +29292,49 @@
     <desc>A drama series that tells the story of Davina, a conglomerate's daughter who falls into poverty after being betrayed. She is forced to pretend to be in a relationship with Sena, a ketoprak street vendor. This fake relationship, meant to protect her reputation, becomes complicated when Sena is actually an undercover intelligence agent on a mission tied to his past—further intensified by conflicts i</desc>
     <date>2026-12-01</date>
   </programme>
-  <programme channel="mastro.dramachannel" start="20261201143000 +0000" stop="20261202000000 +0000">
+  <programme channel="mastro.dramachannel" start="20261201143000 +0000" stop="20261201153000 +0000">
     <title lang="zh">TERLANJUR MENCINTAIMU 70</title>
     <desc>It tells the story of Arumi, a resilient traveling barista whose life falls apart after being betrayed by her own husband, Rendi. He only married her to have a child while secretly hiding his legal marriage to Laura.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201153000 +0000" stop="20261201163000 +0000">
+    <title lang="zh">CINTA ALESHA 46</title>
+    <desc>It tells the heartbreaking story of a young girl named Alesha (Makayla Rose). She never received love and affection from her biological mother, Rani (Masayu Anastasia), who had entrusted her to her grandmother, Masitoh, because Alesha was born out of wedlock. When Alesha and her grandmother came to Jakarta, they were instead treated as domestic servants.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201163000 +0000" stop="20261201173000 +0000">
+    <title lang="zh">TERNYATA INI CINTA 46</title>
+    <desc>The story follows Luna, a teenager whose life changes drastically after her father dies in a car accident on her 17th birthday. Wanting to feel closer to her late father, Luna enters the world of illegal street racing under a secret identity. There, she competes against Marco, but their rivalry gradually turns into romance. The conflict becomes more complicated when Luna discovers that she is adop</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201173000 +0000" stop="20261201183000 +0000">
+    <title lang="zh">SETULUS HATI 147</title>
+    <desc>This story follows the love story of a pilot and a flight attendant, Alvino and Rossa. Both feel fortunate to have found each other, and their marriage always appears perfect. Their married life is harmonious and filled with love. Alvino's romantic nature, always treating Rossa like a queen, makes her feel cherished and adored. However, their marriage is not as smooth as it seems. The presence of </desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201183000 +0000" stop="20261201200000 +0000">
+    <title lang="zh">CINTA BERAKHIR BAHAGIA 227</title>
+    <desc>Adisty, a beautiful young woman who serves as the backbone of her family, nearly becomes a sex worker to pay off her family's debts. However, fate brings her together with Pasha, a respectable man from a wealthy family. Unbeknownst to them, they were actually switched at birth. What will happen to Adisty and Pasha's lives?</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201200000 +0000" stop="20261201213000 +0000">
+    <title lang="zh">CAHAYA TERINDAH EPS 208</title>
+    <desc>A drama series that tells the story of Indah (Ranty Maria) and her struggle to find her biological family after discovering that she was adopted. She runs away to Jakarta from her adoptive father (Jamal), who intends to sell her, and ends up working for the Hendardi family, where she faces romantic conflicts and emotional mysteries from her past.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201213000 +0000" stop="20261201223000 +0000">
+    <title lang="zh">TERLANJUR MENCINTAIMU 70</title>
+    <desc>It tells the story of Arumi, a resilient traveling barista whose life falls apart after being betrayed by her own husband, Rendi. He only married her to have a child while secretly hiding his legal marriage to Laura.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201223000 +0000" stop="20261201233000 +0000">
+    <title lang="zh">TERIKAT JANJI EPS 160</title>
+    <desc>A drama series that tells the story of Davina, a conglomerate's daughter who falls into poverty after being betrayed. She is forced to pretend to be in a relationship with Sena, a ketoprak street vendor. This fake relationship, meant to protect her reputation, becomes complicated when Sena is actually an undercover intelligence agent on a mission tied to his past—further intensified by conflicts i</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.dramachannel" start="20261201233000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">CINTA ALESHA 46</title>
+    <desc>It tells the heartbreaking story of a young girl named Alesha (Makayla Rose). She never received love and affection from her biological mother, Rani (Masayu Anastasia), who had entrusted her to her grandmother, Masitoh, because Alesha was born out of wedlock. When Alesha and her grandmother came to Jakarta, they were instead treated as domestic servants.</desc>
     <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.awani" start="20261130003000 +0000" stop="20261130010000 +0000">
@@ -38657,10 +39172,85 @@
     <desc>Struggling to get his professional and personal life in order, Steve Jobs launches three iconic products which opened doors of possibilities for the world of technology.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.mnplus" start="20261130153000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.mnplus" start="20261130153000 +0000" stop="20261130173000 +0000">
     <title lang="zh">Long Shot</title>
     <desc>Fred Flarsky crosses paths with his childhood crush, who is now an influential person. Later, when she hires him as her speechwriter, they fall in love.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130173000 +0000" stop="20261130190500 +0000">
+    <title lang="zh">Stand Up Guys</title>
+    <desc>A geriatric gangster's release from prison leads to a reunion with his two partners in crime, one of whom has orders to kill him.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130190500 +0000" stop="20261130205700 +0000">
+    <title lang="zh">The Company You Keep</title>
+    <desc>Grant, a wanted man and a former member of the revolutionary militant group, the Weather Underground, goes on the run after a journalist reveals his identity.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130205700 +0000" stop="20261130224000 +0000">
+    <title lang="zh">Speed Kills</title>
+    <desc>Wealthy speedboat racer Ben Aronoff leads a secret life that lands him in trouble with both law enforcement and drug lords.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130224000 +0000" stop="20261130232700 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130232700 +0000" stop="20261130234100 +0000">
+    <title lang="zh">Mallika Sherawat; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130234100 +0000" stop="20261130235500 +0000">
+    <title lang="zh">Yashraj Mukhate; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261130235500 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Southpaw</title>
+    <desc>After a devastating accident shatters his world, a once-celebrated champion boxer spirals into a destructive abyss. Subsequently, he decides to fight for his daughter and revive his fading career.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201015500 +0000" stop="20261201034100 +0000">
+    <title lang="zh">The Family Fang</title>
+    <desc>After the police inform them about their parents' mysterious disappearance, two siblings embark on a mission to uncover the truth.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201034100 +0000" stop="20261201054600 +0000">
+    <title lang="zh">Julie &amp; Julia</title>
+    <desc>Julie Powell, a young blogger, is determined to emulate Julia Child's cooking techniques. Though separated by time, the two women share a common passion for food that intertwines their lives.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201054600 +0000" stop="20261201073300 +0000">
+    <title lang="zh">Eternal Sunshine of the Spotless Mind</title>
+    <desc>Joel Barish discovers that the love of his life, Clementine, has had him erased from her memory. To pay her back in the same coin, poor Joel undergoes an intricate medical procedure to do the same.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201073300 +0000" stop="20261201091600 +0000">
+    <title lang="zh">Boychoir</title>
+    <desc>A demanding choir master at an elite East Coast boarding school pushes a gifted but troubled orphan to fulfil his true potential.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201091600 +0000" stop="20261201115000 +0000">
+    <title lang="zh">Elvis</title>
+    <desc>Whilst on a mission to transform the mainstream rock and roll culture of the USA, singer Elvis Presley uses his fame to highlight racism within the country.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201115000 +0000" stop="20261201132000 +0000">
+    <title lang="zh">Lady Bird</title>
+    <desc>When her second year is about to end, an ambitious teenager strives to navigate through the challenges in her relationships while attempting to enroll into a reputed college and become famous.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201132000 +0000" stop="20261201153000 +0000">
+    <title lang="zh">Knives Out</title>
+    <desc>When a renowned novelist passes unexpectedly, a detective scrutinises the family, uncovering tangled relationships and hidden agendas.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Charlie Countryman</title>
+    <desc>Charlie's deceased mum's spirit sends him to Bucharest, where he fulfils a promise to a fellow passenger who dies mid-flight.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.moviesnow" start="20261130001200 +0000" stop="20261130015100 +0000">
     <title lang="zh">Maximum Conviction</title>
@@ -38702,10 +39292,85 @@
     <desc>When an advanced cyber weapon is on the verge of falling into the wrong hands, Ethan Hunt and his team must embark on a challenging mission to save the world from destruction.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.moviesnow" start="20261130151500 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.moviesnow" start="20261130151500 +0000" stop="20261130170400 +0000">
     <title lang="zh">Godzilla vs. Kong</title>
     <desc>King Kong is transported out of his containment zone after Godzilla resurfaces and creates mayhem. Humans need his help to reach Hollow Earth and find a way to subdue the king of the monsters.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261130170400 +0000" stop="20261130183600 +0000">
+    <title lang="zh">Superfast!</title>
+    <desc>Undercover agent Lucas White endeavours to join Vin Serento's gang of street racers. Together, they plan to steal a large amount of money from crime kingpin Juan Carlos.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261130183600 +0000" stop="20261130200400 +0000">
+    <title lang="zh">The Trials of Cate McCall</title>
+    <desc>Cate McCall, a lawyer and recovering alcoholic, takes on a big case to get reinstated to the bar and win back her daughter's custody. However, she soon uncovers secrets that put her life in danger.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261130200400 +0000" stop="20261130214000 +0000">
+    <title lang="zh">The Dyatlov Pass Incident</title>
+    <desc>Five students go to the location of the infamous Dyatlov pass incident to make a documentary, but things take a turn for the worse as the secret of what happened there is revealed.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261130214000 +0000" stop="20261130222700 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261130222700 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Sabotage</title>
+    <desc>John Wharton, the captain of an elite task force, raids a safe house owned by one of the most lethal drug cartels with his team. Though the mission is successful, death awaits them.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201000900 +0000" stop="20261201014700 +0000">
+    <title lang="zh">Recoil</title>
+    <desc>When his family is killed by a notorious gang, Ryan Varett, a former police officer, suits up to seek revenge against the perpetrators.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201014700 +0000" stop="20261201031400 +0000">
+    <title lang="zh">I Am Wrath</title>
+    <desc>After corrupt cops are unable to catch his wife's killers, Stanley, an unemployed man, teams up with an old friend to avenge her death.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201031400 +0000" stop="20261201045100 +0000">
+    <title lang="zh">Superfast!</title>
+    <desc>Undercover agent Lucas White endeavours to join Vin Serento's gang of street racers. Together, they plan to steal a large amount of money from crime kingpin Juan Carlos.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201045100 +0000" stop="20261201063600 +0000">
+    <title lang="zh">My Soul to Take</title>
+    <desc>On the night a serial killer dies, seven babies are born. Seventeen years later, as they die one by one, they race to discover if the killer's soul has returned.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201063600 +0000" stop="20261201081300 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry, a mischievous mouse, takes refuge in a fancy hotel that is set to host a wedding. In order to get rid of him, one of the event planners hires Jerry's feline rival, Tom.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201081300 +0000" stop="20261201101100 +0000">
+    <title lang="zh">Warcraft</title>
+    <desc>A few human survivors must team up with a group of dissenting Orcs to stop an Orc horde from invading their planet through a magic portal.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201101100 +0000" stop="20261201114500 +0000">
+    <title lang="zh">Despicable Me</title>
+    <desc>A supervillain's plan to steal the moon is upended by three young orphans.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201114500 +0000" stop="20261201131500 +0000">
+    <title lang="zh">Shrek Forever After</title>
+    <desc>Shrek is tired of his domesticated life and makes a deal with Rumpelstiltskin to live one day as a free ogre. But, this puts him in a dark alternate timeline where he never met his wife or friends.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201131500 +0000" stop="20261201151500 +0000">
+    <title lang="zh">The Mummy</title>
+    <desc>Rick and his group accidentally awaken a mummy during an archaeological excavation.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261201151500 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Aquaman</title>
+    <desc>Half-human, half-Atlantean Arthur is born with the ability to communicate with marine creatures. He goes on a quest to retrieve the legendary Trident of Atlan and protect the water world.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.mnx" start="20261130005500 +0000" stop="20261130023900 +0000">
     <title lang="zh">Kung Fu Yoga</title>
@@ -38747,10 +39412,80 @@
     <desc>When talented getaway driver Baby meets his dream girl, Debora, he chooses to leave his shady life behind. But when he is called in for one last heist with an unstable crew, things get dicey.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.mnx" start="20261130153000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.mnx" start="20261130153000 +0000" stop="20261130174700 +0000">
     <title lang="zh">The Karate Kid</title>
     <desc>Dre, a young boy, finds himself bullied by Cheng, a rebellious kung fu prodigy at his school. However, things change after he befriends Mr Han, a maintenance man, who happens to be a kung fu expert.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261130174700 +0000" stop="20261130193900 +0000">
+    <title lang="zh">American Made</title>
+    <desc>Barry Seal is a US pilot who smuggles drugs for the CIA in the 1980s. Later, his secret work gets revealed as part of the Iran-Contra scandal.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261130193900 +0000" stop="20261130211600 +0000">
+    <title lang="zh">The Transporter Refueled</title>
+    <desc>Frank Martin, a former mercenary, is hired by a woman and her accomplices to fulfil a contract. Soon, however, he must join forces with them to bring down a Russian crime lord.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261130211600 +0000" stop="20261130224000 +0000">
+    <title lang="zh">Fallen</title>
+    <desc>Detective John Hobbes witnesses the execution of a demonic serial killer, Edgar Reese. However, questions arise when the murders start again, eerily matching the modus operandi of Reese.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261130224000 +0000" stop="20261130233200 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261130233200 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Tactical Force</title>
+    <desc>After a botched mission, a SWAT team is sent to retrain in an abandoned hangar, where two rival mob factions wage war on them upon realising they lack ammunition.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201010600 +0000" stop="20261201030300 +0000">
+    <title lang="zh">Nightcrawler</title>
+    <desc>Louis Bloom, a petty thief, realises that he can make money by capturing photographs of crime scenes and starts resorting to extreme tactics to get them.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201030300 +0000" stop="20261201045700 +0000">
+    <title lang="zh">American Made</title>
+    <desc>Barry Seal is a US pilot who smuggles drugs for the CIA in the 1980s. Later, his secret work gets revealed as part of the Iran-Contra scandal.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201045700 +0000" stop="20261201063900 +0000">
+    <title lang="zh">Man of Tai Chi</title>
+    <desc>Tiger Chen, a young martial artist, has unparalleled Tai Chi skills which lands him in a highly lucrative underworld fight club.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201063900 +0000" stop="20261201082400 +0000">
+    <title lang="zh">Kung Fu Yoga</title>
+    <desc>An archeology expert joins an Indian professor to look for a lost treasure of India. However, things take a dangerous turn when they are ambushed in their quest.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201082400 +0000" stop="20261201102100 +0000">
+    <title lang="zh">Kong: Skull Island</title>
+    <desc>A crew that reaches Skull Island to map it, is attacked by a humongous ape. The survivors then regroup to find out more about the ape, the island's natives and underground monsters.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201102100 +0000" stop="20261201121000 +0000">
+    <title lang="zh">The Nun II</title>
+    <desc>In 1956 France, Sister Irene faces the terrifying demon Valak, racing against time to save a convent and the surrounding community from evil.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201121000 +0000" stop="20261201134200 +0000">
+    <title lang="zh">Shrek 2</title>
+    <desc>When Shrek and Fiona return from their honeymoon, they are invited by Fiona's parents to celebrate their union. However, trouble invades the paradise when Fiona's father tries to separate the couple.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201134200 +0000" stop="20261201153000 +0000">
+    <title lang="zh">The Mummy</title>
+    <desc>An ancient princess is awakened from her crypt beneath the desert, bringing with her malevolence grown over millennia and terrors that defy human comprehension.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Hellboy II: The Golden Army</title>
+    <desc>An underworld prince ignites a war against humanity to conquer Earth. Consequently, Hellboy and his squad must prevent him from unlocking a lethal army.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.romedynow" start="20261130001200 +0000" stop="20261130020800 +0000">
     <title lang="zh">Miss Congeniality 2: Armed and Fabulous</title>
@@ -38797,10 +39532,85 @@
     <desc>A widower tries to have a traditional Christmas with his four dysfunctional children.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.romedynow" start="20261130153000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.romedynow" start="20261130153000 +0000" stop="20261130172900 +0000">
     <title lang="zh">Bridesmaids</title>
     <desc>Annie, a woman down on her luck, agrees to be her best friend's maid of honour at her wedding. However, she soon gets into a heated rivalry with one of the bridesmaids.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130172900 +0000" stop="20261130191300 +0000">
+    <title lang="zh">Shall We Dance?</title>
+    <desc>John Clark, a lawyer, finds his marriage losing its spark. In an attempt to find a new passion for himself, he enrols in a dance studio where Paulina catches his eye.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130191300 +0000" stop="20261130203600 +0000">
+    <title lang="zh">Mune</title>
+    <desc>Necross, the former guardian of the sun, turns evil and steals it. Now, Mune, Glim and Sohone, three friends, must work together to retrieve it from him.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130203600 +0000" stop="20261130220500 +0000">
+    <title lang="zh">Carpool</title>
+    <desc>Daniel Miller has to take care of the carpool for his sons and the neighbourhood school children when his wife falls sick. However, in the course of the day, he finds himself a victim of a robbery.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130220500 +0000" stop="20261130221600 +0000">
+    <title lang="zh">Shaan; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130221600 +0000" stop="20261130230000 +0000">
+    <title lang="zh">Live - The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261130230000 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Mamma Mia! Here We Go Again</title>
+    <desc>A woman learns more about her mother's history on an island with her three possible fathers as she reopens the family hotel.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201005400 +0000" stop="20261201024100 +0000">
+    <title lang="zh">Miss You Already</title>
+    <desc>Milly and Jess find their lifelong friendship and lives turned upside down when Milly gets diagnosed with breast cancer while Jess is trying to start a family.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201024100 +0000" stop="20261201041900 +0000">
+    <title lang="zh">Pitch Perfect 3</title>
+    <desc>After winning the world championship, the Bellas find themselves split apart and looking for jobs. Seeing the chance to reunite for an overseas USO tour, they come together to make some awesome music.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201041900 +0000" stop="20261201055500 +0000">
+    <title lang="zh">The Croods: A New Age</title>
+    <desc>The Croods meet the Bettermans and work with them to fight off a species of monkeys.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201055500 +0000" stop="20261201075700 +0000">
+    <title lang="zh">Instant Family</title>
+    <desc>Pete and Ellie Wagner, a couple, decide to adopt three siblings Lizzie, Juan and Lita. But trouble knocks at their door when the children's troublesome birth mother is back in the frame.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201075700 +0000" stop="20261201095600 +0000">
+    <title lang="zh">New Year's Eve</title>
+    <desc>As the New Year approaches, the eve results in a distinct variety of couples and single people's journeys and stories intertwining.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201095600 +0000" stop="20261201115000 +0000">
+    <title lang="zh">It's Complicated</title>
+    <desc>Jane, a divorcee, runs into her ex-husband at their son's graduation ceremony. Since they are divorced and he has remarried, problems evolve when they start falling in love all over again.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201115000 +0000" stop="20261201134100 +0000">
+    <title lang="zh">Meet the Parents</title>
+    <desc>Greg Focker, a hapless American nurse, ends up like a hamster on a wheel of misadventures in a desperate attempt to win the favour of his girlfriend's parents.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201134100 +0000" stop="20261201153000 +0000">
+    <title lang="zh">What's Love Got to Do with It?</title>
+    <desc>Filmmaker Zoe Stevenson documents her Pakistani best friend's journey to an arranged marriage. Over time, the process begins to make her challenge her own attitudes towards relationships.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Sex and the City</title>
+    <desc>After Carrie and Big decide to get married, Big becomes nervous on their wedding day when Miranda, his lover's friend, tells him about the reality of marriage out of frustration.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.rockaction" start="20261130014500 +0000" stop="20261130035500 +0000">
     <title lang="zh">White House Down</title>
@@ -39202,10 +40012,55 @@
     <desc>Count Dracula is overjoyed to witness the birth of his grandson, Dennis. However, when Dennis shows no signs of being a vampire, Dracula tries to help him unlock his powers.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.sonypix" start="20261130153600 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.sonypix" start="20261130153600 +0000" stop="20261130173200 +0000">
     <title lang="zh">Spider-Man</title>
     <desc>Peter Parker's life changes when he is bitten by a genetically altered spider and gains superpowers. He uses his powers to help people and finds himself facing the Green Goblin, an evil maniac.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261130173200 +0000" stop="20261130192100 +0000">
+    <title lang="zh">Ghostbusters: Frozen Empire</title>
+    <desc>The Spengler family must join forces with the original Ghostbusters to stop an ancient evil force from refreezing the world, whilst protecting their iconic New York City firehouse headquarters.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261130192100 +0000" stop="20261130210100 +0000">
+    <title lang="zh">Welcome to the Jungle</title>
+    <desc>A group of co-workers embark on a team-building exercise on an uninhabited island. However, when their ex-marine guide is killed, they are left stranded and must struggle to survive.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261130210100 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Charlie's Angels</title>
+    <desc>Charlie, a wealthy mystery figure, tasks three capable and captivating women with the job of finding Eric Knox, a genius in software development and the leader of Knox Enterprises.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201003000 +0000" stop="20261201033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201033000 +0000" stop="20261201063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201063000 +0000" stop="20261201093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201093000 +0000" stop="20261201123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201123000 +0000" stop="20261201153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.starmovies" start="20261130010400 +0000" stop="20261130023100 +0000">
     <title lang="zh">Ooops! Noah Is Gone ...</title>
@@ -39252,10 +40107,60 @@
     <desc>When a team of terrorists threaten to destroy an airport and demand the release of the drug lord Ramon Esperanza, detective John McClane tries to stop them.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.starmovies" start="20261130153000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.starmovies" start="20261130153000 +0000" stop="20261130170000 +0000">
     <title lang="zh">Fantastic Four: Rise of the Silver Surfer</title>
     <desc>The Fantastic Four fight against all odds to defeat a powerful foe, Silver Surfer, and stop him from destroying Earth before it's too late.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261130170000 +0000" stop="20261130190000 +0000">
+    <title lang="zh">Speed 2: Cruise Control</title>
+    <desc>A romantic cruise trip between Annie and her police officer boyfriend turns wrong when a hacker takes control of a cruise liner's computer system. They must find a way to save everyone.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261130190000 +0000" stop="20261130202300 +0000">
+    <title lang="zh">Ghost Shark</title>
+    <desc>After a great white shark devours a fisherman's potential catch, he and his daughter kill it in retaliation. However, the shark returns as a ghost, seeking vengeance on the town of Smallport.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261130202300 +0000" stop="20261130223000 +0000">
+    <title lang="zh">Journey to the West: The Demons Strike Back</title>
+    <desc>Tang Sanzang, a monk and his three disciples strive to overcome multiple challenges and fight monsters during the course of their journey.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261130223000 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201003000 +0000" stop="20261201033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201033000 +0000" stop="20261201063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201063000 +0000" stop="20261201093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201093000 +0000" stop="20261201123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201123000 +0000" stop="20261201153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.prima" start="20261130000000 +0000" stop="20261130003000 +0000">
     <title lang="zh">Bas Stop! Ep01</title>
@@ -39932,10 +40837,60 @@
     <desc>A family vacation takes a detour when workaholic realtor Jim Evers stops to close a deal at a remote mansion. However, they soon realise the estate is haunted by a restless spirit.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="mastro.starmoviesselect" start="20261130153000 +0000" stop="20261201000000 +0000">
+  <programme channel="mastro.starmoviesselect" start="20261130153000 +0000" stop="20261130174400 +0000">
     <title lang="zh">Star Wars: The Empire Strikes Back</title>
     <desc>The Rebel Alliance, led by Princess Leia, battles the Galactic Empire whilst Luke Skywalker strives to master the Force and become a Jedi.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261130174400 +0000" stop="20261130192900 +0000">
+    <title lang="zh">A Knight's War</title>
+    <desc>A courageous knight embarks on a perilous mission to save a woman's soul. However, he is soon confronted with the unexpected and disturbing aftermath of her return.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261130192900 +0000" stop="20261130205600 +0000">
+    <title lang="zh">Guardians The Superheroes</title>
+    <desc>A secret team of superheroes created during the Cold War must step out of the shadows after decades in hiding to unite and stop a villainous scientist.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261130205600 +0000" stop="20261130222900 +0000">
+    <title lang="zh">George and the Dragon</title>
+    <desc>After witnessing extreme bloodshed, Knight George decides to forsake war and seek redemption. However, he is forced to get back to his old ways when he sets out to rescue King Edgar's daughter.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261130222900 +0000" stop="20261201000000 +0000">
+    <title lang="zh">Journey to the West: Conquering the Demons</title>
+    <desc>Tang Sanzang, a Buddhist, decides to free a fishing village of demons it is plagued by. He teams up with Miss Duan, a demon hunter, and begins to fall in love with her.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201003000 +0000" stop="20261201033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201033000 +0000" stop="20261201063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201063000 +0000" stop="20261201093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201093000 +0000" stop="20261201123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201123000 +0000" stop="20261201153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261201153000 +0000" stop="20261202000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-01</date>
   </programme>
   <programme channel="mastro.tvnmovies" start="20261130002000 +0000" stop="20261130023000 +0000">
     <title lang="zh">The Book of Fish</title>
