@@ -337,7 +337,7 @@
     <icon src="" />
   </channel>
   <channel id="mastro.bernama">
-    <display-name lang="馬來西亞">BERNAMA</display-name>
+    <display-name lang="Malaysia">BERNAMA</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609080936076627_89.png" />
   </channel>
   <channel id="mastro.abcaustralia">
@@ -417,7 +417,7 @@
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609081148669803_10.png" />
   </channel>
   <channel id="mastro.tvn">
-    <display-name lang="馬來西亞">tvN HD</display-name>
+    <display-name lang="Malaysia">tvN HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609081045631403_71.png" />
   </channel>
   <channel id="mastro.boo">
@@ -497,7 +497,7 @@
     <icon src="" />
   </channel>
   <channel id="mastro.tvnmovies">
-    <display-name lang="馬來西亞">tvN Movies HD</display-name>
+    <display-name lang="Malaysia">tvN Movies HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609081207676227_21.png" />
   </channel>
   <channel id="mastro.afn">
@@ -13967,6 +13967,11 @@
     <desc>Watch every goal by French maestro Anthony Martial since his arrival from Monaco in September 2015.</desc>
     <date>2026-12-05</date>
   </programme>
+  <programme channel="mastro.mutv" start="20261206000000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">Matchday Review</title>
+    <desc>Ronny Johnsen and Wes Brown join us to discuss our Premier League match against Coventry City, plus exclusive post-match interviews.</desc>
+    <date>2026-12-06</date>
+  </programme>
   <programme channel="mastro.lfctv" start="20261204013000 +0000" stop="20261204020000 +0000">
     <title lang="zh">The Premier League Review Show</title>
     <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Sunderland.</desc>
@@ -14231,6 +14236,11 @@
     <title lang="zh">When We Were Kings</title>
     <desc>Kop legends Kenny Dalglish and Graeme Souness are reunited at Anfield to reminisce about the their glory-laden playing careers and their part in Liverpool's most dominant spell of European success.</desc>
     <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261206000000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">Alisson: My Story</title>
+    <desc>In this LFC Originals exclusive, we visit the childhood home of Alisson Becker and discover the story of his first steps towards becoming one of the world's finest goalkeepers.</desc>
+    <date>2026-12-06</date>
   </programme>
   <programme channel="mastro.beinsports3" start="20261204005000 +0000" stop="20261204024000 +0000">
     <title lang="zh">UEL : Union Saint-Gilloise Vs Lech - MD5</title>
@@ -15737,10 +15747,145 @@
     <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261204150000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.ten1" start="20261204150000 +0000" stop="20261204173000 +0000">
     <title lang="zh">Live - Calicut Heroes vs. Chennai Blitz; Prime Volleyball League</title>
     <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204173000 +0000" stop="20261204180000 +0000">
+    <title lang="zh">2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="zh">5th ODI: New Zealand vs. India; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="zh">2nd ODI: New Zealand v India; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="zh">2025: Super Four: Pakistan vs. Sri Lanka; Asia Cup Highlights</title>
+    <desc>Highlights from the Super Four match between Pakistan and Sri Lanka in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204220000 +0000" stop="20261204223000 +0000">
+    <title lang="zh">2025: Super Four: India vs. Bangladesh; Asia Cup Highlights</title>
+    <desc>Highlights from the Super Four match between India and Bangladesh in the 2025 Asia Cup, where the two professional cricket teams compete against each other for victory.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204223000 +0000" stop="20261204233000 +0000">
+    <title lang="zh">2026: Semi-Final 1 - Sri Lanka A vs India A; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261204233000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">1st ODI: New Zealand vs. India; One-Day International Cricket</title>
+    <desc>Watch some of the most memorable moments of the first ODI match between New Zealand and India's cricket teams as they battle for victory.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205003000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">2026: Semi-Final 1 - Sri Lanka A vs India A; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205010000 +0000" stop="20261205013000 +0000">
+    <title lang="zh">New Zealand vs India 2026; Best Of The T20Is</title>
+    <desc>Top plays and exciting moments from T20 cricket matches played between national cricket teams from around the world.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205013000 +0000" stop="20261205020000 +0000">
+    <title lang="zh">New Zealand vs India 2026; Best of the ODIs</title>
+    <desc>A comprehensive compilation of some of the best One Day International matches played between the world's top cricket teams.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="zh">2nd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205030000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">New Zealand vs India 2026; Best of the ODIs</title>
+    <desc>A comprehensive compilation of some of the best One Day International matches played between the world's top cricket teams.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205033000 +0000" stop="20261205043000 +0000">
+    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205043000 +0000" stop="20261205053000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205053000 +0000" stop="20261205063000 +0000">
+    <title lang="zh">2nd ODI: New Zealand v India; One-Day International Cricket</title>
+    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205063000 +0000" stop="20261205070000 +0000">
+    <title lang="zh">Telugu Black Hawks vs. Kochi Blue Spikers; Prime Volleyball League Highlights</title>
+    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205070000 +0000" stop="20261205073000 +0000">
+    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205073000 +0000" stop="20261205083000 +0000">
+    <title lang="zh">2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>This is Sport - Cricket Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205083000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">2026: Final: Sri Lanka A vs. Pakistan A; Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>Highlights of Sri Lanka and Pakistan competing in the 2026 Asia Cup final match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205093000 +0000" stop="20261205103000 +0000">
+    <title lang="zh">2nd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205103000 +0000" stop="20261205113000 +0000">
+    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205113000 +0000" stop="20261205120000 +0000">
+    <title lang="zh">Strike Force; Lords Of England</title>
+    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205120000 +0000" stop="20261205123000 +0000">
+    <title lang="zh">2nd T20: New Zealand vs. India; T20 Cricket</title>
+    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205123000 +0000" stop="20261205130000 +0000">
+    <title lang="zh">Calicut Heroes vs. Chennai Blitz; Prime Volleyball League Highlights</title>
+    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205130000 +0000" stop="20261205150000 +0000">
+    <title lang="zh">Live - Delhi Toofans vs. Goa Guardians; Prime Volleyball League</title>
+    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.ten1" start="20261205150000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Live - Bengaluru Torpedoes vs. Mumbai Meteors; Prime Volleyball League</title>
+    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.usanetwork" start="20261204013000 +0000" stop="20261204043000 +0000">
     <title lang="zh">Fast X</title>
@@ -39027,10 +39172,95 @@
     <desc>Joel Barish discovers that the love of his life, Clementine, has had him erased from her memory. To pay her back in the same coin, poor Joel undergoes an intricate medical procedure to do the same.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.mnplus" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.mnplus" start="20261204153000 +0000" stop="20261204172000 +0000">
     <title lang="zh">Woman in Gold</title>
     <desc>Maria Altman, a Jewish refugee, along with her lawyer Randy Schoenberg, faces several difficulties while reclaiming the painting of her aunt, which was seized by the Nazis before World War II.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204172000 +0000" stop="20261204192000 +0000">
+    <title lang="zh">Inferno</title>
+    <desc>After waking up with amnesia in a hospital, Robert Langdon teams up with Sienna Brooks, one of his doctors, to protect the world from the evil plan of a scientist.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204192000 +0000" stop="20261204192100 +0000">
+    <title lang="zh">Stand Up Guys</title>
+    <desc>A geriatric gangster's release from prison leads to a reunion with his two partners in crime, one of whom has orders to kill him.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204192100 +0000" stop="20261204194000 +0000">
+    <title lang="zh">Stand Up Guys</title>
+    <desc>A geriatric gangster's release from prison leads to a reunion with his two partners in crime, one of whom has orders to kill him.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204194000 +0000" stop="20261204210600 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204210600 +0000" stop="20261204214000 +0000">
+    <title lang="zh">Stars!</title>
+    <desc>The host sheds light on various popular individuals from different walks of life and highlights their individual journeys to stardom.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204214000 +0000" stop="20261204221200 +0000">
+    <title lang="zh">DSC</title>
+    <desc>Talented directors provide an entertaining insight into the most intriguing stories and anecdotes concerning some of their best works.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204221200 +0000" stop="20261204222100 +0000">
+    <title lang="zh">Stars!</title>
+    <desc>The host sheds light on various popular individuals from different walks of life and highlights their individual journeys to stardom.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204222100 +0000" stop="20261204224600 +0000">
+    <title lang="zh">Hollywood on Set</title>
+    <desc>The key aspects of filmmaking are explored, with behind-the-scenes insights and intriguing interviews with prominent cast and crew members.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261204224600 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205002400 +0000" stop="20261205020900 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205020900 +0000" stop="20261205042600 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205042600 +0000" stop="20261205065800 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205065800 +0000" stop="20261205094300 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205094300 +0000" stop="20261205112000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205112000 +0000" stop="20261205132300 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205132300 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.moviesnow" start="20261204003500 +0000" stop="20261204022000 +0000">
     <title lang="zh">Sabotage</title>
@@ -39077,10 +39307,85 @@
     <desc>In a post-apocalyptic world, Regan and her family learn that the alien predators can be defeated using high-frequency audio. Soon, armed with this knowledge, they set out to look for other survivors.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.moviesnow" start="20261204151500 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.moviesnow" start="20261204151500 +0000" stop="20261204164900 +0000">
     <title lang="zh">Despicable Me</title>
     <desc>A supervillain's plan to steal the moon is upended by three young orphans.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204164900 +0000" stop="20261204182700 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry, a mischievous mouse, takes refuge in a fancy hotel that is set to host a wedding. In order to get rid of him, one of the event planners hires Jerry's feline rival, Tom.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204182700 +0000" stop="20261204194800 +0000">
+    <title lang="zh">I Am Wrath</title>
+    <desc>After corrupt cops are unable to catch his wife's killers, Stanley, an unemployed man, teams up with an old friend to avenge her death.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204194800 +0000" stop="20261204211100 +0000">
+    <title lang="zh">Hunt to Kill</title>
+    <desc>Jim Rhodes, a U.S. Border Patrol agent, stays with his rebellious daughter in the mountains of Montana. However, things go south when the father-daughter duo are kidnapped by a crew of gangsters.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204211100 +0000" stop="20261204212100 +0000">
+    <title lang="zh">Kirti Kulhari &amp; Maanvi Gagroo; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204212100 +0000" stop="20261204213000 +0000">
+    <title lang="zh">Yashraj Mukhate; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204213000 +0000" stop="20261204233000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261204233000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205013000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205033000 +0000" stop="20261205053000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205053000 +0000" stop="20261205073000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205073000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205093000 +0000" stop="20261205113000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205113000 +0000" stop="20261205133000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205133000 +0000" stop="20261205153000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">To Be Announced</title>
+    <desc>This is TV Show - Entertainment Category.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.mnx" start="20261204005700 +0000" stop="20261204023100 +0000">
     <title lang="zh">Tactical Force</title>
@@ -39122,10 +39427,55 @@
     <desc>In 1956 France, Sister Irene faces the terrifying demon Valak, racing against time to save a convent and the surrounding community from evil.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.mnx" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.mnx" start="20261204153000 +0000" stop="20261204172100 +0000">
     <title lang="zh">The Mummy: Tomb of the Dragon Emperor</title>
     <desc>Explorer Rick O'Connell and his family face Emperor Han, an ancient Chinese ruler resurrected by a rogue military faction in China via a mystical gemstone.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261204172100 +0000" stop="20261204190300 +0000">
+    <title lang="zh">Man of Tai Chi</title>
+    <desc>Tiger Chen, a young martial artist, has unparalleled Tai Chi skills which lands him in a highly lucrative underworld fight club.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261204190300 +0000" stop="20261204213000 +0000">
+    <title lang="zh">Nightcrawler</title>
+    <desc>Louis Bloom, a petty thief, realises that he can make money by capturing photographs of crime scenes and starts resorting to extreme tactics to get them.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261204213000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205003000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205033000 +0000" stop="20261205063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205063000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205093000 +0000" stop="20261205123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205123000 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.romedynow" start="20261204004600 +0000" stop="20261204023900 +0000">
     <title lang="zh">Nanny McPhee Returns</title>
@@ -39167,10 +39517,75 @@
     <desc>Milo is hired to track down his ex-wife, Nicole, for skipping bail. Subsequently, a routine retrieval turns into a deadly game of cat and mouse, forcing them both to go on the run together.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.romedynow" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.romedynow" start="20261204153000 +0000" stop="20261204165500 +0000">
     <title lang="zh">Mune</title>
     <desc>Necross, the former guardian of the sun, turns evil and steals it. Now, Mune, Glim and Sohone, three friends, must work together to retrieve it from him.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261204165500 +0000" stop="20261204183600 +0000">
+    <title lang="zh">Monster-in-Law</title>
+    <desc>After several failed blind dates, a woman finally finds the man of her dreams, but his mother goes to great lengths to ruin their relationship.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261204183600 +0000" stop="20261204201600 +0000">
+    <title lang="zh">Miss You Already</title>
+    <desc>Milly and Jess find their lifelong friendship and lives turned upside down when Milly gets diagnosed with breast cancer while Jess is trying to start a family.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261204201600 +0000" stop="20261204213000 +0000">
+    <title lang="zh">Four Christmases</title>
+    <desc>When their plans for an exotic vacation fail, the vehemently unmarried Brad and Kate are forced to face their worst nightmare by spending Christmas Day with their four divorced parents.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261204213000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205015000 +0000" stop="20261205031900 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205031900 +0000" stop="20261205050100 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205050100 +0000" stop="20261205065300 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205065300 +0000" stop="20261205083700 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205083700 +0000" stop="20261205103000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205103000 +0000" stop="20261205121300 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205121300 +0000" stop="20261205134300 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205134300 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.rockaction" start="20261204013500 +0000" stop="20261204030500 +0000">
     <title lang="zh">Rambo: First Blood</title>
@@ -39557,10 +39972,60 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.sonypix" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.sonypix" start="20261204153000 +0000" stop="20261204165800 +0000">
     <title lang="zh">Movie</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261204165800 +0000" stop="20261204183900 +0000">
+    <title lang="zh">Venom: The Last Dance</title>
+    <desc>As Eddie and Venom are tirelessly pursued by forces from both of their worlds, they find themselves out of options and left with a shattering last resort.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261204183900 +0000" stop="20261204200300 +0000">
+    <title lang="zh">Hotel Transylvania</title>
+    <desc>Count Dracula runs a high-end resort for monsters and is overprotective of his daughter, Mavis. When Johnny, a human, enters the hotel, Count Dracula tries to prevent Mavis from falling for him.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261204200300 +0000" stop="20261204213900 +0000">
+    <title lang="zh">A-X-L</title>
+    <desc>Miles befriends A-X-L, a robotic dog, when he manages to activate its owner-pairing technology. However, Miles's life takes an unusual turn when A-X-L's creators come searching for it.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261204213900 +0000" stop="20261205000000 +0000">
+    <title lang="zh">XXX: State of the Union</title>
+    <desc>Darius Stone, a former US Navy SEAL, is recruited as a new agent in the XXX program to stop a rogue military faction from overthrowing the US government.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205003000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205033000 +0000" stop="20261205063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205063000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205093000 +0000" stop="20261205123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205123000 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.starmovies" start="20261204003000 +0000" stop="20261204033000 +0000">
     <title lang="zh">Movie</title>
@@ -39587,10 +40052,60 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.starmovies" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.starmovies" start="20261204153000 +0000" stop="20261204171400 +0000">
     <title lang="zh">Movie</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261204171400 +0000" stop="20261204184500 +0000">
+    <title lang="zh">A Real Pain</title>
+    <desc>Two cousins reunite on a tour through Poland to honour their late grandmother. Soon, the trip forces unresolved grievances between them to the surface.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261204184500 +0000" stop="20261204201000 +0000">
+    <title lang="zh">Gremlin</title>
+    <desc>A man receives a cryptic box holding a gruesome monster that will annihilate his loved ones. To stop the destruction, he has to pass the box to someone dear to him.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261204201000 +0000" stop="20261204201700 +0000">
+    <title lang="zh">Filler</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261204201700 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Journey to the West: Conquering the Demons</title>
+    <desc>Tang Sanzang, a Buddhist, decides to free a fishing village of demons it is plagued by. He teams up with Miss Duan, a demon hunter, and begins to fall in love with her.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205003000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205033000 +0000" stop="20261205063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205063000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205093000 +0000" stop="20261205123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205123000 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.prima" start="20261204000000 +0000" stop="20261204003000 +0000">
     <title lang="zh">Bas Stop! Ep06</title>
@@ -40247,10 +40762,60 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
   </programme>
-  <programme channel="mastro.starmoviesselect" start="20261204153000 +0000" stop="20261205000000 +0000">
+  <programme channel="mastro.starmoviesselect" start="20261204153000 +0000" stop="20261204170900 +0000">
     <title lang="zh">Movie</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261204170900 +0000" stop="20261204184300 +0000">
+    <title lang="zh">Madagascar 3: Europe's Most Wanted</title>
+    <desc>Alex, Marty, Gloria, and Melman are back and still trying to return to New York. When their journey brings them to Europe, they use a travelling circus as the perfect cover.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261204184300 +0000" stop="20261204202500 +0000">
+    <title lang="zh">A Knight's War</title>
+    <desc>A courageous knight embarks on a perilous mission to save a woman's soul. However, he is soon confronted with the unexpected and disturbing aftermath of her return.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261204202500 +0000" stop="20261204214600 +0000">
+    <title lang="zh">Shark Island</title>
+    <desc>Four friends in a resort island have to save themselves from genetically modified sharks while trying to find a cure in a nearby research centre.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261204214600 +0000" stop="20261205000000 +0000">
+    <title lang="zh">Unbending Mr. Fang</title>
+    <desc>Fang Shiyu, a martial artist, decides to exact revenge on the corrupt officials who falsely accuse and frame him in a case of corruption.</desc>
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205003000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205033000 +0000" stop="20261205063000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205063000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205093000 +0000" stop="20261205123000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205123000 +0000" stop="20261205153000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261205153000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">Movie</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-05</date>
   </programme>
   <programme channel="mastro.tvnmovies" start="20261204020500 +0000" stop="20261204040000 +0000">
     <title lang="zh">Firefighters</title>
