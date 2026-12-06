@@ -45,7 +45,7 @@
     <icon src="" />
   </channel>
   <channel id="mastro.cartoonnetwork">
-    <display-name lang="馬來西亞">Cartoon Network HD</display-name>
+    <display-name lang="Malaysia">Cartoon Network HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609091749240561_71.png" />
   </channel>
   <channel id="mastro.citra">
@@ -144,8 +144,16 @@
     <display-name lang="Malaysia">Premier Sports</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609095802192440_82.png" />
   </channel>
-  <channel id="mastro.ten1">
-    <display-name lang="India">SONY SPORTS TEN 1</display-name>
+  <channel id="mastro.skysportsf1.de">
+    <display-name lang="Germany">SKY Sport F1</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="mastro.skysportsmix.de">
+    <display-name lang="Germany">Sky Sport Mix</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="mastro.skysportspremierleague.de">
+    <display-name lang="Germany">Sky Sport Premier League</display-name>
     <icon src="" />
   </channel>
   <channel id="mastro.usanetwork">
@@ -353,7 +361,7 @@
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609090714567371_37.png" />
   </channel>
   <channel id="mastro.bloomberg">
-    <display-name lang="Malaysia">Bloomberg TV HD</display-name>
+    <display-name lang="馬來西亞">Bloomberg TV HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609102618373574_12.png" />
   </channel>
   <channel id="mastro.8tv">
@@ -409,7 +417,7 @@
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609085327368966_31.png" />
   </channel>
   <channel id="mastro.kbsworld">
-    <display-name lang="Malaysia">KBS World HD</display-name>
+    <display-name lang="馬來西亞">KBS World HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609080942280528_38.png" />
   </channel>
   <channel id="mastro.kplus">
@@ -15672,105 +15680,830 @@
     <desc>A look at some of the best matches in the history of rugby's Six Nations.</desc>
     <date>2026-12-07</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206003000 +0000" stop="20261206010000 +0000">
-    <title lang="zh">New Zealand vs India 2026; Best Of The T20Is</title>
-    <desc>Top plays and exciting moments from T20 cricket matches played between national cricket teams from around the world.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206014500 +0000" stop="20261206020000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Die besten Szenen des Qualifyings in kompakter Form. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206010000 +0000" stop="20261206020000 +0000">
-    <title lang="zh">5th ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206020000 +0000" stop="20261206030000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206020000 +0000" stop="20261206030000 +0000">
-    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206030000 +0000" stop="20261206043000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206030000 +0000" stop="20261206033000 +0000">
-    <title lang="zh">2026: India A vs. Nepal; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>This is Sport - Cricket Category.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206043000 +0000" stop="20261206050000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>GP Confidential ist der perfekte Begleiter durch die F1 Saison. Von technischen Analysen der Boliden über die wichtigsten Updates der Teams bis hin zu Rückblicken auf die Historie der Königsklasse. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206033000 +0000" stop="20261206040000 +0000">
-    <title lang="zh">1st ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>Watch some of the most memorable moments of the first ODI match between New Zealand and India's cricket teams as they battle for victory.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206050000 +0000" stop="20261206063000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206040000 +0000" stop="20261206050000 +0000">
-    <title lang="zh">2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>This is Sport - Cricket Category.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206063000 +0000" stop="20261206073000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206050000 +0000" stop="20261206053000 +0000">
-    <title lang="zh">2nd ODI: New Zealand v India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206073000 +0000" stop="20261206090500 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206053000 +0000" stop="20261206063000 +0000">
-    <title lang="zh">5th ODI: New Zealand vs. India; One-Day International Cricket</title>
-    <desc>An extensive and thorough coverage of one-day cricket matches contested by various international teams from across the globe.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206090500 +0000" stop="20261206103000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206063000 +0000" stop="20261206070000 +0000">
-    <title lang="zh">Delhi Toofans vs. Goa Guardians; Prime Volleyball League Highlights</title>
-    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206103000 +0000" stop="20261206110000 +0000">
+    <title lang="zh">Formel 2</title>
+    <desc>Die Formel 2 ist das ultimative Sprungbrett in die Formel 1. In den letzten zehn Jahren hat die Nachwuchsserie ganze 22 F1-Fahrer hervorgebracht, von denen 12 auch 2026 noch im Starterfeld stehen. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206070000 +0000" stop="20261206073000 +0000">
-    <title lang="zh">2026: Final: Sri Lanka A vs. Pakistan A; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>Highlights of Sri Lanka and Pakistan competing in the 2026 Asia Cup final match.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206110000 +0000" stop="20261206113000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das Rennen in Abu Dhabi: Sky zeigt die Fahrerparade vor dem Großen Preis von Abu Dhabi. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206073000 +0000" stop="20261206083000 +0000">
-    <title lang="zh">Final: India vs Pakistan; ACC Men's U19 Asia Cup</title>
-    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206113000 +0000" stop="20261206125500 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Sky stimmt auf das bevorstehende Rennen in Abu Dhabi ein. Die Vorberichte zum Großen Preis von Abu Dhabi. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206083000 +0000" stop="20261206090000 +0000">
-    <title lang="zh">Bengaluru Torpedoes vs. Mumbai Meteors; Prime Volleyball League Highlights</title>
-    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206125500 +0000" stop="20261206144500 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Finale der 77. F1-Saison, in der Neuling Audi nur sporadisch in die Punkte fuhr. Der aktuell einzige deutsche Pilot Nico Hülkenberg ordnet die Anlaufprobleme des Teams nüchtern ein: „Wir haben uns extrem entwickelt, aber es bleiben noch viele Baustellen.“.</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206090000 +0000" stop="20261206093000 +0000">
-    <title lang="zh">Delhi Toofans vs. Goa Guardians; Prime Volleyball League Highlights</title>
-    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206144500 +0000" stop="20261206153000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Die Analysen und Interviews zum Großen Preis von Abu Dhabi. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206093000 +0000" stop="20261206103000 +0000">
-    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206153000 +0000" stop="20261206160000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das Rennen in Abu Dhabi: Sky zeigt die Pressekonferenz des Rennens nach dem Großen Preis von Abu Dhabi. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206103000 +0000" stop="20261206113000 +0000">
-    <title lang="zh">2026: India vs UAE; Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>This is Sport - Cricket Category.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206160000 +0000" stop="20261206163000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206113000 +0000" stop="20261206120000 +0000">
-    <title lang="zh">Hundred Club; Lords Of England</title>
-    <desc>A compilation of some of the most iconic innings played by players from all around the world at the Lord's Cricket Ground, England.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206163000 +0000" stop="20261206173000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Die Menschen der Formel 1. Fahrer, Teamchefs und Experten. Exklusiv und ausführlich im Gespräch mit Peter Hardenacke. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206120000 +0000" stop="20261206123000 +0000">
-    <title lang="zh">3rd T20: New Zealand vs. India; T20 Cricket</title>
-    <desc>Professional players from different cricketing teams play in the Twenty20 format, competing against each other to win the match.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206173000 +0000" stop="20261206193000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206123000 +0000" stop="20261206130000 +0000">
-    <title lang="zh">Bengaluru Torpedoes vs. Mumbai Meteors; Prime Volleyball League Highlights</title>
-    <desc>Highlights of the Prime Volleyball League, a professional men's volleyball competition in which teams compete to win the coveted title.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206193000 +0000" stop="20261206200000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206130000 +0000" stop="20261206150000 +0000">
-    <title lang="zh">Live - Calicut Heroes vs. Telugu Black Hawks; Prime Volleyball League</title>
-    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206200000 +0000" stop="20261206210000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Die Menschen der Formel 1. Fahrer, Teamchefs und Experten. Exklusiv und ausführlich im Gespräch mit Peter Hardenacke. (Senderinfo).</desc>
     <date>2026-12-06</date>
   </programme>
-  <programme channel="mastro.ten1" start="20261206150000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">Live - Ahmedabad Defenders vs. Kochi Blue Spikers; Prime Volleyball League</title>
-    <desc>Professional teams compete against each other in the Prime Volleyball League.</desc>
+  <programme channel="mastro.skysportsf1.de" start="20261206210000 +0000" stop="20261206230000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
     <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261206230000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207000000 +0000" stop="20261207010000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207010000 +0000" stop="20261207013000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Die besten Szenen des Rennens in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207013000 +0000" stop="20261207020000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207020000 +0000" stop="20261207030000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Die Menschen der Formel 1. Fahrer, Teamchefs und Experten. Exklusiv und ausführlich im Gespräch mit Peter Hardenacke. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207030000 +0000" stop="20261207050000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207050000 +0000" stop="20261207063000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207063000 +0000" stop="20261207080000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207080000 +0000" stop="20261207093000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207093000 +0000" stop="20261207110000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207110000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207130000 +0000" stop="20261207133000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207133000 +0000" stop="20261207140000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Die besten Szenen des Rennens in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207140000 +0000" stop="20261207150000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207150000 +0000" stop="20261207160000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207160000 +0000" stop="20261207180000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207180000 +0000" stop="20261207183000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207183000 +0000" stop="20261207184500 +0000">
+    <title lang="zh">Chasing the Dream</title>
+    <desc>Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207184500 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Die besten Szenen des Qualifyings in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207190000 +0000" stop="20261207210000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207210000 +0000" stop="20261207213000 +0000">
+    <title lang="zh">Formel 1</title>
+    <desc>Der britische F1-Reporter Ted Kravitz blickt für Sky auf das Rennen zurück und gibt seine Einschätzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207213000 +0000" stop="20261207214500 +0000">
+    <title lang="zh">Chasing the Dream</title>
+    <desc>Der Aufstieg des WM-Führenden Rafael Câmara in die F1 wirbelt das Titelrennen in der Formel 2 durcheinander. Nikola Tsolov und Alexander Dunne wollen ihre Chance nutzen und sich den Titel schnappen. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207214500 +0000" stop="20261207220000 +0000">
+    <title lang="zh">Chasing the Dream</title>
+    <desc>Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207220000 +0000" stop="20261207230000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261207230000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Formel 2: FIA-Meisterschaft</title>
+    <desc>Motorsport pur: Sky zeigt sämtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Abu Dhabi auf dem Plan. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsf1.de" start="20261208000000 +0000" stop="20261209000000 +0000">
+    <title lang="zh">Formel 1: Großer Preis von Abu Dhabi</title>
+    <desc>Das große Finale: In Abu Dhabi endet die F1-Saison. Welcher Fahrer holt sich zum Abschluss den ersten Platz auf dem Podium? (Senderinfo).</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206000000 +0000" stop="20261206030000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206030000 +0000" stop="20261206034500 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206034500 +0000" stop="20261206043000 +0000">
+    <title lang="zh">Surfen: World Surf League</title>
+    <desc>Surfing der Extraklasse: In der World Surf League starten die besten Wellenreiter der Welt. Sky zeigt die Highlights der einzelnen Wettbewerbe. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206043000 +0000" stop="20261206050000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Die NBA ist die beste Basketball-Liga der Welt: Spektakuläre Dunks, präzise Three Pointers und clevere Rebounds – "NBA Action" zeigt die besten Szenen vom Court. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206050000 +0000" stop="20261206051500 +0000">
+    <title lang="zh">Fußball: DFB-Pokal</title>
+    <desc>Die Highlights der DFB-Pokal-Partien in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206051500 +0000" stop="20261206060000 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206060000 +0000" stop="20261206080000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206080000 +0000" stop="20261206090000 +0000">
+    <title lang="zh">Motorrad: Großer Preis der Stadt Valencia</title>
+    <desc>Ein letztes Mal Vollgas: Die MotoGP kommt zum Finale nach Valencia und Marc Márquez beendet seine große Karriere. Zeigt der WM-Champ zum Abschied nochmal sein Können? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206090000 +0000" stop="20261206100000 +0000">
+    <title lang="zh">Motorrad: Großer Preis der Stadt Valencia</title>
+    <desc>Ein letztes Mal Vollgas: Die MotoGP kommt zum Finale nach Valencia und Marc Márquez beendet seine große Karriere. Zeigt der WM-Champ zum Abschied nochmal sein Können? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206100000 +0000" stop="20261206101500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206101500 +0000" stop="20261206103000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206103000 +0000" stop="20261206110000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Heiße Szenen aus der besten Basketball-Liga der Welt: "NBA On Fire" liefert die besten Aktionen der NBA-Stars auf dem Court. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206110000 +0000" stop="20261206114500 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206114500 +0000" stop="20261206120000 +0000">
+    <title lang="zh">Fußball: DFB-Pokal</title>
+    <desc>Die Highlights der DFB-Pokal-Partien in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206120000 +0000" stop="20261206123000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Heiße Szenen aus der besten Basketball-Liga der Welt: "NBA On Fire" liefert die besten Aktionen der NBA-Stars auf dem Court. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206123000 +0000" stop="20261206125000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206125000 +0000" stop="20261206135000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206135000 +0000" stop="20261206160000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Revanche: Beim letzten Spiel gegen Everton verspielte Fulham die Führung durch ein Eigentor. Sorgen die "Cottagers" nun für Wiedergutmachung? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206160000 +0000" stop="20261206164000 +0000">
+    <title lang="zh">More than Machine</title>
+    <desc>Die preisgekrönte Serie "More than Machine" kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206164000 +0000" stop="20261206170000 +0000">
+    <title lang="zh">NTT IndyCar Series</title>
+    <desc>Die zwölfteilige Dokuserie "All In" begleitet die Fahrer und Teams der NTT IndyCar Series hautnah durch die Saison 2026. Wie gehen die Protagonisten mit dem Druck und dem rasanten Wettkampf um? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206170000 +0000" stop="20261206171500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206171500 +0000" stop="20261206175500 +0000">
+    <title lang="zh">NFL</title>
+    <desc>Der nächste große Football-Abend steht bevor: "Guten Abend Football" stimmt die Fans auf die anstehenden NFL-Partien ein. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261206175500 +0000" stop="20261207000000 +0000">
+    <title lang="zh">American Football: NFL</title>
+    <desc>Konferenz, u. a.: New York Giants – San Francisco 49ers Die vergangenen drei Duelle, zuletzt im November 2025, entschieden allesamt die 49ers für sich. Dadurch zog San Francisco an den New York Giants vorbei und führt die Statistik mit 23:21 Siegen an.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207003000 +0000" stop="20261207013000 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207013000 +0000" stop="20261207033000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207033000 +0000" stop="20261207041500 +0000">
+    <title lang="zh">Fußball: DFB-Pokal</title>
+    <desc>Die Highlights der DFB-Pokal-Partien in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207041500 +0000" stop="20261207050000 +0000">
+    <title lang="zh">Surfen: World Surf League</title>
+    <desc>Surfing der Extraklasse: In der World Surf League starten die besten Wellenreiter der Welt. Sky zeigt die Highlights der einzelnen Wettbewerbe. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207050000 +0000" stop="20261207060000 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207060000 +0000" stop="20261207080000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207080000 +0000" stop="20261207100000 +0000">
+    <title lang="zh">Fußball: DFB-Pokal</title>
+    <desc>Weiße Weste: In den ersten beiden Pokalrunden blieb der 1. FC Kaiserslautern ohne Gegentor. Hält die FCK-Serie gegen die starken Freiburger an? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207100000 +0000" stop="20261207101500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207101500 +0000" stop="20261207103000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207103000 +0000" stop="20261207110000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Die NBA ist die beste Basketball-Liga der Welt: Spektakuläre Dunks, präzise Three Pointers und clevere Rebounds – "NBA Action" zeigt die besten Szenen vom Court. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207110000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207130000 +0000" stop="20261207133000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207133000 +0000" stop="20261207153000 +0000">
+    <title lang="zh">Fußball: DFB-Pokal</title>
+    <desc>Pflichtsieg? Nach dem 6:1 gegen Magdeburg wartet mit Hertha BSC der nächste Zweitligist auf die Bayern. Wird der Rekordmeister seiner Favoritenrolle gerecht? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207153000 +0000" stop="20261207173000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207173000 +0000" stop="20261207174500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207174500 +0000" stop="20261207210000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207210000 +0000" stop="20261207220000 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207220000 +0000" stop="20261207230000 +0000">
+    <title lang="zh">Motorrad: Großer Preis der Stadt Valencia</title>
+    <desc>Der spektakulärste Motorsport auf zwei Rädern: Sky zeigt die MotoGP live. Die Highlights aller Klassen vom vergangenen Rennwochenende. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207230000 +0000" stop="20261207233000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Heiße Szenen aus der besten Basketball-Liga der Welt: "NBA On Fire" liefert die besten Aktionen der NBA-Stars auf dem Court. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261207233000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Die NBA ist die beste Basketball-Liga der Welt: Spektakuläre Dunks, präzise Three Pointers und clevere Rebounds – "NBA Action" zeigt die besten Szenen vom Court. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261208000000 +0000" stop="20261209000000 +0000">
+    <title lang="zh">Basketball: NBA</title>
+    <desc>Die NBA (National Basketball Association) ist die höchste professionelle Basketballliga in Nordamerika und gilt als die beste der Welt. Sie wurde 1946 gegründet (damals als BAA – Basketball Association of America) und trägt seit 1949 nach der Fusion mit der NBL (National Basketball League) ihren heutigen Namen. \n\nDie Liga besteht aus 30 Teams, die in zwei Conferences unterteilt sind; die Eastern</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206002500 +0000" stop="20261206005000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206005000 +0000" stop="20261206025000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Kriselnde "Eagles": Crystal Palace braucht dringend einen Sieg gegen ebenfalls formschwache "Villans". Gelingt der Befreiungsschlag im Tabellenkeller? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206025000 +0000" stop="20261206045000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Unter Druck: Manchester United empfängt Coventry City und hofft auf einen Sieg. Kann sich der Traditionsklub gegen den Aufsteiger behaupten? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206045000 +0000" stop="20261206051500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206051500 +0000" stop="20261206071500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Harte Nuss: Nottingham empfängt die "Seagulls.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206071500 +0000" stop="20261206091500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Echte Herausforderung: Auf den FC Chelsea wartet mit Liverpool ein harter Gegner. Können sich die "Blues" gegen das Team von Andoni Iraola behaupten? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206091500 +0000" stop="20261206093500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Ansatzlos in den Winkel gesetzt: Best Free Kicks zeigt die besten und schönsten Freistoßtore in der Geschichte der Premier League. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206093500 +0000" stop="20261206100500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206100500 +0000" stop="20261206102000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206102000 +0000" stop="20261206103500 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206103500 +0000" stop="20261206110000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206110000 +0000" stop="20261206113000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206113000 +0000" stop="20261206120000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206120000 +0000" stop="20261206123000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206123000 +0000" stop="20261206125500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206125500 +0000" stop="20261206131000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206131000 +0000" stop="20261206132500 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206132500 +0000" stop="20261206135000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Spieltags-Highlights der Premier League in kompakter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206135000 +0000" stop="20261206160000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Spannung steigt: Das Tyne-Wear-Derby zwischen Newcastle und Sunderland steht an. Können Coach Jaissle und seine "Magpies" gegen die "Black Cats" punkten? (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206160000 +0000" stop="20261206183000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Tottenham Hotspur – FC Arsenal 200. Nordlondonderby zwischen den Erzrivalen. Arsenal baute jüngst seine Führung auf 86:61 aus. Sieben der letzten acht Duelle gewannen die Gunners und ließen dabei nur ein Remis zu. In der Vorsaison gab es zwei 4:1-Siege, Eberechi Eze traf fünfmal.</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206183000 +0000" stop="20261206190000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente in der Analyse. Experten lassen die Highlights des Topspiels Revue passieren. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206190000 +0000" stop="20261206193000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206193000 +0000" stop="20261206200000 +0000">
+    <title lang="zh">Premier League Stories</title>
+    <desc />
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206200000 +0000" stop="20261206201500 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206201500 +0000" stop="20261206203000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Legendäre Duelle, die niemand mehr vergisst: Greatest Games zeigt die besten Partien in der Geschichte der Premier League. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206203000 +0000" stop="20261206210000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206210000 +0000" stop="20261206213000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206213000 +0000" stop="20261206220000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente in der Analyse. Experten lassen die Highlights des Topspiels Revue passieren. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206220000 +0000" stop="20261206223000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206223000 +0000" stop="20261206224500 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Der Blick hinter die Kulissen der Premier-League-Klubs: "Under the Skin" beleuchtet das Geschehen im Inneren der Vereine. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206224500 +0000" stop="20261206230000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Legendäre Duelle, die niemand mehr vergisst: Greatest Games zeigt die besten Partien in der Geschichte der Premier League. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206230000 +0000" stop="20261206233000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261206233000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-06</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207000000 +0000" stop="20261207020000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Premier League in der Konferenz: Mit "Goal Rush" entgeht dir während des Hauptspiels am Samstag kein Tor und keine strittige Szene. Heutiges Topspiel: Manchester United vs. Coventry City. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207020000 +0000" stop="20261207040000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Echte Herausforderung: Auf den FC Chelsea wartet mit Liverpool ein harter Gegner. Können sich die "Blues" gegen das Team von Andoni Iraola behaupten? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207040000 +0000" stop="20261207060000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Premier-League-Kracher: Tottenham empfängt die formstarken "Gunners" zum North-London-Derby. Wer setzt sich im Duell der Rivalen durch? (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207060000 +0000" stop="20261207063000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207063000 +0000" stop="20261207070000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207070000 +0000" stop="20261207073000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente in der Analyse. Experten lassen die Highlights des Topspiels Revue passieren. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207073000 +0000" stop="20261207080000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207080000 +0000" stop="20261207090000 +0000">
+    <title lang="zh">Michael Owen</title>
+    <desc>Sie waren bärenstarke Torhüter, knallharte Verteidiger, eiskalte Torjäger und gelten als Legenden der Premier League. "Moments" schaut auf die besten Aktionen dieser Superstars. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207090000 +0000" stop="20261207093000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207093000 +0000" stop="20261207100000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Dieser exklusive Klub steht für Tore, Tore, Tore: Club 100 beleuchtet die besten Angreifer der Premier League, die bereits 100 oder mehr Tore auf dem Konto haben. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207100000 +0000" stop="20261207103000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207103000 +0000" stop="20261207110000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207110000 +0000" stop="20261207113000 +0000">
+    <title lang="zh">PL Rewind: West Ham (2025/26)</title>
+    <desc>Der Rückblick auf legendäre Momente und Spieler der Premier League: "Rewind" dreht die Zeit zurück und schaut auf große PL-Erlebnisse. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207113000 +0000" stop="20261207120000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207120000 +0000" stop="20261207121500 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Legendäre Duelle, die niemand mehr vergisst: Greatest Games zeigt die besten Partien in der Geschichte der Premier League. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207121500 +0000" stop="20261207123000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Legendäre Duelle, die niemand mehr vergisst: Greatest Games zeigt die besten Partien in der Geschichte der Premier League. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207123000 +0000" stop="20261207130000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207130000 +0000" stop="20261207133000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207133000 +0000" stop="20261207140000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>Dieser exklusive Klub steht für Tore, Tore, Tore: Club 100 beleuchtet die besten Angreifer der Premier League, die bereits 100 oder mehr Tore auf dem Konto haben. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207140000 +0000" stop="20261207143000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207143000 +0000" stop="20261207150000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207150000 +0000" stop="20261207153000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207153000 +0000" stop="20261207160000 +0000">
+    <title lang="zh">Alan Shearer – My Newcastle Story</title>
+    <desc>Alan Shearer ist eine echte Newcastle-Legende. Der Stürmer gewährt Einblick in seine großartige Karriere bei den "Magpies". (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207160000 +0000" stop="20261207170000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Die Zusammenfassung aller Matches des x. Spieltags der Premier League. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207170000 +0000" stop="20261207173000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc />
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207173000 +0000" stop="20261207180000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207180000 +0000" stop="20261207183000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Immer nach dem Match of the Week zeigt Sky die besten Momente des Spieltags in der Highlight-Show "All Goals". (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207183000 +0000" stop="20261207190000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207190000 +0000" stop="20261207193000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207193000 +0000" stop="20261207200000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Wunderschöne Tore, knallharte Tackles und starke Glanzparaden: In "Box2Box" blickt Sky auf das vergangene Wochenende in der Premier League zurück. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207200000 +0000" stop="20261207201500 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207201500 +0000" stop="20261207203000 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207203000 +0000" stop="20261207204500 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207204500 +0000" stop="20261207210000 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207210000 +0000" stop="20261207213000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Wunderschöne Tore, knallharte Tackles und starke Glanzparaden: In "Box2Box" blickt Sky auf das vergangene Wochenende in der Premier League zurück. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207213000 +0000" stop="20261207220000 +0000">
+    <title lang="zh">Fußball: England, Premier League</title>
+    <desc>90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207220000 +0000" stop="20261207221500 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207221500 +0000" stop="20261207223000 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207223000 +0000" stop="20261207224500 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207224500 +0000" stop="20261207230000 +0000">
+    <title lang="zh">Fußball: League Championship</title>
+    <desc>Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261207230000 +0000" stop="20261208000000 +0000">
+    <title lang="zh">Michael Owen</title>
+    <desc>Momente in der Premier League, die man nie vergisst: "PL Moments" blickt auf prägende Momente der Premier-League-Historie. (Senderinfo).</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="mastro.skysportspremierleague.de" start="20261208000000 +0000" stop="20261209000000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Spannung steigt: Das Tyne-Wear-Derby zwischen Newcastle und Sunderland steht an. Können Coach Jaissle und seine "Magpies" gegen die "Black Cats" punkten? (Senderinfo).</desc>
+    <date>2026-12-08</date>
   </programme>
   <programme channel="mastro.usanetwork" start="20261206000000 +0000" stop="20261206003000 +0000">
     <title lang="zh">Two and a Half Men</title>
