@@ -15,192 +15,6 @@
     <icon src="https://www.fetchtv.com.au/v2/epg/channels/1850/image" />
     <url>http://www.fetchtv.com.au</url>
   </channel>
-  <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP</title>
-    <sub-title lang="en">Nadal Number 1 Story</sub-title>
-    <desc lang="en">In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1877072/image/334x188" />
-    <episode-num system="onscreen">S1 E39</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205010000 +0000" stop="20261205023000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">WTA 1000</title>
-    <sub-title lang="en">Beijing SF1 Andreeva v Bartunkova</sub-title>
-    <desc lang="en">Watch every tournament from the WTA 1000 tour as the top female players in the world travel the globe vying to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/10066842/image/334x188" />
-    <episode-num system="onscreen">E151</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205023000 +0000" stop="20261205040000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">WTA 1000 Beijing</title>
-    <sub-title lang="en">Beijing SF 2 Zheng v Mertens</sub-title>
-    <desc lang="en">Watch every tournament from the WTA 1000 tour as the top female players in the world travel the globe vying to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/6558651/image/334x188" />
-    <episode-num system="onscreen">E152</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205053000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">WTA 1000 Beijing</title>
-    <sub-title lang="en">Beijing Final Zheng v Andreeva</sub-title>
-    <desc lang="en">Watch every tournament from the WTA 1000 tour as the top female players in the world travel the globe vying to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/6558651/image/334x188" />
-    <episode-num system="onscreen">E153</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">WTA Big Ten Highlights</title>
-    <sub-title lang="en">Beijing</sub-title>
-    <desc lang="en">Relive the best of the action from the Final of the 10 key events in the WTA calendar:  the 'Big Ten\.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16092159/image/334x188" />
-    <episode-num system="onscreen">E9</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">WTA All Access</title>
-    <sub-title lang="en">WTA 2026 Finals</sub-title>
-    <desc lang="en">WTA All Access tells the compelling stories from the 2026 season of the WTA Tour.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/2712963/image/334x188" />
-    <episode-num system="onscreen">E6</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205070000 +0000" stop="20261205100000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP 1000</title>
-    <sub-title lang="en">Montreal SFs Shelton v Tien / Nakashima v Jodar</sub-title>
-    <desc lang="en">Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1288971/image/334x188" />
-    <episode-num system="onscreen">E129</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205113000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP 1000 Montreal</title>
-    <sub-title lang="en">Montreal Final Shelton v Nakashima</sub-title>
-    <desc lang="en">Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3091469/image/334x188" />
-    <episode-num system="onscreen">E131</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP Tour: This Week</title>
-    <desc lang="en">Catch behind the scenes, interviews, tournament recaps, highlights of the ATP Tour on this weekly show.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/7633764/image/334x188" />
-    <episode-num system="onscreen">E47</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261205122200 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP</title>
-    <sub-title lang="en">Champions of Monte Carlo 2015-2017</sub-title>
-    <desc lang="en">In this series of features, we look back at some of the most memorable moments, rivalries and achievements at ATP Masters events.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1877072/image/334x188" />
-    <episode-num system="onscreen">S1 E17</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205122200 +0000" stop="20261205144000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">EFL Championship</title>
-    <sub-title lang="en">Bolton vs Blackburn</sub-title>
-    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
-    <episode-num system="onscreen">E59</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205144000 +0000" stop="20261205145200 +0000" channel="mastro.beinsports1au">
-    <title lang="en">EFL Classic</title>
-    <sub-title lang="en">Southampton vs Huddersfield - 2023/24</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the EFL Championship.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093036/image/334x188" />
-    <episode-num system="onscreen">S1 E14</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205145200 +0000" stop="20261205171000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">EFL Championship</title>
-    <sub-title lang="en">Stoke vs QPR</sub-title>
-    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
-    <episode-num system="onscreen">E60</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205171000 +0000" stop="20261205172500 +0000" channel="mastro.beinsports1au">
-    <title lang="en">EFL Classic</title>
-    <sub-title lang="en">Sunderland vs Hull - 2022/23</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the EFL Championship.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093036/image/334x188" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205172500 +0000" stop="20261205193000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">SPFL Premiership</title>
-    <sub-title lang="en">St Mirren vs Hearts</sub-title>
-    <desc lang="en">Join us for exclusive coverage of the Scottish Premiership 2026/27 season as Scotland's elite teams battle for the title.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1349454/image/334x188" />
-    <episode-num system="onscreen">E34</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205193000 +0000" stop="20261205223000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP 1000</title>
-    <sub-title lang="en">Montreal SFs Shelton v Tien / Nakashima v Jodar</sub-title>
-    <desc lang="en">Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1288971/image/334x188" />
-    <episode-num system="onscreen">E129</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205223000 +0000" stop="20261206000000 +0000" channel="mastro.beinsports1au">
-    <title lang="en">ATP 1000 Montreal</title>
-    <sub-title lang="en">Montreal Final Shelton v Nakashima</sub-title>
-    <desc lang="en">Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3091469/image/334x188" />
-    <episode-num system="onscreen">E131</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
   <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="mastro.beinsports1au">
     <title lang="en">ATP Tour: This Week</title>
     <desc lang="en">Catch behind the scenes, interviews, tournament recaps, highlights of the ATP Tour on this weekly show.</desc>
@@ -1138,275 +952,13 @@
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261211100000 +0000" stop="20261211150000 +0000" channel="mastro.beinsports1au">
+  <programme start="20261211100000 +0000" stop="20261213060000 +0000" channel="mastro.beinsports1au">
     <title lang="en">Next Gen ATP Finals</title>
     <sub-title lang="en">Evening 2</sub-title>
     <desc lang="en">ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1.</desc>
     <category lang="en">Sports</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/3291324/image/334x188" />
     <episode-num system="onscreen">E7</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Fastzone</title>
-    <desc lang="en">Covering everything from prototypes to endurance racing, karting to airplanes and even some real oddities.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4706243/image/334x188" />
-    <episode-num system="onscreen">E34</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205013000 +0000" stop="20261205023000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Ferrari Challenge Highlights</title>
-    <sub-title lang="en">Barcelona Finals I</sub-title>
-    <desc lang="en">Catch the highlights of all the rounds of the Ferrari Challenge Europe.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/2865503/image/334x188" />
-    <episode-num system="onscreen">E7</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Juventus vs Inter 2025/26</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E129</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Milan vs Atalanta 2025/26</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E130</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Milan vs Torino 2025/26</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E131</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Napoli vs Bologna 2025/26</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E132</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Napoli vs Inter 2025/26</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E133</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Barcelona vs Real Madrid - 2023/24</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E72</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Barcelona vs Sevilla - 2023/24</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E73</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Barcelona vs Villarreal - 2023/24</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E74</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Girona vs Atletico Madrid - 2023/24</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E75</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LFCTV</title>
-    <sub-title lang="en">Liverpool vs Sunderland</sub-title>
-    <desc lang="en">Enjoy every Liverpool match from the Premier League, FA Cup and Carabao Cup and friendlies, from LFCTV on beIN SPORTS.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093030/image/334x188" />
-    <episode-num system="onscreen">E15</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LFC Trending</title>
-    <desc lang="en">The official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supporters.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1212258/image/334x188" />
-    <episode-num system="onscreen">E15</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LFCTV Highlights</title>
-    <sub-title lang="en">Club Brugge vs Liverpool - UCL</sub-title>
-    <desc lang="en">Enjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTS.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16683919/image/334x188" />
-    <episode-num system="onscreen">E7</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205115000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">EFL Championship</title>
-    <sub-title lang="en">Sheffield United vs West Ham</sub-title>
-    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
-    <episode-num system="onscreen">E58</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205115000 +0000" stop="20261205122000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Barcelona vs Valladolid - 2024/25</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E89</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205122000 +0000" stop="20261205125500 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Classic</title>
-    <sub-title lang="en">Barcelona vs Sevilla - 2024/25</sub-title>
-    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
-    <episode-num system="onscreen">S1 E90</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205125500 +0000" stop="20261205151000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga</title>
-    <sub-title lang="en">Racing de Santander vs Deportivo</sub-title>
-    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
-    <episode-num system="onscreen">E142</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205151000 +0000" stop="20261205172500 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga</title>
-    <sub-title lang="en">Rayo Vallecano vs Levante</sub-title>
-    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
-    <episode-num system="onscreen">E143</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205172500 +0000" stop="20261205193500 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga</title>
-    <sub-title lang="en">Villarreal vs Real Sociedad</sub-title>
-    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
-    <episode-num system="onscreen">E144</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205193500 +0000" stop="20261205195500 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Goals Galore</title>
-    <sub-title lang="en">Robert Lewandowski</sub-title>
-    <desc lang="en">Relive every goal from the best players in 2024/25 season.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093013/image/334x188" />
-    <episode-num system="onscreen">E2</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205195500 +0000" stop="20261205220000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga</title>
-    <sub-title lang="en">Barcelona vs Celta Vigo</sub-title>
-    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
-    <episode-num system="onscreen">E145</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205221000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">LaLiga Goals Galore</title>
-    <sub-title lang="en">Javi Puado</sub-title>
-    <desc lang="en">Relive every goal from the best players in 2024/25 season.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093013/image/334x188" />
-    <episode-num system="onscreen">E9</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205221000 +0000" stop="20261206000000 +0000" channel="mastro.beinsports2au">
-    <title lang="en">EFL Championship</title>
-    <sub-title lang="en">Bolton vs Blackburn</sub-title>
-    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
-    <episode-num system="onscreen">E59</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
@@ -2814,243 +2366,264 @@
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205012000 +0000" stop="20261205031000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Bologna vs Roma</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Fastzone</title>
+    <desc lang="en">Covering everything from prototypes to endurance racing, karting to airplanes and even some real oddities.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E131</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/14556476/image/334x188" />
+    <episode-num system="onscreen">E35</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205031000 +0000" stop="20261205032000 +0000" channel="mastro.beinsports3au">
+  <programme start="20261212013000 +0000" stop="20261212023000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Ferrari Challenge Highlights</title>
+    <sub-title lang="en">Barcelona Finals II</sub-title>
+    <desc lang="en">Catch the highlights of all the rounds of the Ferrari Challenge Europe.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/2865503/image/334x188" />
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="mastro.beinsports2au">
     <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Roma vs Inter - 2023/24</sub-title>
+    <sub-title lang="en">Juventus vs Sassuolo - 2017/18</sub-title>
     <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
     <category lang="en">Sports</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E46</episode-num>
+    <episode-num system="onscreen">S1 E110</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205032000 +0000" stop="20261205051000 +0000" channel="mastro.beinsports3au">
+  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Lazio vs Milan - 2017/18</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E111</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Milan vs Roma - 2017/18</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E112</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Napoli vs Juventus - 2017/18</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E113</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Napoli vs Lazio - 2017/18</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E114</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Classic</title>
+    <sub-title lang="en">Rayo Vallecano vs Atletico Madrid - 2023/24</sub-title>
+    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
+    <episode-num system="onscreen">S1 E77</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Classic</title>
+    <sub-title lang="en">Real Madrid vs Almeria - 2023/24</sub-title>
+    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
+    <episode-num system="onscreen">S1 E78</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Classic</title>
+    <sub-title lang="en">Real Madrid vs Barcelona - 2023/24</sub-title>
+    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
+    <episode-num system="onscreen">S1 E80</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Classic</title>
+    <sub-title lang="en">Real Madrid vs Sevilla - 2023/24</sub-title>
+    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
+    <episode-num system="onscreen">S1 E81</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212090000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LFCTV</title>
+    <sub-title lang="en">Chelsea vs Liverpool</sub-title>
+    <desc lang="en">Liverpool claimed a penalty shootout victory over Chelsea after a 1-1 draw in the fourth round of the EFL Cup on Oct. 28, where both teams scored through penalty conversions; Morgan Rogers opened the scoring before Cody Gakpo's equalizer.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093030/image/334x188" />
+    <episode-num system="onscreen">E16</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LFC Trending</title>
+    <desc lang="en">The official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supporters.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1212258/image/334x188" />
+    <episode-num system="onscreen">E16</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LFCTV Highlights</title>
+    <sub-title lang="en">Liverpool vs Sunderland</sub-title>
+    <desc lang="en">Enjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTS.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/16683919/image/334x188" />
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212115000 +0000" channel="mastro.beinsports2au">
     <title lang="en">EFL Championship</title>
-    <sub-title lang="en">Sheffield United vs West Ham</sub-title>
+    <sub-title lang="en">Bolton vs Wrexham</sub-title>
     <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
     <category lang="en">Sports</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
-    <episode-num system="onscreen">E58</episode-num>
+    <episode-num system="onscreen">E64</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205070000 +0000" channel="mastro.beinsports3au">
+  <programme start="20261212115000 +0000" stop="20261212122000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Classic</title>
+    <sub-title lang="en">Valencia vs Real Madrid - 2017/18</sub-title>
+    <desc lang="en">Relive the best and memorable LaLiga matches over the years in this series of classics.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4822111/image/334x188" />
+    <episode-num system="onscreen">S1 E28</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212122000 +0000" stop="20261212125500 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Legends</title>
+    <sub-title lang="en">Samuel Eto'o</sub-title>
+    <desc lang="en">Narrates in detail the huge contribution of six outstanding players have made to Spanish football.</desc>
+    <category lang="en">Special Interest</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/4608402/image/334x188" />
+    <episode-num system="onscreen">E4</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212125500 +0000" stop="20261212151000 +0000" channel="mastro.beinsports2au">
     <title lang="en">LaLiga</title>
-    <sub-title lang="en">Alaves vs Espanyol</sub-title>
+    <sub-title lang="en">Levante vs Alaves</sub-title>
     <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
     <category lang="en">Sports</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
-    <episode-num system="onscreen">E141</episode-num>
+    <episode-num system="onscreen">E152</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205070000 +0000" stop="20261205071000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Bundesliga Classic</title>
-    <sub-title lang="en">Dortmund vs Bayern - 2023/24</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the Bundesliga.</desc>
+  <programme start="20261212151000 +0000" stop="20261212172500 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">Villarreal vs Rayo Vallecano</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/5275622/image/334x188" />
-    <episode-num system="onscreen">S1 E26</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E153</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205071000 +0000" stop="20261205090000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Bundesliga</title>
-    <sub-title lang="en">Bayern vs Paderborn</sub-title>
-    <desc lang="en">Watch every game of the season live as the top German football clubs battle it out in the Bundesliga, Germany's top division of football.</desc>
+  <programme start="20261212172500 +0000" stop="20261212194000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">LaLiga: Malaga - FC Barcelona (M)</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1180428/image/334x188" />
-    <episode-num system="onscreen">E100</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E154</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205090000 +0000" stop="20261205105000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Bologna vs Roma</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+  <programme start="20261212194000 +0000" stop="20261212195500 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Goals Galore</title>
+    <sub-title lang="en">Raphinha</sub-title>
+    <desc lang="en">Relive every goal from the best players in 2024/25 season.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E131</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093013/image/334x188" />
+    <episode-num system="onscreen">E5</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205105000 +0000" stop="20261205112000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">LaLiga Show</title>
-    <sub-title lang="en">Matchday 15</sub-title>
-    <desc lang="en">Your weekly preview of all the upcoming games from LaLiga EA Sports, Spain's top division of football.</desc>
+  <programme start="20261212195500 +0000" stop="20261212220000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">Real Betis vs Racing de Santander</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1328664/image/334x188" />
-    <episode-num system="onscreen">E15</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E155</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205112000 +0000" stop="20261205115000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Bundesliga Weekly</title>
-    <desc lang="en">Weekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga.</desc>
+  <programme start="20261212220000 +0000" stop="20261212221000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">LaLiga Goals Galore</title>
+    <sub-title lang="en">Thierno Barry</sub-title>
+    <desc lang="en">Relive every goal from the best players in 2024/25 season.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1329717/image/334x188" />
-    <episode-num system="onscreen">E15</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/16093013/image/334x188" />
+    <episode-num system="onscreen">E13</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
   </programme>
-  <programme start="20261205115000 +0000" stop="20261205134000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Bundesliga</title>
-    <sub-title lang="en">Bayern vs Paderborn</sub-title>
-    <desc lang="en">Watch every game of the season live as the top German football clubs battle it out in the Bundesliga, Germany's top division of football.</desc>
+  <programme start="20261212221000 +0000" stop="20261213000000 +0000" channel="mastro.beinsports2au">
+    <title lang="en">EFL Championship</title>
+    <sub-title lang="en">Stoke vs West Brom</sub-title>
+    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1180428/image/334x188" />
-    <episode-num system="onscreen">E100</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205134000 +0000" stop="20261205135300 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Bundesliga Classic</title>
-    <sub-title lang="en">Bayern vs Darmstadt - 2023/24</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the Bundesliga.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/5275622/image/334x188" />
-    <episode-num system="onscreen">S1 E24</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205135300 +0000" stop="20261205160500 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Monza vs Como 1907</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E132</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205160500 +0000" stop="20261205162000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Champions of Made In Italy</title>
-    <sub-title lang="en">Como</sub-title>
-    <desc lang="en">Made in Italy series returns, producing dedicated videos for each of the 20 Serie A clubs that showcase their home cities and local industries, linking football with Italian culture and highlighting each club's community and economic identity.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16094637/image/334x188" />
-    <episode-num system="onscreen">E19</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205162000 +0000" stop="20261205163500 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Champions of Made In Italy</title>
-    <sub-title lang="en">Inter</sub-title>
-    <desc lang="en">Made in Italy series returns, producing dedicated videos for each of the 20 Serie A clubs that showcase their home cities and local industries, linking football with Italian culture and highlighting each club's community and economic identity.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16094637/image/334x188" />
-    <episode-num system="onscreen">E12</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205163500 +0000" stop="20261205165300 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Champions of Made In Italy</title>
-    <sub-title lang="en">Napoli</sub-title>
-    <desc lang="en">Made in Italy series returns, producing dedicated videos for each of the 20 Serie A clubs that showcase their home cities and local industries, linking football with Italian culture and highlighting each club's community and economic identity.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16094637/image/334x188" />
-    <episode-num system="onscreen">E9</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205165300 +0000" stop="20261205190500 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Frosinone vs Inter</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E133</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205190500 +0000" stop="20261205192000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Champions of Made In Italy</title>
-    <sub-title lang="en">Inter</sub-title>
-    <desc lang="en">Made in Italy series returns, producing dedicated videos for each of the 20 Serie A clubs that showcase their home cities and local industries, linking football with Italian culture and highlighting each club's community and economic identity.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16094637/image/334x188" />
-    <episode-num system="onscreen">E12</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205192000 +0000" stop="20261205193800 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Champions of Made In Italy</title>
-    <sub-title lang="en">Lecce</sub-title>
-    <desc lang="en">Made in Italy series returns, producing dedicated videos for each of the 20 Serie A clubs that showcase their home cities and local industries, linking football with Italian culture and highlighting each club's community and economic identity.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/16094637/image/334x188" />
-    <episode-num system="onscreen">E6</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205193800 +0000" stop="20261205215000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Napoli vs Lecce</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E134</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205215000 +0000" stop="20261205220000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A Classic</title>
-    <sub-title lang="en">Inter vs Milan - 2023/24</sub-title>
-    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
-    <episode-num system="onscreen">S1 E44</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205235000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Frosinone vs Inter</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E133</episode-num>
-    <rating system="AU">
-      <value>NR</value>
-    </rating>
-  </programme>
-  <programme start="20261205235000 +0000" stop="20261206014000 +0000" channel="mastro.beinsports3au">
-    <title lang="en">Serie A</title>
-    <sub-title lang="en">Napoli vs Lecce</sub-title>
-    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
-    <episode-num system="onscreen">E134</episode-num>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
+    <episode-num system="onscreen">E65</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
@@ -4618,6 +4191,214 @@
     <category lang="en">Sports</category>
     <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
     <episode-num system="onscreen">E64</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212012000 +0000" stop="20261212031000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Serie A</title>
+    <sub-title lang="en">Udinese vs Frosinone</sub-title>
+    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
+    <episode-num system="onscreen">E141</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212031000 +0000" stop="20261212032000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Juventus vs Torino - 2022/23</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E34</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212032000 +0000" stop="20261212051000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">Elche vs Sevilla</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E151</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212051000 +0000" stop="20261212070000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga</title>
+    <sub-title lang="en">Hamburg vs Schalke</sub-title>
+    <desc lang="en">Watch every game of the season live as the top German football clubs battle it out in the Bundesliga, Germany's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1180428/image/334x188" />
+    <episode-num system="onscreen">E109</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212071000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga Classic</title>
+    <sub-title lang="en">Bayern vs Dortmund - 2023/24</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the Bundesliga.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/5275622/image/334x188" />
+    <episode-num system="onscreen">S1 E30</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212071000 +0000" stop="20261212090000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">EFL Championship</title>
+    <sub-title lang="en">Bolton vs Wrexham</sub-title>
+    <desc lang="en">The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1282785/image/334x188" />
+    <episode-num system="onscreen">E64</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212105000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Serie A</title>
+    <sub-title lang="en">Udinese vs Frosinone</sub-title>
+    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1699946/image/334x188" />
+    <episode-num system="onscreen">E141</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212105000 +0000" stop="20261212112000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">LaLiga Show</title>
+    <sub-title lang="en">Matchday 16</sub-title>
+    <desc lang="en">Your weekly preview of all the upcoming games from LaLiga EA Sports, Spain's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1328664/image/334x188" />
+    <episode-num system="onscreen">E16</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212112000 +0000" stop="20261212115000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga Weekly</title>
+    <desc lang="en">Weekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1329717/image/334x188" />
+    <episode-num system="onscreen">E16</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212115000 +0000" stop="20261212140500 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga 2</title>
+    <sub-title lang="en">Hertha vs Darmstadt</sub-title>
+    <desc lang="en">Tune in for the coverage of Bundesliga 2, where some of the most prominent teams in German football vie for a coveted spot in the Bundesliga.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1273310/image/334x188" />
+    <episode-num system="onscreen">E129</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212140500 +0000" stop="20261212142000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga Classic</title>
+    <sub-title lang="en">Bayern vs Dortmund - 2023/24</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from the Bundesliga.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/5275622/image/334x188" />
+    <episode-num system="onscreen">S1 E30</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212142000 +0000" stop="20261212163000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga</title>
+    <sub-title lang="en">Dortmund vs Augsburg</sub-title>
+    <desc lang="en">Watch every game of the season live as the top German football clubs battle it out in the Bundesliga, Germany's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1180428/image/334x188" />
+    <episode-num system="onscreen">E110</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212165300 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Bundesliga Classic</title>
+    <sub-title lang="en">Dortmund vs Bayern - 2022/23</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classics from the Bundesliga.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/5275622/image/334x188" />
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212165300 +0000" stop="20261212190500 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Inside Serie A</title>
+    <sub-title lang="en">Lecce vs Sassuolo</sub-title>
+    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1340862/image/334x188" />
+    <episode-num system="onscreen">E143</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212190500 +0000" stop="20261212193800 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Napoli vs Inter 2025/26</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E133</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212193800 +0000" stop="20261212215000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Inside Serie A</title>
+    <sub-title lang="en">Como 1907 vs Bologna</sub-title>
+    <desc lang="en">The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1340862/image/334x188" />
+    <episode-num system="onscreen">E144</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212215000 +0000" stop="20261212220000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">Serie A Classic</title>
+    <sub-title lang="en">Inter vs Milan - 2023/24</sub-title>
+    <desc lang="en">Rewind the clock and enjoy some of the classic matches from Serie A.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/3236171/image/334x188" />
+    <episode-num system="onscreen">S1 E44</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212235000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">LaLiga: Malaga - FC Barcelona (M)</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E154</episode-num>
+    <rating system="AU">
+      <value>NR</value>
+    </rating>
+  </programme>
+  <programme start="20261212235000 +0000" stop="20261213014000 +0000" channel="mastro.beinsports3au">
+    <title lang="en">LaLiga</title>
+    <sub-title lang="en">Real Betis vs Racing de Santander</sub-title>
+    <desc lang="en">Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://www.fetchtv.com.au/v2/epg/program/1494354/image/334x188" />
+    <episode-num system="onscreen">E155</episode-num>
     <rating system="AU">
       <value>NR</value>
     </rating>
@@ -13035,7 +12816,6 @@
   <channel id="mastro.premierleague3">
     <display-name lang="en">Astro Premier League 3</display-name>
     <icon src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/538_144.png" />
-    <icon src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/538_144.png" />
     <url>http://www.astro.com.my</url>
   </channel>
   <channel id="mastro.premierleague4">
@@ -13050,319 +12830,10 @@
     <icon src="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/570_144.png" />
     <url>http://www.astro.com.my</url>
   </channel>
-  <programme start="20261206040000 +0000" stop="20261206100000 +0000" channel="mastro.premierleague3">
-    <title lang="en">Astro Premier League 3</title>
-    <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Newcastle United vs Sunderland at 2200hrs.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroPremierLeague3_2024_IVP_LAND_1280x720.jpg" />
-    <rating system="MY">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206135000 +0000" channel="mastro.premierleague3">
-    <title lang="en">Astro Premier League 3</title>
-    <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Newcastle United vs Sunderland at 2200hrs.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroPremierLeague3_2024_IVP_LAND_1280x720.jpg" />
-    <rating system="MY">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme start="20261206135000 +0000" stop="20261211040000 +0000" channel="mastro.premierleague3">
-    <title lang="en">(L) PL: Newcastle vs Sunderland</title>
-    <desc lang="en">LIVE: Premier League 2026/27: Match Week 14: Newcastle United vs Sunderland, from St James' Park, Newcastle upon Tyne, England.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/KZVIH.jpg" />
-    <rating system="MY">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205100000 +0000" channel="mastro.premierleague4">
-    <title lang="en">Astro Premier League 4</title>
-    <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Leeds United vs Ipswich Town at 2300hrs.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroPremierLeague4_2024_IVP_LAND_1280x720.jpg" />
-    <rating system="MY">
-      <value>U</value>
-    </rating>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205145000 +0000" channel="mastro.premierleague4">
-    <title lang="en">Astro Premier League 4</title>
-    <desc lang="en">Catch the live broadcast of Premier League 2026/27: Match Week 14: Leeds United vs Ipswich Town at 2300hrs.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroPremierLeague4_2024_IVP_LAND_1280x720.jpg" />
-    <rating system="MY">
-      <value>U</value>
-    </rating>
-  </programme>
   <channel id="mastro.babyshark">
     <display-name>Baby Shark TV</display-name>
     <icon src="https://images.pluto.tv/channels/60faffc3fbbc120007fc4376/colorLogoPNG_1754073070812.png" />
   </channel>
-  <programme channel="mastro.babyshark" start="20261206192100 +0000" stop="20261206202100 +0000">
-    <title>Hogi Santa's Beard and more</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b4efd0b20e790013baa22f</episode-num>
-    <episode-num system="original-air-date">20221021000000 +0000</episode-num>
-    <desc>Tis the jolly season of the year! Get ready for Christmas with Pinkfong &amp; Hogi! Sing along to the Have You Seen Hogi Santa's Beard?</desc>
-    <icon src="https://images.pluto.tv/series/66b4efcfb20e790013baa210/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20221021</date>
-    <series-id system="pluto">66b4efcfb20e790013baa210</series-id>
-    <sub-title>Hogi Santa's Beard and more EP 1</sub-title>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206202100 +0000" stop="20261206211700 +0000">
-    <title>Hogi Santa's Beard and more</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">66b69e0d9700930013aef80a</episode-num>
-    <episode-num system="original-air-date">20220117000000 +0000</episode-num>
-    <desc>Tis the jolly season of the year! Get ready for Christmas with Pinkfong &amp; Hogi! Sing along to the Have You Seen Hogi Santa's Beard?</desc>
-    <icon src="https://images.pluto.tv/series/66b4efcfb20e790013baa210/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20220117</date>
-    <series-id system="pluto">66b4efcfb20e790013baa210</series-id>
-    <sub-title>Hogi Santa's Beard and more ep2</sub-title>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206211700 +0000" stop="20261206215300 +0000">
-    <title>Pinkfong Songs For Children</title>
-    <episode-num system="onscreen">S01E29</episode-num>
-    <episode-num system="pluto">64ad9f255dc16600087b648b</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Oh no! Santa lost his beard! Will you help him find his beard?</desc>
-    <icon src="https://images.pluto.tv/series/64ad9a034ea48000082c9f2a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
-    <sub-title>Have You Ever Seen Santa's Beard?</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206215300 +0000" stop="20261206223900 +0000">
-    <title>Best Christmas Song</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b2c1742fca0600138f83cb</episode-num>
-    <episode-num system="original-air-date">20231013000000 +0000</episode-num>
-    <desc>Celebrate this season of joy with Pinkfong's Christmas Songs!</desc>
-    <icon src="https://images.pluto.tv/series/66b2c1732fca0600138f83ac/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20231013</date>
-    <series-id system="pluto">66b2c1732fca0600138f83ac</series-id>
-    <sub-title>Best Christmas Song Episode 1</sub-title>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206223900 +0000" stop="20261206231300 +0000">
-    <title>Pinkfong Songs For Children</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">6553f7f4e2a2d8001a9d71d6</episode-num>
-    <episode-num system="original-air-date">20150101000000 +0000</episode-num>
-    <desc>Celebrate the season of joy with Baby Shark and Pinkfong!</desc>
-    <icon src="https://images.pluto.tv/series/64ad9a034ea48000082c9f2a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20150101</date>
-    <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
-    <sub-title>Baby Shark and Pinkfong Christmas</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206231300 +0000" stop="20261206234000 +0000">
-    <title>Pinkfong Songs For Children</title>
-    <episode-num system="onscreen">S01E27</episode-num>
-    <episode-num system="pluto">64ad9f00f5597c0008c37984</episode-num>
-    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
-    <desc>Merry Jungle Christmas from Pinkfong to you! You're watching 'Baby Shark and the Snowman's Carol', a beautiful and fun Christmas song presented by Pinkfong!</desc>
-    <icon src="https://images.pluto.tv/series/64ad9a034ea48000082c9f2a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20210101</date>
-    <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
-    <sub-title>Baby Shark's Christmas Carol</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261206234000 +0000" stop="20261207002600 +0000">
-    <title>Best Christmas Song</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">66b2c4418dfe2a001328d1e3</episode-num>
-    <episode-num system="original-air-date">20221108000000 +0000</episode-num>
-    <desc>Celebrate this season of joy with Pinkfong's Christmas Songs!</desc>
-    <icon src="https://images.pluto.tv/series/66b2c1732fca0600138f83ac/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20221108</date>
-    <series-id system="pluto">66b2c1732fca0600138f83ac</series-id>
-    <sub-title>Best Christmas Song Episode 2</sub-title>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207002600 +0000" stop="20261207010100 +0000">
-    <title>Christmas ABC</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b3e5fb61349300133d4ced</episode-num>
-    <episode-num system="original-air-date">20200610000000 +0000</episode-num>
-    <desc>Let's learn all about Christmas from A to Z!</desc>
-    <icon src="https://images.pluto.tv/series/66b3e5f961349300133d4ccf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200610</date>
-    <series-id system="pluto">66b3e5f961349300133d4ccf</series-id>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207010100 +0000" stop="20261207013300 +0000">
-    <title>Christmas Coloring</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">625770aa228ab000133d64ec</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Kids' all-time-favorite Learn Colors series are all geared up for the happy Christmas Season!</desc>
-    <icon src="https://images.pluto.tv/series/625770a8228ab000133d64e5/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">625770a8228ab000133d64e5</series-id>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207013300 +0000" stop="20261207022200 +0000">
-    <title>Christmas Sharks</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">6257721b228ab000133d6515</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Merry Christmas from Baby Shark to you!</desc>
-    <icon src="https://images.pluto.tv/series/62577210228ab000133d650e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">62577210228ab000133d650e</series-id>
-    <sub-title>Christmas Sharks Ep.1</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207022200 +0000" stop="20261207032000 +0000">
-    <title>Christmas Sharks</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">62577384db330c00140ae351</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Merry Christmas from Baby Shark to you!</desc>
-    <icon src="https://images.pluto.tv/series/62577210228ab000133d650e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">62577210228ab000133d650e</series-id>
-    <sub-title>Christmas Sharks Ep.2</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207032000 +0000" stop="20261207033800 +0000">
-    <title>Colors Christmas</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b2c71250ed6e001345227b</episode-num>
-    <episode-num system="original-air-date">20211029000000 +0000</episode-num>
-    <desc>It's the jolly season of the year! Enjoy Kids' favorite Christmas Sing Along &amp; Learn Colors Series from Hogi's Channel! Let's learn colors with Pinkfong and Hogi!</desc>
-    <icon src="https://images.pluto.tv/series/66b2c71050ed6e001345225d/tile_1769015521155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20211029</date>
-    <series-id system="pluto">66b2c71050ed6e001345225d</series-id>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207033800 +0000" stop="20261207041600 +0000">
-    <title>Happy Happy Christmas</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">6257764a78f6d300136ef316</episode-num>
-    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
-    <desc>Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
-    <icon src="https://images.pluto.tv/series/6257764878f6d300136ef30f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20210101</date>
-    <series-id system="pluto">6257764878f6d300136ef30f</series-id>
-    <sub-title>Happy Happy Christmas Ep.1</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207041600 +0000" stop="20261207045400 +0000">
-    <title>Happy Happy Christmas</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">625777b88f17ad0013f66e3f</episode-num>
-    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
-    <desc>Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
-    <icon src="https://images.pluto.tv/series/6257764878f6d300136ef30f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20210101</date>
-    <series-id system="pluto">6257764878f6d300136ef30f</series-id>
-    <sub-title>Happy Happy Christmas Ep.2</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207045400 +0000" stop="20261207051700 +0000">
-    <title>Pinkfong Christmas Carol</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b3a28d9322c0001360710e</episode-num>
-    <episode-num system="original-air-date">20230921000000 +0000</episode-num>
-    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
-    <icon src="https://images.pluto.tv/series/66b3a28c9322c000136070f0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20230921</date>
-    <series-id system="pluto">66b3a28c9322c000136070f0</series-id>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207051700 +0000" stop="20261207053600 +0000">
-    <title>Pinkfong&amp;Hogi's Christmas Stories</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">62585e5387cec40013580c4f</episode-num>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
-    <icon src="https://images.pluto.tv/series/62585e5187cec40013580c48/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20200101</date>
-    <series-id system="pluto">62585e5187cec40013580c48</series-id>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207053600 +0000" stop="20261207060000 +0000">
-    <title>Sing Along with Hogi Christmas</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66bba904b20e7900130d165b</episode-num>
-    <episode-num system="original-air-date">20211110000000 +0000</episode-num>
-    <desc>Let's Sing Along with Christmas Carols and Presents!</desc>
-    <icon src="https://images.pluto.tv/series/66bba903b20e7900130d163d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20211110</date>
-    <series-id system="pluto">66bba903b20e7900130d163d</series-id>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207060000 +0000" stop="20261207064500 +0000">
-    <title>Baby Shark's Christmas Stories</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">66b6a0e494a1840013f72ed3</episode-num>
-    <episode-num system="original-air-date">20221024000000 +0000</episode-num>
-    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
-    <icon src="https://images.pluto.tv/series/66b6a0e394a1840013f72eb4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20221024</date>
-    <series-id system="pluto">66b6a0e394a1840013f72eb4</series-id>
-    <category>Children</category>
-    <category>Animated</category>
-    <category>Series</category>
-  </programme>
-  <programme channel="mastro.babyshark" start="20261207064500 +0000" stop="20261207072100 +0000">
-    <title>Pinkfong Songs For Children</title>
-    <episode-num system="onscreen">S01E28</episode-num>
-    <episode-num system="pluto">64ad9f0e4ea48000082cadfb</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Sssh! I think Santa's about to come down the chimney!</desc>
-    <icon src="https://images.pluto.tv/series/64ad9a034ea48000082c9f2a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
-    <sub-title>Santa Comes Down Chimneys</sub-title>
-    <category>Kids' Music</category>
-    <category>Children</category>
-    <category>Series</category>
-  </programme>
   <programme channel="mastro.babyshark" start="20261207072100 +0000" stop="20261207080800 +0000">
     <title>Pinkfong Songs For Children</title>
     <episode-num system="onscreen">S01E40</episode-num>
@@ -13387,8 +12858,8 @@
     <series-id system="pluto">66b4efcfb20e790013baa210</series-id>
     <sub-title>Hogi Santa's Beard and more EP 1</sub-title>
     <category>Children</category>
-    <category>Animated</category>
     <category>Series</category>
+    <category>Animated</category>
   </programme>
   <programme channel="mastro.babyshark" start="20261207090800 +0000" stop="20261207100400 +0000">
     <title>Hogi Santa's Beard and more</title>
@@ -13401,8 +12872,8 @@
     <series-id system="pluto">66b4efcfb20e790013baa210</series-id>
     <sub-title>Hogi Santa's Beard and more ep2</sub-title>
     <category>Children</category>
-    <category>Animated</category>
     <category>Series</category>
+    <category>Animated</category>
   </programme>
   <programme channel="mastro.babyshark" start="20261207100400 +0000" stop="20261207104000 +0000">
     <title>Pinkfong Songs For Children</title>
@@ -13414,8 +12885,8 @@
     <date>20200101</date>
     <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
     <sub-title>Have You Ever Seen Santa's Beard?</sub-title>
-    <category>Kids' Music</category>
     <category>Children</category>
+    <category>Kids' Music</category>
     <category>Series</category>
   </programme>
   <programme channel="mastro.babyshark" start="20261207104000 +0000" stop="20261207112600 +0000">
@@ -13429,8 +12900,8 @@
     <series-id system="pluto">66b2c1732fca0600138f83ac</series-id>
     <sub-title>Best Christmas Song Episode 1</sub-title>
     <category>Children</category>
-    <category>Animated</category>
     <category>Series</category>
+    <category>Animated</category>
   </programme>
   <programme channel="mastro.babyshark" start="20261207112600 +0000" stop="20261207120000 +0000">
     <title>Pinkfong Songs For Children</title>
@@ -13442,8 +12913,8 @@
     <date>20150101</date>
     <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
     <sub-title>Baby Shark and Pinkfong Christmas</sub-title>
-    <category>Kids' Music</category>
     <category>Children</category>
+    <category>Kids' Music</category>
     <category>Series</category>
   </programme>
   <programme channel="mastro.babyshark" start="20261207120000 +0000" stop="20261207122700 +0000">
@@ -13456,7 +12927,238 @@
     <date>20210101</date>
     <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
     <sub-title>Baby Shark's Christmas Carol</sub-title>
+    <category>Children</category>
     <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207150900 +0000" stop="20261207160700 +0000">
+    <title>Christmas Sharks</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">62577384db330c00140ae351</episode-num>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>Merry Christmas from Baby Shark to you!</desc>
+    <icon src="https://images.pluto.tv/series/62577210228ab000133d650e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20200101</date>
+    <series-id system="pluto">62577210228ab000133d650e</series-id>
+    <sub-title>Christmas Sharks Ep.2</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207160700 +0000" stop="20261207162500 +0000">
+    <title>Colors Christmas</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66b2c71250ed6e001345227b</episode-num>
+    <episode-num system="original-air-date">20211029000000 +0000</episode-num>
+    <desc>It's the jolly season of the year! Enjoy Kids' favorite Christmas Sing Along &amp; Learn Colors Series from Hogi's Channel! Let's learn colors with Pinkfong and Hogi!</desc>
+    <icon src="https://images.pluto.tv/series/66b2c71050ed6e001345225d/tile_1769015521155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20211029</date>
+    <series-id system="pluto">66b2c71050ed6e001345225d</series-id>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207162500 +0000" stop="20261207170300 +0000">
+    <title>Happy Happy Christmas</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">6257764a78f6d300136ef316</episode-num>
+    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
+    <desc>Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
+    <icon src="https://images.pluto.tv/series/6257764878f6d300136ef30f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20210101</date>
+    <series-id system="pluto">6257764878f6d300136ef30f</series-id>
+    <sub-title>Happy Happy Christmas Ep.1</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207170300 +0000" stop="20261207174100 +0000">
+    <title>Happy Happy Christmas</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">625777b88f17ad0013f66e3f</episode-num>
+    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
+    <desc>Come join Baby Shark and Shark Family for fun Christmas Caroling!</desc>
+    <icon src="https://images.pluto.tv/series/6257764878f6d300136ef30f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20210101</date>
+    <series-id system="pluto">6257764878f6d300136ef30f</series-id>
+    <sub-title>Happy Happy Christmas Ep.2</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207174100 +0000" stop="20261207180400 +0000">
+    <title>Pinkfong Christmas Carol</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66b3a28d9322c0001360710e</episode-num>
+    <episode-num system="original-air-date">20230921000000 +0000</episode-num>
+    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
+    <icon src="https://images.pluto.tv/series/66b3a28c9322c000136070f0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20230921</date>
+    <series-id system="pluto">66b3a28c9322c000136070f0</series-id>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207180400 +0000" stop="20261207182300 +0000">
+    <title>Pinkfong&amp;Hogi's Christmas Stories</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">62585e5387cec40013580c4f</episode-num>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
+    <icon src="https://images.pluto.tv/series/62585e5187cec40013580c48/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20200101</date>
+    <series-id system="pluto">62585e5187cec40013580c48</series-id>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207182300 +0000" stop="20261207184700 +0000">
+    <title>Sing Along with Hogi Christmas</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66bba904b20e7900130d165b</episode-num>
+    <episode-num system="original-air-date">20211110000000 +0000</episode-num>
+    <desc>Let's Sing Along with Christmas Carols and Presents!</desc>
+    <icon src="https://images.pluto.tv/series/66bba903b20e7900130d163d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20211110</date>
+    <series-id system="pluto">66bba903b20e7900130d163d</series-id>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207184700 +0000" stop="20261207193200 +0000">
+    <title>Baby Shark's Christmas Stories</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66b6a0e494a1840013f72ed3</episode-num>
+    <episode-num system="original-air-date">20221024000000 +0000</episode-num>
+    <desc>Merry Christmas! Let's celebrate the holiday with some festive Christmas stories!</desc>
+    <icon src="https://images.pluto.tv/series/66b6a0e394a1840013f72eb4/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20221024</date>
+    <series-id system="pluto">66b6a0e394a1840013f72eb4</series-id>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207193200 +0000" stop="20261207195200 +0000">
+    <title>Pinkfong Songs For Children</title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="pluto">6554051f727df0001a76d38e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Let's shake and wiggle with fun Fruit Songs. Mmm… I love the sweetness!</desc>
+    <icon src="https://images.pluto.tv/series/64ad9a034ea48000082c9f2a/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">64ad9a034ea48000082c9f2a</series-id>
+    <sub-title>Pinkfong Fruit Songs</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207195200 +0000" stop="20261207203000 +0000">
+    <title>Pinkfong’s Halloween Story</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66b64ed757d82b0013a1c985</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>It's time to celebrate Halloween with ghosts and monsters. Let's sing and dance with monster friends.</desc>
+    <icon src="https://images.pluto.tv/series/66b64ed557d82b0013a1c966/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">66b64ed557d82b0013a1c966</series-id>
+    <sub-title>Pinkfong's Halloween Story</sub-title>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207203000 +0000" stop="20261207205500 +0000">
+    <title>Pinkfong Playfong</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">61730bf8829284001a93fdbe</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>A toy show with adorable Pinkfong toys.</desc>
+    <icon src="https://images.pluto.tv/series/61730bf6829284001a93fd5b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">61730bf6829284001a93fd5b</series-id>
+    <sub-title>Pinkfong Playfong Ep.2</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207205500 +0000" stop="20261207212200 +0000">
+    <title>Pinkfong Chart Show</title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="pluto">6167011af3593c001aa3f15b</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Dear friend, tell us about you. We are all ears. Are you want to spend a fun summer day?</desc>
+    <icon src="https://images.pluto.tv/series/6167010ef3593c001aa3ee63/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6167010ef3593c001aa3ee63</series-id>
+    <sub-title>Pinkfong Chart Show Ep4. Beach Songs for Summer</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207212200 +0000" stop="20261207215400 +0000">
+    <title>My Pet Dinosaur</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">66bba63a2fca060013ef352c</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Look what the kids found in the backyard! They found Dinosaur Eggs! Today's dinosaur is......?</desc>
+    <icon src="https://images.pluto.tv/series/66bba6382fca060013ef350e/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">66bba6382fca060013ef350e</series-id>
+    <category>Children</category>
+    <category>Series</category>
+    <category>Animated</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207215400 +0000" stop="20261207225000 +0000">
+    <title>Learn ABC with Pinkfong</title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="pluto">616a1fb86e3813001a8b0567</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Let's learn ABC with Pinkfong and vehicles!</desc>
+    <icon src="https://images.pluto.tv/series/616a1fb56e3813001a8b0517/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">616a1fb56e3813001a8b0517</series-id>
+    <sub-title>Vehicle</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207225000 +0000" stop="20261207232500 +0000">
+    <title>Pinkfong Playfong</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">61730bf7829284001a93fd71</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Pinkfong, Baby Shark, and Willo play with DIY crafts and toys.</desc>
+    <icon src="https://images.pluto.tv/series/61730bf6829284001a93fd5b/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">61730bf6829284001a93fd5b</series-id>
+    <sub-title>Pinkfong Playfong Ep.1</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207232500 +0000" stop="20261207234800 +0000">
+    <title>Pinkfong Classical Music With Danny</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">61730c0b829284001a9402c5</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Pinkfong and Baby Shark learn classical music with Danny Koo, a renowned violinist.</desc>
+    <icon src="https://images.pluto.tv/series/61730c09829284001a9402a8/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">61730c09829284001a9402a8</series-id>
+    <sub-title>Pinkfong Classical Music with Danny Ep.1</sub-title>
+    <category>Children</category>
+    <category>Kids' Music</category>
+    <category>Series</category>
+  </programme>
+  <programme channel="mastro.babyshark" start="20261207234800 +0000" stop="20261208001600 +0000">
+    <title>Pinkfong Wonderstar</title>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="pluto">63cee1af798844001b1afd57</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Pinkfong and Hogi are flying their handmade kites. Patt wants to be friends with the ducks, just like Quacki and Coco.</desc>
+    <icon src="https://images.pluto.tv/series/63c844804da5ab00131083b0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">63c844804da5ab00131083b0</series-id>
+    <sub-title>Pinkfong Wonderstar - Season 1 - Episode 010</sub-title>
     <category>Children</category>
     <category>Series</category>
   </programme>
