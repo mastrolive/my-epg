@@ -113,11 +113,11 @@
     <icon src="" />
   </channel>
   <channel id="mastro.suria">
-    <display-name lang="新加坡">Suria</display-name>
+    <display-name lang="Singapore">Suria</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/01/10/20260110064705746134_39" />
   </channel>
   <channel id="mastro.vasantham">
-    <display-name lang="新加坡">Vasantham</display-name>
+    <display-name lang="Singapore">Vasantham</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/01/10/20260110064233557827_34" />
   </channel>
   <channel id="mastro.mnplus">
@@ -546,10 +546,85 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.sonypix" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.sonypix" start="20261212153000 +0000" stop="20261212170200 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261212170200 +0000" stop="20261212183100 +0000">
+    <title lang="zh">Escape Room 2: Tournament Of Champions: Extended Cut</title>
+    <desc>Ben and Zoey find themselves trapped in a series of deadly escape rooms with four others. They try to survive and find a way out as they slowly discover that they have played the game before.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261212183100 +0000" stop="20261212203600 +0000">
+    <title lang="zh">The Da Vinci Code: Extended Cut</title>
+    <desc>A dying curator of the Louvre hides cryptic clues on Da Vinci paintings. Now it is up to Robert Langdon and Sophie Neveu to follow the clues and unearth a secret kept hidden for centuries.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261212203600 +0000" stop="20261212215000 +0000">
+    <title lang="zh">Lake Placid vs. Anaconda: Unrated</title>
+    <desc>A genetically modified anaconda and a giant crocodile escape captivity and enter a nearby lake. When the two massive creatures fight, the sheriff tries to prevent the town from being destroyed.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261212215000 +0000" stop="20261212235900 +0000">
+    <title lang="zh">Bad Boys II</title>
+    <desc>Mike and Marcus, the Miami Police Department detectives, investigate the flow of drugs into Miami. Their search leads them to a dangerous drug lord who is planning to control the city's drug trade.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261212235900 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Afraid</title>
+    <desc>Curtis and his family are asked to install an artificial intelligence program in their house in a bid to test it. However, they soon begin to experience disturbing occurrences.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213011800 +0000" stop="20261213023300 +0000">
+    <title lang="zh">Sisu</title>
+    <desc>As WWII comes to an end, Aatami Korpi trudges towards retirement with a bag full of gold. However, when a Nazi soldier learns about the treasure, he chases after the warrior, unaware of his prowess.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213023300 +0000" stop="20261213040000 +0000">
+    <title lang="zh">Cloudy With a Chance of Meatballs: An IMAX 3D Experience</title>
+    <desc>A diligent scientist invents an innovative machine that drops food from the sky to help his fellow residents. Chaos ensues when the machine becomes uncontrollable.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213040000 +0000" stop="20261213054400 +0000">
+    <title lang="zh">Fatherhood</title>
+    <desc>A widower embarks on an emotional journey while raising his daughter single-handedly despite encountering several hurdles along the way.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213054400 +0000" stop="20261213070800 +0000">
+    <title lang="zh">Hotel Transylvania 4: Transformania</title>
+    <desc>When Van Helsing's invention goes awry, Johnny turns into a monster and Dracula becomes human. Later, they embark on a journey to find a cure before their transformations become permanent.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213070800 +0000" stop="20261213084100 +0000">
+    <title lang="zh">A Dog's Way Home</title>
+    <desc>When Lucas sends his beloved dog, Bella, far away to safety, she begins an arduous journey across Colorado to be reunited with him.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213084100 +0000" stop="20261213102800 +0000">
+    <title lang="zh">Terminator Salvation</title>
+    <desc>Judgement Day has occurred and Skynet has all but exterminated modern society. Now John Connor leads the resistance against Skynet but is unsure of victory until he encounters Marcus Wright.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213102800 +0000" stop="20261213115800 +0000">
+    <title lang="zh">Karate Kid: Lasting Legacy</title>
+    <desc>Li Fong, a karate prodigy, moves to NYC and attracts the ire of the local champion. Later, he seeks out the help of Mr Han and Daniel LaRusso to enter and win the ultimate karate tournament.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213115800 +0000" stop="20261213132700 +0000">
+    <title lang="zh">Smurfs: The Lost Village</title>
+    <desc>Smurfette and her friends go to the Forbidden Forest to find a lost village. When the evil wizard Gargamel gets to know of this, he devises a plan to stop the smurfs from discovering the town.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213132700 +0000" stop="20261213153500 +0000">
+    <title lang="zh">The Equalizer</title>
+    <desc>Robert McCall gives up violence and wishes to lead a quiet life. However, brutal events force him to take up the fight for justice once again.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.sonypix" start="20261213153500 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Brightburn</title>
+    <desc>Tori and Kyle find a baby boy in a spaceship and adopt him as their own child, Brandon. However, after turning 12, Brandon learns that he has superpowers and begins to use them for sinister purposes.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.starmovies" start="20261212003000 +0000" stop="20261212033000 +0000">
     <title lang="zh">Movie To Be Announced</title>
@@ -576,10 +651,60 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.starmovies" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.starmovies" start="20261212153000 +0000" stop="20261212153100 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261212153100 +0000" stop="20261212171000 +0000">
+    <title lang="zh">Anacondas: Trail of Blood</title>
+    <desc>When an experiment goes wrong, a genetically enhanced anaconda offspring is unleashed. Possessing the power to regenerate, it quickly creates panic and destruction.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261212171000 +0000" stop="20261212191500 +0000">
+    <title lang="zh">BlackBerry</title>
+    <desc>Mike Lazaridis and his best friend Douglas Fregin attempt to revolutionise the communications industry with the world's first smartphone. However, the pair finds themselves jumping several hurdles.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261212191500 +0000" stop="20261212204700 +0000">
+    <title lang="zh">Resident Evil: Afterlife</title>
+    <desc>Alice learns of a mysterious haven named Arcadia while fighting the Umbrella Corporation. She decides to join a group of survivors headed to Arcadia, unaware that they are walking into a trap.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261212204700 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Catch The Dragon</title>
+    <desc>A palaeontology expert embarks on a quest with a skilled hunter and a mechanic to hunt dragons and uncover the truth about his father's death.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213003000 +0000" stop="20261213033000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213033000 +0000" stop="20261213063000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213063000 +0000" stop="20261213093000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213093000 +0000" stop="20261213123000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213123000 +0000" stop="20261213153000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmovies" start="20261213153000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.starmoviesselect" start="20261212003000 +0000" stop="20261212033000 +0000">
     <title lang="zh">Movie To Be Announced</title>
@@ -606,10 +731,60 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.starmoviesselect" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.starmoviesselect" start="20261212153000 +0000" stop="20261212185100 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261212185100 +0000" stop="20261212203100 +0000">
+    <title lang="zh">Train to Busan</title>
+    <desc>A man catches a train to Busan with his daughter on her birthday to go see his wife. However, things take a nightmarish turn when a zombie outbreak occurs in South Korea.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261212203100 +0000" stop="20261212221800 +0000">
+    <title lang="zh">Samson</title>
+    <desc>Samson, a Hebrew with extraordinary strength, must use his God-given gift to rally his people to freedom from the evil Philistines.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261212221800 +0000" stop="20261212222400 +0000">
+    <title lang="zh">Filler</title>
+    <desc>Bringing the best in television.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261212222400 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Mojin The Treasure Valley</title>
+    <desc>In search of a curse breaker, tomb raider Hu Bayi and his team set out to look for the lost tomb of Emperor Xian on a monster-infested island.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213003000 +0000" stop="20261213033000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213033000 +0000" stop="20261213063000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213063000 +0000" stop="20261213093000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213093000 +0000" stop="20261213123000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213123000 +0000" stop="20261213153000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.starmoviesselect" start="20261213153000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Movie To Be Announced</title>
+    <desc>Bringing the best in cinema.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.worldfishingnetwork" start="20261212000000 +0000" stop="20261212003000 +0000">
     <title lang="zh">Wild Game Cooking With Chef Rupert</title>
@@ -6746,6 +6921,11 @@
     <desc>Full coverage of the U18s game against Sunderland.</desc>
     <date>2026-12-13</date>
   </programme>
+  <programme channel="mastro.mutv" start="20261214000000 +0000" stop="20261215000000 +0000">
+    <title lang="zh">Premier League 26/27</title>
+    <desc>Full coverage of our Premier League match against Crystal Palace.</desc>
+    <date>2026-12-14</date>
+  </programme>
   <programme channel="mastro.lfctv" start="20261212000000 +0000" stop="20261212001500 +0000">
     <title lang="zh">Press Conference</title>
     <desc>Coverage of Andoni Iraola's press conference ahead of Liverpool's match against Leeds.</desc>
@@ -7070,6 +7250,11 @@
     <title lang="zh">What LFC Means to Me</title>
     <desc>Former Liverpool striker Robbie Fowler speaks exclusively to LFCTV about his feelings for the club.</desc>
     <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.lfctv" start="20261214000000 +0000" stop="20261215000000 +0000">
+    <title lang="zh">Liverpool v Leeds: The Match</title>
+    <desc>All the action as Liverpool take on Leeds.</desc>
+    <date>2026-12-14</date>
   </programme>
   <programme channel="mastro.cbssports" start="20261212000000 +0000" stop="20261212023000 +0000">
     <title lang="zh">Scoreline: Soccer Highlights &amp; Analysis</title>
@@ -8241,116 +8426,6 @@
     <desc>Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlägt sich Mathilda Paatz? (Senderinfo).</desc>
     <date>2026-12-14</date>
   </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211000000 +0000" stop="20261211030000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211030000 +0000" stop="20261211050000 +0000">
-    <title lang="zh">Fußball: Europa League</title>
-    <desc>Auswärtsaufgabe in Belgien: Nach dem Sieg gegen Christian Ilzers Ex-Klub reist die TSG zum RSC Anderlecht. Können die Kraichgauer auch dort überzeugen? (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211050000 +0000" stop="20261211053000 +0000">
-    <title lang="zh">Basketball: NBA</title>
-    <desc>Die NBA ist die beste Basketball-Liga der Welt: Spektakuläre Dunks, präzise Three Pointers und clevere Rebounds – "NBA Action" zeigt die besten Szenen vom Court. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211053000 +0000" stop="20261211060000 +0000">
-    <title lang="zh">Fußball</title>
-    <desc>Highlights aus der Liga Profesional: Leidenschaftliche Fans, rassige Duelle und toller Fußball – all das bietet Argentinien! Um den Titel kämpfen meist River Plate, die Boca Juniors oder Racing Club. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211060000 +0000" stop="20261211080000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211080000 +0000" stop="20261211100000 +0000">
-    <title lang="zh">Fußball: DFB-Pokal</title>
-    <desc>Nächster Coup? Holstein Kiel geht nach dem Sieg gegen Hoffenheim selbstbewusst in das Duell mit Bundesligist Köln. Wer zieht ins Viertelfinale ein? (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211100000 +0000" stop="20261211101500 +0000">
-    <title lang="zh">Fußball: DFB-Pokal</title>
-    <desc>Die Highlights der DFB-Pokal-Partien in kompakter Form. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211101500 +0000" stop="20261211103000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211103000 +0000" stop="20261211104500 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211104500 +0000" stop="20261211110000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211110000 +0000" stop="20261211130000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211130000 +0000" stop="20261211140000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211140000 +0000" stop="20261211143000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Eishockey der Spitzenklasse unter freiem Himmel: Das NHL Winter Classic ist ein fester Bestandteil des Spielplans. "Road to the NHL Winter Classic" blickt auf das anstehende Spektakel. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211143000 +0000" stop="20261211150000 +0000">
-    <title lang="zh">Basketball: NBA</title>
-    <desc>Heiße Szenen aus der besten Basketball-Liga der Welt: "NBA On Fire" liefert die besten Aktionen der NBA-Stars auf dem Court. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211150000 +0000" stop="20261211160000 +0000">
-    <title lang="zh">Fußball: 3. Liga</title>
-    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211160000 +0000" stop="20261211164500 +0000">
-    <title lang="zh">Fußball: DFB-Pokal</title>
-    <desc>Die Highlights der DFB-Pokal-Partien in kompakter Form. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211164500 +0000" stop="20261211174500 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211174500 +0000" stop="20261211194500 +0000">
-    <title lang="zh">Fußball: Europa League</title>
-    <desc>Souverän: Leverkusen hält Kurs auf den direkten Einzug ins Achtelfinale der Europa League. Siegt die "Werkself" auch gegen Verfolger Besiktas? (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211194500 +0000" stop="20261211201500 +0000">
-    <title lang="zh">Fußball</title>
-    <desc>Highlights der Halbfinalspiele des Torneo Clausura – River Plate gewann 38 argentinische Meisterschaften. Wichtigster Spieler der aktuellen Saison ist Mittelfeldakteur Thiago Almada, der neu von Atletico Madrid kam.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211201500 +0000" stop="20261211210000 +0000">
-    <title lang="zh">Surfen: World Surf League</title>
-    <desc>Surfing der Extraklasse: In der World Surf League starten die besten Wellenreiter der Welt. Sky zeigt die Highlights der einzelnen Wettbewerbe. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211210000 +0000" stop="20261211230000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261211230000 +0000" stop="20261212000000 +0000">
-    <title lang="zh">Eishockey: NHL</title>
-    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
-    <date>2026-12-11</date>
-  </programme>
   <programme channel="mastro.skysportsmix.de" start="20261212000000 +0000" stop="20261212030000 +0000">
     <title lang="zh">Eishockey: NHL</title>
     <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
@@ -8461,9 +8536,99 @@
     <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.skysportsmix.de" start="20261213000000 +0000" stop="20261214000000 +0000">
+  <programme channel="mastro.skysportsmix.de" start="20261213000000 +0000" stop="20261213030000 +0000">
     <title lang="zh">Eishockey: NHL</title>
     <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213030000 +0000" stop="20261213060000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213060000 +0000" stop="20261213064500 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213064500 +0000" stop="20261213070000 +0000">
+    <title lang="zh">Fußball: Bundesliga der Frauen</title>
+    <desc>Die Frauen-Bundesliga ist die höchste Spielklasse im deutschen Fußball für jene, die sich selbst als Frau identifizieren. Etabliert wurde die Liga 1989 durch den DFB-Bundestag, im Jahr darauf wurde der Spielbetrieb in zwei Staffeln zu je zehn Mannschaften aufgenommen. Seit 1997 wird die Frauen-Bundesliga bundesweit nach dem Vorbild der Männer eingleisig, jedoch mit nur zwölf Mannschaften ausgetrag</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213070000 +0000" stop="20261213090000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die packenden Matches aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213090000 +0000" stop="20261213091500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213091500 +0000" stop="20261213093000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213093000 +0000" stop="20261213094500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213094500 +0000" stop="20261213095500 +0000">
+    <title lang="zh">Motorrad: MotoGP</title>
+    <desc>Marc Marquez setzt sich auch in seiner zweiten Saison im Ducati-Werksteam die MotoGP-Krone auf und beendet seine einzigartige Karriere mit dem zehnten WM-Titel. Die besten Marquez-Momente 2026. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213095500 +0000" stop="20261213120000 +0000">
+    <title lang="zh">Fußball: DFB-Junioren-Vereinspokal</title>
+    <desc>Hier kicken die "Stars von morgen": Sky Sport ist die Heimat des deutschen Junioren-Fußballs. Mit zahlreichen Live-Spielen und dem "Topspiel der Junioren" an jedem Spieltag. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213120000 +0000" stop="20261213121500 +0000">
+    <title lang="zh">Fußball: Bundesliga der Frauen</title>
+    <desc>Die Frauen-Bundesliga ist die höchste Spielklasse im deutschen Fußball für jene, die sich selbst als Frau identifizieren. Etabliert wurde die Liga 1989 durch den DFB-Bundestag, im Jahr darauf wurde der Spielbetrieb in zwei Staffeln zu je zehn Mannschaften aufgenommen. Seit 1997 wird die Frauen-Bundesliga bundesweit nach dem Vorbild der Männer eingleisig, jedoch mit nur zwölf Mannschaften ausgetrag</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213121500 +0000" stop="20261213130000 +0000">
+    <title lang="zh">Fußball: 3. Liga</title>
+    <desc>Das Beste vom Spieltag: Sky zeigt alle Spiele und alle Tore vom Spieltag der 3. Liga. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213130000 +0000" stop="20261213135000 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Nordamerikanisches Eishockey der Extraklasse: Atemberaubende Treffer, spektakuläre Saves und Analysen von namhaften Experten – Das NHL-Format "NHL: On the Fly" liefert alle Infos rund um den Puck. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213135000 +0000" stop="20261213160000 +0000">
+    <title lang="zh">Fußball: Premier League</title>
+    <desc>Favoritenrolle: Beim letzten Duell trennten sich Brighton und Everton mit 1:1. Reicht es diesmal zum Sieg für die "Seagulls"? (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213160000 +0000" stop="20261213161500 +0000">
+    <title lang="zh">Fußball: Bundesliga der Frauen</title>
+    <desc>Die Frauen-Bundesliga ist die höchste Spielklasse im deutschen Fußball für jene, die sich selbst als Frau identifizieren. Etabliert wurde die Liga 1989 durch den DFB-Bundestag, im Jahr darauf wurde der Spielbetrieb in zwei Staffeln zu je zehn Mannschaften aufgenommen. Seit 1997 wird die Frauen-Bundesliga bundesweit nach dem Vorbild der Männer eingleisig, jedoch mit nur zwölf Mannschaften ausgetrag</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213161500 +0000" stop="20261213170000 +0000">
+    <title lang="zh">World Rally Championship</title>
+    <desc>Die preisgekrönte Serie "More than Machine" kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213170000 +0000" stop="20261213171500 +0000">
+    <title lang="zh">Eishockey: NHL</title>
+    <desc>Leon Draisaitl, Nathan MacKinnon, Connor McDavid – die NHL ist gespickt mit Stars, die auf dem Eis für Spektakel sorgen. Sky zeigt die Highlights aus der stärksten Eishockey-Liga der Welt live. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213171500 +0000" stop="20261213175500 +0000">
+    <title lang="zh">NFL</title>
+    <desc>Der nächste große Football-Abend steht bevor: "Guten Abend Football" stimmt die Fans auf die anstehenden NFL-Partien ein. (Senderinfo).</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.skysportsmix.de" start="20261213175500 +0000" stop="20261214000000 +0000">
+    <title lang="zh">American Football: NFL</title>
+    <desc>U. a.: Carolina Panthers – New Orleans Saints Kein Team in der NFC South wies nach zehn Spieltagen eine positive Bilanz vor. Schon in der Vorsaison zog Carolina, das im ersten Saisonduell 20:17 gewann, mit 8:9 Siegen als bestes Team der Division in die Play-offs ein.</desc>
     <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.skysportspremierleague.de" start="20261212000000 +0000" stop="20261212010000 +0000">
@@ -9191,101 +9356,6 @@
     <desc>La mejor cobertura de los encuentros correspondientes a la Liga Colombiana de fútbol.</desc>
     <date>2026-12-13</date>
   </programme>
-  <programme channel="mastro.suria" start="20261211010000 +0000" stop="20261211013000 +0000">
-    <title lang="zh">Upin &amp; Ipin S11 - EP 12</title>
-    <desc>The 11th season of Upin &amp; Ipin' will feature new activities like exploring around the village, getting into the imagination world with the dinosaurs and robots, exploring the sea and many more!</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211013000 +0000" stop="20261211020000 +0000">
-    <title lang="zh">Food Adventure - EP 1</title>
-    <desc>Embark on an epic cilinary adventure across the diverse cities of Indonesia in this captivating documentary series. Join our intrepid hosts as they traverse the archipelago in search of delectable and culturally rish dishes. From bustling street food stalls to hidden gems, each episode unveils the flavors, stories and traditions that make Indonesia cuisine a tantalizing journey worth savoring.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211020000 +0000" stop="20261211030000 +0000">
-    <title lang="zh">Bukan Ipar Sempurna - EP 20</title>
-    <desc>Returning home just in time, Firash rescues Nadhia from Zahin’s assault. As the situation spirals out of control, Farida urges Atma to walk away from Zahin.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211030000 +0000" stop="20261211040000 +0000">
-    <title lang="zh">Di Hatiku Ada Kamu - EP 26</title>
-    <desc>Fitrina confronts Rian and Adif and unexpectedly hurt Adif in the showdown. Afeeq comes clean to Rian and the rest of the family about his conspiracy with Fitrina to destroy Adif and Rian's relationship.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211040000 +0000" stop="20261211050000 +0000">
-    <title lang="zh">Kemelut - EP 5</title>
-    <desc>Kemelut (Life Crisis) Kemelut is a drama series that focuses on the different life crises of an affluent Malay family of four. To the public, Rusdis family is seen as the ideal family With everyone living their own lives, they are trying to keep each other out from their affairs, brewing lies ....</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211050000 +0000" stop="20261211060000 +0000">
-    <title lang="zh">Siapa Jaga Mak? - EP 10</title>
-    <desc>Norliza is ill and an upset Rosmah rejects help from her other children despite being in constant pain. Hasanah is conflicted about Zain's proposal - what about her father? Jamilah falls deeper into depression while Mariam's family begins to reconnect.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211060000 +0000" stop="20261211070000 +0000">
-    <title lang="zh">Aku Jatuh Cinta - EP 7</title>
-    <desc>Alana works tirelessly to support her nearly blind father, Reza, and save for his eye surgery. Her life changes when she falls for Kevin, who hides his wealthy background. As Kevin's ex-girlfriend Lula threatens to expose his secret, their love is tested by deception, family conflict, and Alana's deep distrust of the rich.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211070000 +0000" stop="20261211080000 +0000">
-    <title lang="zh">Jalan S8 - EP 2</title>
-    <desc>Jalan S8 explores past and present wisdoms that has shaped the Malay identity, recognizing its multifaceted nature, and uncovering how it has evolved to influence our present ways of living throughout Singapore South East Asia.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211080000 +0000" stop="20261211090000 +0000">
-    <title lang="zh">Iskandar Chempaka - EP 4</title>
-    <desc>Chempaka is left at a loss when she sees how much Naemah wants Zara to become her daughter-in-law. Later, Naemah goes to great lengths to paint Chempaka as the villain in her marriage to Iskandar.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211090000 +0000" stop="20261211100000 +0000">
-    <title lang="zh">Lara Aishah - EP 38</title>
-    <desc>Aishah grows up in apoverty under the care of her adoptive father, unaware of the dark secret surrounding her birth. Her biological mother, Zurin has spent the last 27 years in prison after being accused of a crime and was led to believe that the baby she gave birth to had died. Upon her release, Zurin is determined to seek revenge on those responsible for sending her to jail and separating her fo</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211100000 +0000" stop="20261211103000 +0000">
-    <title lang="zh">Upin &amp; Ipin S11 - EP 12</title>
-    <desc>The 11th season of Upin &amp; Ipin' will feature new activities like exploring around the village, getting into the imagination world with the dinosaurs and robots, exploring the sea and many more!</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211103000 +0000" stop="20261211110000 +0000">
-    <title lang="zh">Food Adventure - EP 2</title>
-    <desc>Embark on an epic cilinary adventure across the diverse cities of Indonesia in this captivating documentary series. Join our intrepid hosts as they traverse the archipelago in search of delectable and culturally rish dishes. From bustling street food stalls to hidden gems, each episode unveils the flavors, stories and traditions that make Indonesia cuisine a tantalizing journey worth savoring.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211110000 +0000" stop="20261211120000 +0000">
-    <title lang="zh">Bukan Ipar Sempurna - EP 21</title>
-    <desc>Pushed to his limits, Firash makes a shocking decision to marry Zara. He gives Nadhia the painful task of arranging his engagement proposal with Farida’s help.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211120000 +0000" stop="20261211123000 +0000">
-    <title lang="zh">(Live) Berita 2026/2027</title>
-    <desc>Catch the latest local and international news on Suria.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211123000 +0000" stop="20261211130000 +0000">
-    <title lang="zh">Kelab JMJ S6 - EP 2</title>
-    <desc>Discover the joy of language learning through music, games, art, exploration and challenges with the energetic casts of Kelab JMJ!</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211130000 +0000" stop="20261211133000 +0000">
-    <title lang="zh">Ai, Ai, Cef! S2 - EP 5</title>
-    <desc>Two young cooks take charge in the kitchen as they lead masked celebrity assistants through fun cooking challenges - while racing to create the best dish and uncover the Mystery Star behind the mask.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211133000 +0000" stop="20261211153000 +0000">
-    <title lang="zh">Sally Boss</title>
-    <desc>The story about Sally, the leader of Petai Records, who aspired to be the country's famous rock singer but was disappointed when her friends said she has no future in the music industry due to her appearance. Sally managed to form a band through an audition process under the name of the Jemson Band.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211153000 +0000" stop="20261211160000 +0000">
-    <title lang="zh">Berita 2026/2027</title>
-    <desc>Catch the latest local and international news on Suria.</desc>
-    <date>2026-12-11</date>
-  </programme>
-  <programme channel="mastro.suria" start="20261211160000 +0000" stop="20261212000000 +0000">
-    <title lang="zh">End of Transmission</title>
-    <desc>End of Transmission</desc>
-    <date>2026-12-11</date>
-  </programme>
   <programme channel="mastro.suria" start="20261212010000 +0000" stop="20261212013000 +0000">
     <title lang="zh">Skuad Cilik S5 - EP 4</title>
     <desc>Skuad Cilik returns for its fun-filled 5th season! Our three lively hosts are back, ready to interview fascinating guests from all walks of life with their cheeky, unfiltered questions - ones only kids could get away with! But it's not just about talking they'll dive into exciting games, hands-on activities, and quirky challenges, making every episode a playful adventure. With endless curiosity an</desc>
@@ -9380,6 +9450,111 @@
     <title lang="zh">End of Transmission</title>
     <desc>End of Transmission</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213010000 +0000" stop="20261213013000 +0000">
+    <title lang="zh">Skuad Cilik S5 - EP 5</title>
+    <desc>Skuad Cilik returns for its fun-filled 5th season! Our three lively hosts are back, ready to interview fascinating guests from all walks of life with their cheeky, unfiltered questions - ones only kids could get away with! But it's not just about talking they'll dive into exciting games, hands-on activities, and quirky challenges, making every episode a playful adventure. With endless curiosity an</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213013000 +0000" stop="20261213020000 +0000">
+    <title lang="zh">Iconic Season 2 - EP 7</title>
+    <desc>Iconic Season 2 takes you on an enriching journey, diving deeper into the heart of local cultures firmly embedded in the daily lives of communities. Join us as we unveil even more fascinating iconic places and traditions, shedding light on the vibrant tapestry of our world's diverse heritage. Explore the unique stories and experiences that define the essence of these remarkable cultures.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213020000 +0000" stop="20261213023000 +0000">
+    <title lang="zh">Jalan Jalan Season 2 - EP 8</title>
+    <desc>Join our documentary series as we traverse Indonesian cities, uncovering new and exciting places brimming with culture and fun. Embark on an adventure to experience the vibrant heart of Indonesia like never before. Each episode is a captivating journey that immerses you in the local way of life, providing a deeper connection to this enchanting archipelago.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213023000 +0000" stop="20261213030000 +0000">
+    <title lang="zh">Chill &amp; Healing S1 - EP 9</title>
+    <desc>The host will do the usual activities that are done during holidays, such as shopping at places that have traditional characteristics of the city, relaxing in a popular or viral place, taking pictures, and going sightseeing in iconic locations of the area.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213030000 +0000" stop="20261213040000 +0000">
+    <title lang="zh">Zoom Spain - EP 3</title>
+    <desc>The Zoom series is known as a riveting travel series where a dynamic duo of hosts begins an unforgettable adventure, delving into the history, culture, natural wonders, and culinary delights of a new country. From the bustling streets of ancient cities to the serene beauty of hidden landscapes, they uncover the stories and traditions that define each place.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213040000 +0000" stop="20261213050000 +0000">
+    <title lang="zh">Dapur Ngebor - EP 13</title>
+    <desc>The cooking program is hosted by popular Indonesia, Dangdut queen, Inul Daratista. She will cooks a menu in each episode.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213050000 +0000" stop="20261213060000 +0000">
+    <title lang="zh">Chinta Wrong Direction - EP 15</title>
+    <desc>Saiful’s scheme to make Akid doubt Chinta’s loyalty begins to work, fueling Akid’s growing suspicions of her infidelity. Meanwhile, Raja Haidar makes a decision to divorce Shima.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213060000 +0000" stop="20261213070000 +0000">
+    <title lang="zh">Chinta Wrong Direction - EP 16</title>
+    <desc>Wrecked with guilt, Akid struggles as Chinta recovers in the hospital after Rodin’s attack. Seha’s constant concern for Chinta fuels Farah’s frustration. Meanwhile, Saiful seizes the moment, trying to win Chinta back.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213070000 +0000" stop="20261213080000 +0000">
+    <title lang="zh">Travelawak Projek Bapak Bapak S3 - EP 10</title>
+    <desc>Projek Bapak Bapak S3 returns with a new twist this time they are travelling to Dubai and Korea. Will they survive a double location adventure with jet lag, language barriers and crazier challenges?</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213080000 +0000" stop="20261213090000 +0000">
+    <title lang="zh">Anom Suraya - EP 1</title>
+    <desc>Anom dreams of leaving for Kuala Lumpur in search of a better life but soon realises that the opportunity she applied for is not what she had hoped for. Will she decide to leave?</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213090000 +0000" stop="20261213100000 +0000">
+    <title lang="zh">Bercakap dengan Jun - EP 10</title>
+    <desc>Upon receiving an emergency call from Naurah, Jun returns home and finds Saigon dead, Lily unconscious and Ranum missing.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213100000 +0000" stop="20261213103000 +0000">
+    <title lang="zh">Skuad Cilik S5 - EP 5</title>
+    <desc>Skuad Cilik returns for its fun-filled 5th season! Our three lively hosts are back, ready to interview fascinating guests from all walks of life with their cheeky, unfiltered questions - ones only kids could get away with! But it's not just about talking they'll dive into exciting games, hands-on activities, and quirky challenges, making every episode a playful adventure. With endless curiosity an</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213103000 +0000" stop="20261213110000 +0000">
+    <title lang="zh">Iconic Season 2 - EP 8</title>
+    <desc>Iconic Season 2 takes you on an enriching journey, diving deeper into the heart of local cultures firmly embedded in the daily lives of communities. Join us as we unveil even more fascinating iconic places and traditions, shedding light on the vibrant tapestry of our world's diverse heritage. Explore the unique stories and experiences that define the essence of these remarkable cultures.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213110000 +0000" stop="20261213120000 +0000">
+    <title lang="zh">Dapur Ngebor - EP 13</title>
+    <desc>The cooking program is hosted by popular Indonesia, Dangdut queen, Inul Daratista. She will cooks a menu in each episode.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213120000 +0000" stop="20261213123000 +0000">
+    <title lang="zh">(Live) Berita 2026/2027</title>
+    <desc>Catch the latest local and international news on Suria.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213123000 +0000" stop="20261213130000 +0000">
+    <title lang="zh">Kek &amp; Pastri - EP 13</title>
+    <desc>Kek &amp; Pastri features Dr Ezani and Nabila Huda creating innovative desserts and pastries inspired by local ingredients, especially from Sarawak. Each episode is enlivened by celebrity guests, lighthearted situations and humour, while sharing simple techniques, creative recipe improvisations and delicious modern treats suitable for all audiences.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213130000 +0000" stop="20261213133000 +0000">
+    <title lang="zh">You Know Nothing About Cooking - EP 14</title>
+    <desc>Sherry Al Hadad is on a mission to entertain her celebrity friends, but she has zero cooking skills! She turns to foster mum, Datin Marlia Musa for help.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213133000 +0000" stop="20261213143000 +0000">
+    <title lang="zh">Anom Suraya - EP 2</title>
+    <desc>Anom befriends Badrul, and the two bond over their shared love of music. However, Badrul’s unpredictable temper catches Anom off guard.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213143000 +0000" stop="20261213153000 +0000">
+    <title lang="zh">Takdir Itu Milik Aku - EP 43</title>
+    <desc>Azura remains unsettled by how easily Dian seems to have moved on from her painful past with Zarif. Determined to reach Zarif, she encourages Rahman to rekindle his friendship with Zul. Zarif pleads with Maryam to ensure Shima doesn’t reveal Dian’s past to her.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213153000 +0000" stop="20261213160000 +0000">
+    <title lang="zh">Berita 2026/2027</title>
+    <desc>Catch the latest local and international news on Suria.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.suria" start="20261213160000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">End of Transmission</title>
+    <desc>End of Transmission</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.vasantham" start="20261212010000 +0000" stop="20261212013000 +0000">
     <title lang="zh">Chhota Start-Up - EP 3</title>
@@ -9566,10 +9741,75 @@
     <desc>Bringing the best in television.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.mnplus" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.mnplus" start="20261212153000 +0000" stop="20261212174000 +0000">
     <title lang="zh">Movie</title>
     <desc>Bringing the best in television.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261212174000 +0000" stop="20261212194000 +0000">
+    <title lang="zh">Southpaw</title>
+    <desc>After a devastating accident shatters his world, a once-celebrated champion boxer spirals into a destructive abyss. Subsequently, he decides to fight for his daughter and revive his fading career.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261212194000 +0000" stop="20261212212200 +0000">
+    <title lang="zh">The Necessary Death of Charlie Countryman</title>
+    <desc>Charlie's deceased mum's spirit sends him to Bucharest, where he fulfils a promise to a fellow passenger who dies mid-flight.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261212212200 +0000" stop="20261212213000 +0000">
+    <title lang="zh">Shreya Dhanwantry; The Love Laugh Live Show</title>
+    <desc>The all-rounder, actress, writer, model, engineer and Terminator maniac, Shreya Dhanwanthary, talks about her hard work, her love life, her projects, the turning point for her career and much more.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261212213000 +0000" stop="20261212232400 +0000">
+    <title lang="zh">Spotlight</title>
+    <desc>Martin Baron joins the Boston Globe as an editor and pushes four journalists to pursue a story about the child molestation charges against the local church.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261212232400 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Boychoir</title>
+    <desc>A demanding choir master at an elite East Coast boarding school pushes a gifted but troubled orphan to fulfil his true potential.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213010900 +0000" stop="20261213031500 +0000">
+    <title lang="zh">Philadelphia</title>
+    <desc>When a man with HIV is fired by his law firm because of his condition, he hires a homophobic small-time lawyer as the only willing advocate for a wrongful dismissal suit.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213031500 +0000" stop="20261213052100 +0000">
+    <title lang="zh">Kill Bill Vol - II</title>
+    <desc>The Bride, who's now pregnant, sets off to kill her ex-boss and lover Bill, his brother, Budd the bouncer, and one-eyed Elle.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213052100 +0000" stop="20261213071600 +0000">
+    <title lang="zh">The Danish Girl</title>
+    <desc>Artist Gerda Wegener asks her husband Einar to pose as a female model for a painting. Things take an unexpected turn when this act triggers Einar to reignite his suppressed identities.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213071600 +0000" stop="20261213092300 +0000">
+    <title lang="zh">Pride and Prejudice</title>
+    <desc>While wealthy suitors excite her ambitious mother, independent Elizabeth Bennet cleverly counters proud Mr Darcy. Consequently, sharp debates ensue.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213092300 +0000" stop="20261213105400 +0000">
+    <title lang="zh">Jennifer Lopez: Dance Again</title>
+    <desc>Documentary follows Jennifer Lopez's personal and professional journey during her first global tour. Later, it reveals behind-the-scenes moments on and off-stage.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213105400 +0000" stop="20261213133100 +0000">
+    <title lang="zh">Gangs of New York</title>
+    <desc>After witnessing the horrifying murder of his father, a young man sets out to seek retribution and attempts to bring down a crime lord.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213133100 +0000" stop="20261213153000 +0000">
+    <title lang="zh">Silver Linings Playbook</title>
+    <desc>After spending eight months in a mental institution, a man tries to start a new life.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnplus" start="20261213153000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Speed Kills</title>
+    <desc>Wealthy speedboat racer Ben Aronoff leads a secret life that lands him in trouble with both law enforcement and drug lords.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.moviesnow" start="20261212003000 +0000" stop="20261212033000 +0000">
     <title lang="zh">Movie To Be Announced</title>
@@ -9596,10 +9836,85 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.moviesnow" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.moviesnow" start="20261212153000 +0000" stop="20261212170400 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212170400 +0000" stop="20261212183100 +0000">
+    <title lang="zh">Shrek 2</title>
+    <desc>When Shrek and Fiona return from their honeymoon, they are invited by Fiona's parents to celebrate their union. However, trouble invades the paradise when Fiona's father tries to separate the couple.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212183100 +0000" stop="20261212195900 +0000">
+    <title lang="zh">I Am Wrath</title>
+    <desc>After corrupt cops are unable to catch his wife's killers, Stanley, an unemployed man, teams up with an old friend to avenge her death.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212195900 +0000" stop="20261212213000 +0000">
+    <title lang="zh">Hunt to Kill</title>
+    <desc>Jim Rhodes, a U.S. Border Patrol agent, stays with his rebellious daughter in the mountains of Montana. However, things go south when the father-daughter duo are kidnapped by a crew of gangsters.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212213000 +0000" stop="20261212214100 +0000">
+    <title lang="zh">Neha Dhupia; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212214100 +0000" stop="20261212222500 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261212222500 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Ten</title>
+    <desc>John Wharton, the captain of an elite task force, raids a safe house owned by one of the most lethal drug cartels with his team. Though the mission is successful, death awaits them.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213000700 +0000" stop="20261213014800 +0000">
+    <title lang="zh">No Escape</title>
+    <desc>Jack Dwyer and his family move to a country in Southeast Asia. However, a sudden and violent uprising forces them to flee or risk being executed.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213014800 +0000" stop="20261213032400 +0000">
+    <title lang="zh">Rambo 1 - First Blood</title>
+    <desc>A Vietnam War veteran arrives in a small town but faces hostility from the local sheriff, leading to a tense conflict where survival instincts and combat skills take over.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213032400 +0000" stop="20261213053800 +0000">
+    <title lang="zh">The Hulk</title>
+    <desc>Bruce Banner, a genetics researcher with a tragic past, suffers an accident that causes him to transform into a raging green monster when he gets angry.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213053800 +0000" stop="20261213073400 +0000">
+    <title lang="zh">Kong: Skull Island</title>
+    <desc>A crew that reaches Skull Island to map it, is attacked by a humongous ape. The survivors then regroup to find out more about the ape, the island's natives and underground monsters.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213073400 +0000" stop="20261213095100 +0000">
+    <title lang="zh">Terminator Two: Judgment Day</title>
+    <desc>John, son of Sarah Connor, sends a reprogrammed Terminator to protect his younger self, who also holds the key to humanity's survival, from the T-1000, an advanced robot created by Skynet.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213095100 +0000" stop="20261213111900 +0000">
+    <title lang="zh">Despicable Me 3</title>
+    <desc>After losing his job at the Anti-Villain League, Gru meets his estranged twin brother. Soon, the brothers find themselves locking horns with a child artist-turned-villain.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213111900 +0000" stop="20261213132600 +0000">
+    <title lang="zh">Godzilla: King of the Monster</title>
+    <desc>A legendary monster named King Ghidorah awakens Rodan, as well as other titans, to destroy the world. To defeat them, the crypto-zoological organisation Monarch must rely on the almighty Godzilla.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213132600 +0000" stop="20261213151500 +0000">
+    <title lang="zh">The Nun II</title>
+    <desc>In 1956 France, Sister Irene faces the terrifying demon Valak, racing against time to save a convent and the surrounding community from evil.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.moviesnow" start="20261213151500 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Kung Fu Panda 3 3D</title>
+    <desc>Po, the Dragon Warrior, struggles to train a group of clumsy pandas in martial arts and prepare them to battle against Kai, an evil supernatural warrior.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.mnx" start="20261212003000 +0000" stop="20261212033000 +0000">
     <title lang="zh">Movie To Be Announced</title>
@@ -9626,10 +9941,85 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.mnx" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.mnx" start="20261212153000 +0000" stop="20261212170100 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212170100 +0000" stop="20261212193300 +0000">
+    <title lang="zh">Dune: The IMAX 2D Experience</title>
+    <desc>Paul, the young scion of House Atreides, faces troubling visions of the future. Meanwhile, his family fights to gain control over Arrakis, the only source of the valuable spice melange.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212193300 +0000" stop="20261212210800 +0000">
+    <title lang="zh">The Trust</title>
+    <desc>Two financially stressed police officers discover that a petty drug dealer has hidden large amounts of money in a safe, and they plot to steal it. However, things do not go as planned.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212210800 +0000" stop="20261212225000 +0000">
+    <title lang="zh">Rogue Warfare</title>
+    <desc>Elite soldiers from around the world unite to fight a terrorist network threatening global security with a new approach.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212225000 +0000" stop="20261212230100 +0000">
+    <title lang="zh">Shaan; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212230100 +0000" stop="20261212231400 +0000">
+    <title lang="zh">Maanvi &amp; Kriti; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261212231400 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Mune: Guardian of the Moon</title>
+    <desc>Necross, the former guardian of the sun, turns evil and steals it. Now, Mune, Glim and Sohone, three friends, must work together to retrieve it from him.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213004100 +0000" stop="20261213021900 +0000">
+    <title lang="zh">Knockout</title>
+    <desc>Dan Barnes, a former professional boxer, takes up the responsibility to coach Matthew Miller, a teenager who is repeatedly bullied by a school boxing champion and his friends.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213021900 +0000" stop="20261213044100 +0000">
+    <title lang="zh">Hunger Games 2</title>
+    <desc>After their victory in the 74th Hunger Games, Katniss and Peeta must participate in the 75th Annual Hunger Games, featuring all its previous winners.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213044100 +0000" stop="20261213062900 +0000">
+    <title lang="zh">Snowpiercer</title>
+    <desc>New power dynamics emerge amongst the survivors of the second ice age when they board a train travelling across the globe.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213062900 +0000" stop="20261213075900 +0000">
+    <title lang="zh">Johnny English Strikes Again</title>
+    <desc>When a hacker reveals the identities of Britain's undercover agents, British agent Johnny English springs back into action and must overcome the challenges of modern technology.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213075900 +0000" stop="20261213094500 +0000">
+    <title lang="zh">The Mummy</title>
+    <desc>An ancient princess is awakened from her crypt beneath the desert, bringing with her malevolence grown over millennia and terrors that defy human comprehension.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213094500 +0000" stop="20261213115200 +0000">
+    <title lang="zh">Spider-Man 2</title>
+    <desc>After losing his job, lover and his powers, Peter Parker feels dissatisfied with his life. Soon, amidst all this chaos, he also has to fight Doctor Octavius who poses a threat to the New York.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213115200 +0000" stop="20261213135800 +0000">
+    <title lang="zh">Now You See Me: The Second Act</title>
+    <desc>Dylan secretly guides the Horsemen as they reappear with a bold plan, only to be drawn into a tech billionaire's twisted scheme involving a powerful data chip.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213135800 +0000" stop="20261213153000 +0000">
+    <title lang="zh">Shrek Forever After 3D</title>
+    <desc>Shrek is tired of his domesticated life and makes a deal with Rumpelstiltskin to live one day as a free ogre. But, this puts him in a dark alternate timeline where he never met his wife or friends.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.mnx" start="20261213153000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">Doom</title>
+    <desc>Space Marines travel to Mars to inspect a remote research base. Consequently, lethal killing machines launch a devastating ambush.</desc>
+    <date>2026-12-13</date>
   </programme>
   <programme channel="mastro.romedynow" start="20261212015000 +0000" stop="20261212031900 +0000">
     <title lang="zh">Movie To Be Announced</title>
@@ -9671,9 +10061,84 @@
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
   </programme>
-  <programme channel="mastro.romedynow" start="20261212153000 +0000" stop="20261213000000 +0000">
+  <programme channel="mastro.romedynow" start="20261212153000 +0000" stop="20261212173700 +0000">
     <title lang="zh">Movie To Be Announced</title>
     <desc>Bringing the best in cinema.</desc>
     <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261212173700 +0000" stop="20261212190600 +0000">
+    <title lang="zh">Liar Liar</title>
+    <desc>Fletcher Reede is a successful defence lawyer who has greatly benefitted from the habit of lying. His life takes an ugly turn when his son wishes for him to become incapable of lying for a day.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261212190600 +0000" stop="20261212210100 +0000">
+    <title lang="zh">Blended</title>
+    <desc>After a terrible blind date, Jim and Lauren find themselves stranded at a resort together with their respective children. However, the two soon start developing feelings for each other.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261212210100 +0000" stop="20261212214500 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261212214500 +0000" stop="20261212232000 +0000">
+    <title lang="zh">America's Sweethearts</title>
+    <desc>When Kiki helps facilitate a final public appearance between her famous boss and her estranged husband, she experiences an unexpected spark of attraction and falls for him.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261212232000 +0000" stop="20261213000000 +0000">
+    <title lang="zh">Maid in Manhattan</title>
+    <desc>The heir to a political dynasty falls for a hotel maid who is also single mother, thinking of her to be a socialite. However, both realise that they are completely different as the truth comes out.</desc>
+    <date>2026-12-12</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213010400 +0000" stop="20261213015000 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213015000 +0000" stop="20261213023500 +0000">
+    <title lang="zh">Live - Mandira Bedi; The Love Laugh Live Show</title>
+    <desc>The host invites prominent personalities and engages them in candid conversations about their personal and professional lives.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213023500 +0000" stop="20261213041500 +0000">
+    <title lang="zh">Bridget Jones's Diary</title>
+    <desc>A neurotic thirty-something woman resolves to finally take control of her life once and for all, while looking for h love.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213041500 +0000" stop="20261213061500 +0000">
+    <title lang="zh">Instant Family</title>
+    <desc>Pete and Ellie Wagner, a couple, decide to adopt three siblings Lizzie, Juan and Lita. But trouble knocks at their door when the children's troublesome birth mother is back in the frame.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213061500 +0000" stop="20261213075400 +0000">
+    <title lang="zh">Forgetting Sarah Marshall</title>
+    <desc>After he is jilted by his television star girlfriend for another guy, a struggling musician runs off to Hawaii on a vacation only to find his ex staying in the same hotel with her new man.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213075400 +0000" stop="20261213094600 +0000">
+    <title lang="zh">Definitely, Maybe</title>
+    <desc>Eager to know how her soon-to-be divorced parents met, Maya listens to her father, who shares his past romantic relationships and how he ended up marrying her mother.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213094600 +0000" stop="20261213113800 +0000">
+    <title lang="zh">What's Love Got to Do with It?</title>
+    <desc>Filmmaker Zoe Stevenson documents her Pakistani best friend's journey to an arranged marriage. Over time, the process begins to make her challenge her own attitudes towards relationships.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213113800 +0000" stop="20261213133400 +0000">
+    <title lang="zh">Miss Congeniality 2: Armed and Fabulous</title>
+    <desc>Gracie Hart gives up being an FBI field agent to become the public face of the bureau. However, when two of her friends get kidnapped in Las Vegas, she sets out to rescue them, defying direct orders.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213133400 +0000" stop="20261213153000 +0000">
+    <title lang="zh">New Year's Eve</title>
+    <desc>As the New Year approaches, the eve results in a distinct variety of couples and single people's journeys and stories intertwining.</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="mastro.romedynow" start="20261213153000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">How to Lose a Guy in 10 Days</title>
+    <desc>An advice columnist attempts to make a man dump her in 10 days, but he makes a bet with his boss that he will make her fall in love with him.</desc>
+    <date>2026-12-13</date>
   </programme>
 </tv>
