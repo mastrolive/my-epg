@@ -26,11 +26,8 @@ jobs:
 
           CHANNEL_MAP = {
               "ANTV.id@SD": "mastro.antv",
-              "BioskopIndonesia.id@SD": "mastro.bioskopindonesia",
               "DAAITV.id@SD": "mastro.daaitv",
-              "DuniaLain.id@SD": "mastro.dunialain",
               "GTV.id@SD": "mastro.gtv",
-              "IMC.id@SD": "mastro.imc",
               "Indosiar.id@SD": "mastro.indosiar",
               "MDTV.id@HD": "mastro.mdtv",
               "MNCTV.id@SD": "mastro.mnctv",
@@ -42,7 +39,6 @@ jobs:
               "TransTV.id@SD": "mastro.transtv",
               "Trans7.id@SD": "mastro.trans7",
               "TVRI.id@SD": "mastro.tvri",
-              "VisionPrime.id@SD": "mastro.visionprime",
               "KompasTV.id@SD": "mastro.kompastv",
               "iNews.id@SD": "mastro.inews",
               "MetroTV.id@SD": "mastro.metrotv",
@@ -50,9 +46,7 @@ jobs:
               "NHKWorldJapan.jp@SD": "mastro.nhkworld",
               "KIX.hk@SD": "mastro.kix",
               "MentariTV.id@SD": "mastro.mentaritv",
-              "SoccerChannel.id@SD": "mastro.soccer",
-              "Sportstars.id@SD": "mastro.sportstars",
-              "Sportstars2.id@SD": "mastro.sportstars2"
+              "ZeeBioskop.id@SD": "mastro.zeebioskop"
           }
 
           tree = ET.parse("source_guide.xml")
