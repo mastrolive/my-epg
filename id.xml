@@ -1,13 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv date="20261218">
-  <channel id="mastro.bioskopindonesia">
-    <display-name>Bioskop Indonesia</display-name>
-    <icon src="https://i.imgur.com/8gdyddg.png" />
-  </channel>
-  <channel id="mastro.dunialain">
-    <display-name>Dunia Lain</display-name>
-    <icon src="https://i.imgur.com/XgIuU7M.png" />
-  </channel>
   <channel id="mastro.tvri">
     <display-name>TVRI</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" />
@@ -95,10 +87,6 @@
     <display-name>GTV</display-name>
     <icon src="https://i.imgur.com/jjuKnYs.png" />
   </channel>
-  <channel id="mastro.imc">
-    <display-name>IMC</display-name>
-    <icon src="https://i.postimg.cc/RhrVvp29/4r2D8xN.png" />
-  </channel>
   <channel id="mastro.indosiar">
     <display-name>Indosiar</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png" />
@@ -150,18 +138,6 @@
     <display-name>SCTV</display-name>
     <icon src="https://i.imgur.com/EMmOvnQ.png" />
   </channel>
-  <channel id="mastro.soccer">
-    <display-name>Soccer Channel</display-name>
-    <icon src="https://i.imgur.com/wuduAXD.png" />
-  </channel>
-  <channel id="mastro.sportstars">
-    <display-name>Sportstars</display-name>
-    <icon src="https://i.postimg.cc/ydthvytz/Sportstars.png" />
-  </channel>
-  <channel id="mastro.sportstars2">
-    <display-name>Sportstars 2</display-name>
-    <icon src="https://i.postimg.cc/MHB74jJf/Sportstars-2.png" />
-  </channel>
   <channel id="mastro.trans7">
     <display-name>Trans7</display-name>
     <icon src="https://i.imgur.com/fAbGImS.png" />
@@ -178,9 +154,9 @@
     <display-name>TVRI</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" />
   </channel>
-  <channel id="mastro.visionprime">
-    <display-name>Vision Prime</display-name>
-    <icon src="https://i.imgur.com/dKnWI2O.png" />
+  <channel id="mastro.zeebioskop">
+    <display-name>Zee Bioskop</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Zee_Bioskop_%282025%29.svg" />
   </channel>
   <programme start="20261217204000 +0000" stop="20261217212900 +0000" channel="mastro.antv">
     <title lang="id">Bikin Mewek</title>
@@ -504,96 +480,6 @@
     <category lang="id">Series</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217213000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Bacaan Al-Quran Habibah</title>
-  </programme>
-  <programme start="20261217213000 +0000" stop="20261217230000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Gara Gara Kitab</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218003000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Saka Si Manusia Ikan</title>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218020000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Putri Keong Mas</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218033000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Mantan Pacarku Superhero</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218050000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Diborgol Cinta</title>
-  </programme>
-  <programme start="20261218050000 +0000" stop="20261218063000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Toko Kr.Amat Kamera Masa Lalu</title>
-  </programme>
-  <programme start="20261218063000 +0000" stop="20261218080000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Cinta Dalam Dompet</title>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218093000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Jubah Tak Kasat Mata</title>
-  </programme>
-  <programme start="20261218093000 +0000" stop="20261218110000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Silat Boy The Series 5</title>
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218123000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Pacar Lama Bersemi Kembali</title>
-  </programme>
-  <programme start="20261218123000 +0000" stop="20261218140000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Misteri Di Rusun 313</title>
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218153000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Sepatu Roda Gila</title>
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218170000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Manusia Ikan Jatuh Cinta</title>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218183000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Petaka Penyihir Cinta</title>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218200000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Undangan Kampung Ronggeng</title>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218213000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Misteri Resep Kaya</title>
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218230000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Pembalap Insyaf</title>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219003000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Pangeran Kodok</title>
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219020000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Jeritan Kamar Terlarang</title>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219033000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Manusia Ikan Jatuh Cinta</title>
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219050000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Cinta Lutung Kasarung</title>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219063000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Catatan Bodyguard Si Boy</title>
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219080000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Kalau Lupa Jangan Cinta</title>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219093000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Pejantan Tanggung 01</title>
-  </programme>
-  <programme start="20261219093000 +0000" stop="20261219110000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Silat Boy The Series 1</title>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219123000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Cintaku Di Kejar Cicilan</title>
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219140000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Queen Of Comblang</title>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219153000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">7 Hari Kemudian</title>
-  </programme>
-  <programme start="20261219153000 +0000" stop="20261219170000 +0000" channel="mastro.bioskopindonesia">
-    <title lang="id">Mantan Yang Tak Diundang</title>
-  </programme>
   <programme start="20261217170000 +0000" stop="20261217223000 +0000" channel="mastro.daaitv">
     <title lang="id">Sign Off</title>
     <desc lang="id">Sign Off</desc>
@@ -903,222 +789,6 @@
   <programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="mastro.daaitv">
     <title lang="id">Podcast Nusantara</title>
     <image>https://thumbor.prod.vidiocdn.com/4PJ71rUqCD8qR8nD-wR83hKGLDw=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6482/daai-tv-83240c.jpg</image>
-  </programme>
-  <programme start="20261217204500 +0000" stop="20261217213000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ghost Hunter</title>
-  </programme>
-  <programme start="20261217213000 +0000" stop="20261217221500 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261217221500 +0000" stop="20261217230000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kisah Nyata</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="mastro.dunialain">
-    <title lang="id">Pajri</title>
-  </programme>
-  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="mastro.dunialain">
-    <title lang="id">El Adventure Camping Horor</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Tempat Angker</title>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="mastro.dunialain">
-    <title lang="id">Project Malam</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Dunia</title>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="mastro.dunialain">
-    <title lang="id">Zona Angker 2018</title>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218033000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kumis</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ssstt Jangan Sendirian</title>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218041500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261218041500 +0000" stop="20261218044500 +0000" channel="mastro.dunialain">
-    <title lang="id">El Adventure Camping Horor</title>
-  </programme>
-  <programme start="20261218044500 +0000" stop="20261218053000 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="mastro.dunialain">
-    <title lang="id">Pajri</title>
-  </programme>
-  <programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Tempat Angker</title>
-  </programme>
-  <programme start="20261218063000 +0000" stop="20261218071500 +0000" channel="mastro.dunialain">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261218071500 +0000" stop="20261218074500 +0000" channel="mastro.dunialain">
-    <title lang="id">Project Malam</title>
-  </programme>
-  <programme start="20261218074500 +0000" stop="20261218081500 +0000" channel="mastro.dunialain">
-    <title lang="id">Dua Dunia</title>
-  </programme>
-  <programme start="20261218081500 +0000" stop="20261218091500 +0000" channel="mastro.dunialain">
-    <title lang="id">Zona Angker 2018</title>
-  </programme>
-  <programme start="20261218091500 +0000" stop="20261218101500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kumis</title>
-  </programme>
-  <programme start="20261218101500 +0000" stop="20261218110000 +0000" channel="mastro.dunialain">
-    <title lang="id">Yang Tak Terungkap</title>
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218114500 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261218114500 +0000" stop="20261218121500 +0000" channel="mastro.dunialain">
-    <title lang="id">Pajri</title>
-  </programme>
-  <programme start="20261218121500 +0000" stop="20261218124500 +0000" channel="mastro.dunialain">
-    <title lang="id">Project Malam</title>
-  </programme>
-  <programme start="20261218124500 +0000" stop="20261218133000 +0000" channel="mastro.dunialain">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Tempat Angker</title>
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218143000 +0000" channel="mastro.dunialain">
-    <title lang="id">El Adventure Camping Horor</title>
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Dunia</title>
-  </programme>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="mastro.dunialain">
-    <title lang="id">Zona Angker 2018</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kumis</title>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218174500 +0000" channel="mastro.dunialain">
-    <title lang="id">Yang Tak Terungkap</title>
-  </programme>
-  <programme start="20261218174500 +0000" stop="20261218180000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218184500 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261218184500 +0000" stop="20261218193000 +0000" channel="mastro.dunialain">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Dunia</title>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="mastro.dunialain">
-    <title lang="id">Pajri</title>
-  </programme>
-  <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="mastro.dunialain">
-    <title lang="id">El Adventure Camping Horor</title>
-  </programme>
-  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ssstt Jangan Sendirian</title>
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218221500 +0000" channel="mastro.dunialain">
-    <title lang="id">Gerbang Dunia Lain</title>
-  </programme>
-  <programme start="20261218221500 +0000" stop="20261218230000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ghost Hunter</title>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261218231500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261218231500 +0000" stop="20261219000000 +0000" channel="mastro.dunialain">
-    <title lang="id">Gost</title>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219004500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kisah Nyata</title>
-  </programme>
-  <programme start="20261219004500 +0000" stop="20261219011500 +0000" channel="mastro.dunialain">
-    <title lang="id">Dua Dunia</title>
-  </programme>
-  <programme start="20261219011500 +0000" stop="20261219014500 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Tempat Angker</title>
-  </programme>
-  <programme start="20261219014500 +0000" stop="20261219021500 +0000" channel="mastro.dunialain">
-    <title lang="id">Project Malam</title>
-  </programme>
-  <programme start="20261219021500 +0000" stop="20261219024500 +0000" channel="mastro.dunialain">
-    <title lang="id">Seram</title>
-  </programme>
-  <programme start="20261219024500 +0000" stop="20261219033000 +0000" channel="mastro.dunialain">
-    <title lang="id">Jangan Nonton Sendirian</title>
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219041500 +0000" channel="mastro.dunialain">
-    <title lang="id">Yang Tak Terungkap</title>
-  </programme>
-  <programme start="20261219041500 +0000" stop="20261219043000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219051500 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261219051500 +0000" stop="20261219060000 +0000" channel="mastro.dunialain">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Dunia</title>
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="mastro.dunialain">
-    <title lang="id">El Adventure Camping Horor</title>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="mastro.dunialain">
-    <title lang="id">Pajri</title>
-  </programme>
-  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ssstt Jangan Sendirian</title>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219084500 +0000" channel="mastro.dunialain">
-    <title lang="id">Gerbang Dunia Lain</title>
-  </programme>
-  <programme start="20261219084500 +0000" stop="20261219093000 +0000" channel="mastro.dunialain">
-    <title lang="id">Ghost Hunter</title>
-  </programme>
-  <programme start="20261219093000 +0000" stop="20261219094500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261219094500 +0000" stop="20261219103000 +0000" channel="mastro.dunialain">
-    <title lang="id">Gost</title>
-  </programme>
-  <programme start="20261219103000 +0000" stop="20261219111500 +0000" channel="mastro.dunialain">
-    <title lang="id">Kisah Nyata</title>
-  </programme>
-  <programme start="20261219111500 +0000" stop="20261219114500 +0000" channel="mastro.dunialain">
-    <title lang="id">Dua Dunia</title>
-  </programme>
-  <programme start="20261219114500 +0000" stop="20261219121500 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Tempat Angker</title>
-  </programme>
-  <programme start="20261219121500 +0000" stop="20261219124500 +0000" channel="mastro.dunialain">
-    <title lang="id">Warisan Gelap Nusantara</title>
-  </programme>
-  <programme start="20261219124500 +0000" stop="20261219131500 +0000" channel="mastro.dunialain">
-    <title lang="id">Ssstt Jangan Sendirian</title>
-  </programme>
-  <programme start="20261219131500 +0000" stop="20261219140000 +0000" channel="mastro.dunialain">
-    <title lang="id">Jangan Nonton Sendirian</title>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219144500 +0000" channel="mastro.dunialain">
-    <title lang="id">Yang Tak Terungkap</title>
-  </programme>
-  <programme start="20261219144500 +0000" stop="20261219150000 +0000" channel="mastro.dunialain">
-    <title lang="id">Kabar Mistis S2</title>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219154500 +0000" channel="mastro.dunialain">
-    <title lang="id">Centhini</title>
-  </programme>
-  <programme start="20261219154500 +0000" stop="20261219163000 +0000" channel="mastro.dunialain">
-    <title lang="id">Secret Story</title>
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="mastro.dunialain">
-    <title lang="id">Misteri Dunia</title>
   </programme>
   <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="mastro.gtv">
     <title lang="id">Amazing Entertainment : Petualangan Fantasi</title>
@@ -7388,521 +7058,6 @@
     <category lang="id">Culture</category>
     <category lang="id">Misc</category>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218013000 +0000" channel="mastro.soccer">
-    <title lang="id">DFB Pokal 2026/27: HSV Vs SGE</title>
-    <desc lang="id">Hamburg mengandalkan dukungan suporter dan semangat menyerang, sementara Frankfurt memiliki pengalaman Bundesliga, kekuatan fisik, serta kemampuan menciptakan peluang dengan cepat.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218033000 +0000" channel="mastro.soccer">
-    <title lang="id">Timnas Spesial: IDN Vs PHI</title>
-    <desc lang="id">Timnas Spesial: IDN Vs PHI mempertemukan Indonesia yang mengandalkan kecepatan, pressing dan kreativitas lini depan dengan Filipina yang memiliki kekuatan fisik, organisasi permainan serta ancaman dari bola mati.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="mastro.soccer">
-    <title lang="id">Extra Time</title>
-    <desc lang="id">cuplikan klip klip terbaik sepakbola luar dan dalam negeri yang mengangkat segala hal berkatian dengan dunia sepakbola</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="mastro.soccer">
-    <title lang="id">ACL Elite 2026/27: AIN Vs NAS</title>
-    <desc lang="id">Al Ain FC, salah satu klub tersukses di sepak bola Asia, menghadapi wakil Arab Saudi, Al Nassr FC, yang diperkuat pemain-pemain berpengalaman internasional. Kedua tim berusaha menunjukkan kekuatan serangan dan kualitas strategi untuk meraih kemenangan penting.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga 2026/27: SGE Vs KOE</title>
-    <desc lang="id">Bundesliga 2026/27: Eintracht Frankfurt vs 1. FC Cologne mempertemukan dua klub Jerman yang bersaing memperebutkan poin penting di liga. Frankfurt akan mengandalkan kekuatan serangan, dukungan suporter kandang, dan transisi cepat, sementara Cologne berusaha memberikan perlawanan melalui kedisiplinan pertahanan, kerja sama tim, dan serangan balik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="mastro.soccer">
-    <title lang="id">Timnas Spesial: KSA Vs IDN</title>
-    <desc lang="id">Arab Saudi (KSA) menghadapi Indonesia (IDN) dalam pertandingan sepak bola internasional. Karena Arab Saudi tercantum sebagai tim pertama sekaligus tuan rumah, pertandingan berlangsung di Arab Saudi. Laga ini menjadi pertemuan menarik antara dua negara sepak bola di kawasan Asia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="mastro.soccer">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218124500 +0000" channel="mastro.soccer">
-    <title lang="id">Shopee Cup 26/27: PSB Vs JDT</title>
-    <desc lang="id">Shopee Cup 2026/27: Persib Bandung vs Johor Darul Ta'zim mempertemukan dua klub unggulan dari Indonesia dan Malaysia. Persib akan mengandalkan dukungan suporter, kombinasi serangan, dan semangat tim, sementara Johor Darul Ta'zim mengandalkan kualitas skuad, kemampuan teknik, dan pengalaman di kompetisi regional.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218124500 +0000" stop="20261218143000 +0000" channel="mastro.soccer">
-    <title lang="id">ACL Two 2026/27: HUS Vs SEB</title>
-    <desc lang="id">ACL Two 2026/27: Al Hussein vs Sepahan mempertemukan klub asal Yordania dan Iran. Al Hussein akan berusaha memanfaatkan semangat menyerang dan keuntungan sebagai tuan rumah, sementara Sepahan mengandalkan pengalaman, organisasi taktik, dan kemampuan teknik untuk menghadapi lawannya.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218163000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga 2026/27: SGE Vs KOE</title>
-    <desc lang="id">Bundesliga 2026/27: Eintracht Frankfurt vs 1. FC Cologne mempertemukan dua klub Jerman yang bersaing memperebutkan poin penting di liga. Frankfurt akan mengandalkan kekuatan serangan, dukungan suporter kandang, dan transisi cepat, sementara Cologne berusaha memberikan perlawanan melalui kedisiplinan pertahanan, kerja sama tim, dan serangan balik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218183000 +0000" channel="mastro.soccer">
-    <title lang="id">Timnas Spesial: KSA Vs IDN</title>
-    <desc lang="id">Arab Saudi (KSA) menghadapi Indonesia (IDN) dalam pertandingan sepak bola internasional. Karena Arab Saudi tercantum sebagai tim pertama sekaligus tuan rumah, pertandingan berlangsung di Arab Saudi. Laga ini menjadi pertemuan menarik antara dua negara sepak bola di kawasan Asia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="mastro.soccer">
-    <title lang="id">Extra Time</title>
-    <desc lang="id">cuplikan klip klip terbaik sepakbola luar dan dalam negeri yang mengangkat segala hal berkatian dengan dunia sepakbola</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218192500 +0000" channel="mastro.soccer">
-    <title lang="id">Top Goals</title>
-    <desc lang="id">Top Goals adalah sebuah program tayangan olahraga yang menampilkan kumpulan gol-gol terbaik dari berbagai pertandingan sepak bola, baik dari liga domestik maupun internasional.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218192500 +0000" stop="20261218213000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga: FCB Vs SVW (L)</title>
-    <desc lang="id">Bayern München menjamu Werder Bremen di Allianz Arena dalam laga Bundesliga Jerman. Duel penuh gengsi ini menjadi ajang penting bagi kedua tim untuk meraih poin krusial dan menjaga posisi di klasemen</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218213000 +0000" stop="20261218233000 +0000" channel="mastro.soccer">
-    <title lang="id">Shopee Cup 26/27: PSB Vs JDT</title>
-    <desc lang="id">Shopee Cup 2026/27: Persib Bandung vs Johor Darul Ta'zim mempertemukan dua klub unggulan dari Indonesia dan Malaysia. Persib akan mengandalkan dukungan suporter, kombinasi serangan, dan semangat tim, sementara Johor Darul Ta'zim mengandalkan kualitas skuad, kemampuan teknik, dan pengalaman di kompetisi regional.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218233000 +0000" stop="20261219013000 +0000" channel="mastro.soccer">
-    <title lang="id">DFB Pokal 2026/27: BVB Vs SVW</title>
-    <desc lang="id">Dortmund mengandalkan kecepatan serangan dan dukungan publik tuan rumah, sementara Werder Bremen memiliki pengalaman serta kemampuan menciptakan peluang melalui serangan cepat.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218233000 +0000" stop="20261219013000 +0000" channel="mastro.soccer">
-    <title lang="id">DFB Pokal 2026/27: BVB Vs SVW</title>
-    <desc lang="id">Dortmund mengandalkan kecepatan serangan dan dukungan publik tuan rumah, sementara Werder Bremen memiliki pengalaman serta kemampuan menciptakan peluang melalui serangan cepat.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219033000 +0000" channel="mastro.soccer">
-    <title lang="id">Timnas Spesial: KSA Vs IDN</title>
-    <desc lang="id">Arab Saudi (KSA) menghadapi Indonesia (IDN) dalam pertandingan sepak bola internasional. Karena Arab Saudi tercantum sebagai tim pertama sekaligus tuan rumah, pertandingan berlangsung di Arab Saudi. Laga ini menjadi pertemuan menarik antara dua negara sepak bola di kawasan Asia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="mastro.soccer">
-    <title lang="id">Extra Time</title>
-    <desc lang="id">cuplikan klip klip terbaik sepakbola luar dan dalam negeri yang mengangkat segala hal berkatian dengan dunia sepakbola</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="mastro.soccer">
-    <title lang="id">ACL Elite 2026/27: GAM Vs CAH</title>
-    <desc lang="id">ACL Elite 2026/27: GAM vs CAH mempertemukan Gamba Osaka dari Jepang, mantan juara kompetisi Asia yang dikenal dengan kualitas serangan, kemampuan teknis, dan pengalaman internasional, melawan Cong An Ha Noi FC dari Vietnam yang memiliki pemain-pemain menyerang berkualitas dan ambisi untuk bersaing di sepak bola Asia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga 2026/27: FCB Vs RBL</title>
-    <desc lang="id">Bundesliga 2026/27: FC Bayern München vs RB Leipzig mempertemukan dua klub unggulan Jerman. Bayern mengandalkan kekuatan lini serang, penguasaan bola, dan kualitas individu, sementara Leipzig berusaha memanfaatkan kecepatan, tekanan permainan, dan transisi serangan cepat untuk menghadapi tuan rumah.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="mastro.soccer">
-    <title lang="id">Timnas Spesial: IDN Vs AUS</title>
-    <desc lang="id">Timnas Spesial: Indonesia vs Australia brings together two teams with contrasting strengths. Indonesia rely on their pace, fighting spirit and increasingly competitive generation of players, while Australia possess strong international experience, physicality and disciplined team organization.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="mastro.soccer">
-    <title lang="id">Planet Football</title>
-    <desc lang="id">Planet Football merupakan sebuah media olahraga digital yang berfokus pada berita, artikel, opini, dan konten menarik seputar sepak bola dunia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="mastro.soccer">
-    <title lang="id">Shopee Cup 26/27: BOR Vs RAT</title>
-    <desc lang="id">Shopee Cup 2026/27: BOR vs RAT mempertemukan Borneo FC, tim Indonesia yang dikenal dengan permainan menyerang dan kekuatan saat bermain di kandang, melawan Ratchaburi FC dari Thailand yang mengandalkan kecepatan dan kerja sama tim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219143000 +0000" channel="mastro.soccer">
-    <title lang="id">ACL Two 2026/27: ARK Vs JAZ</title>
-    <desc lang="id">Arkadag berusaha memanfaatkan keuntungan bermain di kandang dan permainan menyerang yang terorganisasi, sementara Al Jazira mengandalkan kualitas teknik, pengalaman, dan fleksibilitas taktik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga 2026/27: FCB Vs RBL</title>
-    <desc lang="id">Bundesliga 2026/27: FC Bayern München vs RB Leipzig mempertemukan dua klub unggulan Jerman. Bayern mengandalkan kekuatan lini serang, penguasaan bola, dan kualitas individu, sementara Leipzig berusaha memanfaatkan kecepatan, tekanan permainan, dan transisi serangan cepat untuk menghadapi tuan rumah.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219163000 +0000" stop="20261219172500 +0000" channel="mastro.soccer">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219172500 +0000" stop="20261219193000 +0000" channel="mastro.soccer">
-    <title lang="id">Bundesliga: RBL Vs BVB (L)</title>
-    <desc lang="id">Bundesliga: RBL vs BVB (L) menyuguhkan duel intens antara pressing agresif RB Leipzig dan kualitas serangan dinamis Borussia Dortmund dalam laga besar Bundesliga.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219213000 +0000" channel="mastro.soccer">
-    <title lang="id">ACL Elite 2026/27: GAM Vs CAH</title>
-    <desc lang="id">ACL Elite 2026/27: GAM vs CAH mempertemukan Gamba Osaka dari Jepang, mantan juara kompetisi Asia yang dikenal dengan kualitas serangan, kemampuan teknis, dan pengalaman internasional, melawan Cong An Ha Noi FC dari Vietnam yang memiliki pemain-pemain menyerang berkualitas dan ambisi untuk bersaing di sepak bola Asia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219213000 +0000" stop="20261219233000 +0000" channel="mastro.soccer">
-    <title lang="id">Shopee Cup 26/27: BOR Vs RAT</title>
-    <desc lang="id">Shopee Cup 2026/27: BOR vs RAT mempertemukan Borneo FC, tim Indonesia yang dikenal dengan permainan menyerang dan kekuatan saat bermain di kandang, melawan Ratchaburi FC dari Thailand yang mengandalkan kecepatan dan kerja sama tim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220013000 +0000" channel="mastro.soccer">
-    <title lang="id">DFB Pokal 2026/27: FCB Vs FCM</title>
-    <desc lang="id">Bayern Munich memiliki kedalaman skuad dan kualitas serangan yang unggul, sementara Magdeburg berusaha membuat kejutan melalui kerja sama tim, kedisiplinan, dan serangan balik cepat.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218010000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sport Today</title>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="mastro.sportstars2">
-    <title lang="id">iNews Sport</title>
-    <desc lang="id">Program berita yang berfokus pada informasi seputar dunia olahraga.</desc>
-    <category lang="id">News</category>
-    <category lang="id">Sports</category>
-    <category lang="id">Programmes</category>
-    <category lang="id">Reports</category>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Bloopers</title>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218033000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218053000 +0000" channel="mastro.sportstars2">
-    <title lang="id">The Championship Wimbledon</title>
-    <desc lang="id">Diselenggarakan setiap tahun di London, turnamen ini dikenal dengan sejarah yang kaya, tradisi yang prestisius, dan lapangan rumput ikonik. Pemain dari seluruh dunia bersaing untuk merebut gelar yang didambakan, dengan pertandingan yang penuh keterampilan tingkat tinggi, persaingan sengit, dan momen yang tak terlupakan. Wimbledon juga terkenal dengan patronase kerajaan, kode pakaian yang ketat, dan atmosfer yang unik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261218053000 +0000" stop="20261218073000 +0000" channel="mastro.sportstars2">
-    <title lang="id">The Championship Wimbledon</title>
-    <desc lang="id">Diselenggarakan setiap tahun di London, turnamen ini dikenal dengan sejarah yang kaya, tradisi yang prestisius, dan lapangan rumput ikonik. Pemain dari seluruh dunia bersaing untuk merebut gelar yang didambakan, dengan pertandingan yang penuh keterampilan tingkat tinggi, persaingan sengit, dan momen yang tak terlupakan. Wimbledon juga terkenal dengan patronase kerajaan, kode pakaian yang ketat, dan atmosfer yang unik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261218073000 +0000" stop="20261218093000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Bloopers</title>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Men's Korean V-League 2026/27: KEPCO vs Wooricard</title>
-    <desc lang="id">KEPCO Vixtorm mengandalkan serangan keras dan blok agresif, sementara Woori Card WON unggul dalam kombinasi cepat dan pertahanan terorganisasi. Keduanya bersaing meraih poin penting di liga.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218150000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Best Of Badminton</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Tinju</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Martial</category>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218203000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Tinju</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Martial</category>
-  </programme>
-  <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Golden Fit</title>
-    <desc lang="id">Melalui rangkaian latihan ringan, peregangan, serta tips gaya hidup sehat, acara ini membantu menjaga kekuatan tubuh, kelenturan, dan keseimbangan, sehingga kualitas hidup tetap terjaga di usia emas.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218210000 +0000" stop="20261218230000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Pro Futsal League 2026-2027</title>
-    <desc lang="id">PRO Futsal League mempertemukan klub-klub futsal Indonesia dalam persaingan sepanjang musim dengan pertandingan cepat, keterampilan teknik, kombinasi serangan, dan strategi permainan.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219010000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219010000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sport Today</title>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="mastro.sportstars2">
-    <title lang="id">iNews Sport</title>
-    <desc lang="id">Program berita yang berfokus pada informasi seputar dunia olahraga.</desc>
-    <category lang="id">News</category>
-    <category lang="id">Sports</category>
-    <category lang="id">Programmes</category>
-    <category lang="id">Reports</category>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sikat Tipis</title>
-    <desc lang="id">Sikat Tipis menghadirkan berbagai tantangan dan persaingan dalam format hiburan yang ringan. Para peserta menghadapi tugas-tugas tak terduga yang menguji kemampuan, reaksi, dan keberanian mereka, menghasilkan momen lucu serta persaingan seru bagi penonton.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219050000 +0000" channel="mastro.sportstars2">
-    <title lang="id">The Championship Wimbledon</title>
-    <desc lang="id">Diselenggarakan setiap tahun di London, turnamen ini dikenal dengan sejarah yang kaya, tradisi yang prestisius, dan lapangan rumput ikonik. Pemain dari seluruh dunia bersaing untuk merebut gelar yang didambakan, dengan pertandingan yang penuh keterampilan tingkat tinggi, persaingan sengit, dan momen yang tak terlupakan. Wimbledon juga terkenal dengan patronase kerajaan, kode pakaian yang ketat, dan atmosfer yang unik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219070000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Men's Korean V-League 2026/27: Hyundai Skywalkers vs KB Stars</title>
-    <desc lang="id">Hyundai Skywalkers mengandalkan serangan bertenaga dan blok efektif, sementara KB Stars memadukan tekanan servis, disiplin taktik, serta kekuatan pertahanan dalam pertandingan kompetitif.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Women's Korean V-League 2026/27: Korea ex Corp vs HK Pink Spiders</title>
-    <desc lang="id">Korea Expressway Corporation bertemu HK Pink Spiders dalam Women's Korean V-League 2026/27. Kedua tim berusaha menunjukkan performa terbaik dan meraih poin penting.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Sport Today</title>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219093000 +0000" stop="20261219113000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Pro Futsal League 2026-2027</title>
-    <desc lang="id">PRO Futsal League mempertemukan klub-klub futsal Indonesia dalam persaingan sepanjang musim dengan pertandingan cepat, keterampilan teknik, kombinasi serangan, dan strategi permainan.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Planet Football</title>
-    <desc lang="id">Planet Football merupakan sebuah media olahraga digital yang berfokus pada berita, artikel, opini, dan konten menarik seputar sepak bola dunia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Extra Time</title>
-    <desc lang="id">cuplikan klip klip terbaik sepakbola luar dan dalam negeri yang mengangkat segala hal berkatian dengan dunia sepakbola</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219123000 +0000" stop="20261219143000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Best Of Badminton</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219160000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Tinju</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Martial</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Extra Time</title>
-    <desc lang="id">cuplikan klip klip terbaik sepakbola luar dan dalam negeri yang mengangkat segala hal berkatian dengan dunia sepakbola</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Planet Football</title>
-    <desc lang="id">Planet Football merupakan sebuah media olahraga digital yang berfokus pada berita, artikel, opini, dan konten menarik seputar sepak bola dunia.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219203000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Tinju</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Martial</category>
-  </programme>
-  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Golden Fit</title>
-    <desc lang="id">Melalui rangkaian latihan ringan, peregangan, serta tips gaya hidup sehat, acara ini membantu menjaga kekuatan tubuh, kelenturan, dan keseimbangan, sehingga kualitas hidup tetap terjaga di usia emas.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="mastro.sportstars2">
-    <title lang="id">Pro Futsal League 2026-2027</title>
-    <desc lang="id">PRO Futsal League mempertemukan klub-klub futsal Indonesia dalam persaingan sepanjang musim dengan pertandingan cepat, keterampilan teknik, kombinasi serangan, dan strategi permainan.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="mastro.sportstars2">
-    <title lang="id">V-League 2026-2027 Men</title>
-    <desc lang="id">Men's Korean V-League menghadirkan persaingan sengit antarklub dengan permainan serangan bertenaga, blok yang solid, dan kerja sama tim sepanjang musim.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218023000 +0000" channel="mastro.sportstars">
-    <title lang="id">V-League Women</title>
-    <desc lang="id">Turnamen ini cukup prestisius di Korea Selatan dan sering menjadi ajang bagi pemain muda berbakat untuk unjuk gigi.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218043000 +0000" channel="mastro.sportstars">
-    <title lang="id">V-League Men</title>
-    <desc lang="id">Sorotan dan liputan langsung V-League Putra Vietnam 2025/26, menampilkan tim top, pemain, dan pertandingan penting musim ini.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="mastro.sportstars">
-    <title lang="id">Women's Korean V-League 2026/27: IBK vs Hyundai Hillstate</title>
-    <desc lang="id">Women's Korean V-League 2026/27: IBK Altos vs Hyundai Hillstate mempertemukan IBK Altos dengan kekuatan serangan Viktoriia Danchak dan Miwako Osanai melawan Hyundai Hillstate yang mengandalkan kemampuan mencetak poin dari Megawati Hangestri dan Jordan Wilson, didukung para pemain Korea berpengalaman.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218173000 +0000" channel="mastro.sportstars">
-    <title lang="id">Pro Futsal League</title>
-    <desc lang="id">Liga futsal profesional yang menjadi ajang bergengsi di berbagai negara, termasuk Indonesia, untuk mempromosikan olahraga futsal di tingkat nasional.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218183000 +0000" channel="mastro.sportstars">
-    <title lang="id">Sports Today</title>
-    <desc lang="id">Program atau acara televisi yang menayangkan berita dan informasi terkini seputar olahraga.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="mastro.sportstars">
-    <title lang="id">Sports Today</title>
-    <desc lang="id">Program atau acara televisi yang menayangkan berita dan informasi terkini seputar olahraga.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="mastro.sportstars">
-    <title lang="id">Golden Fit</title>
-    <desc lang="id">Melalui rangkaian latihan ringan, peregangan, serta tips gaya hidup sehat, acara ini membantu menjaga kekuatan tubuh, kelenturan, dan keseimbangan, sehingga kualitas hidup tetap terjaga di usia emas.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="mastro.sportstars">
-    <title lang="id">iNews Sport</title>
-    <desc lang="id">Program berita yang berfokus pada informasi seputar dunia olahraga.</desc>
-    <category lang="id">News</category>
-    <category lang="id">Sports</category>
-    <category lang="id">Programmes</category>
-    <category lang="id">Reports</category>
-  </programme>
-  <programme start="20261219030000 +0000" stop="20261219090000 +0000" channel="mastro.sportstars">
-    <title lang="id">Hydroplus KejurNas 2026 Semi Final</title>
-    <desc lang="id">Babak semifinal Hydroplus Kejurnas PBSI 2026 mempertemukan atlet muda potensial dan klub-klub terbaik dari berbagai daerah di Indonesia. Saksikan kemampuan, strategi, dan perjuangan mereka untuk meraih tiket ke babak final.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="mastro.sportstars">
-    <title lang="id">The Championship Wimbledon</title>
-    <desc lang="id">Diselenggarakan setiap tahun di London, turnamen ini dikenal dengan sejarah yang kaya, tradisi yang prestisius, dan lapangan rumput ikonik. Pemain dari seluruh dunia bersaing untuk merebut gelar yang didambakan, dengan pertandingan yang penuh keterampilan tingkat tinggi, persaingan sengit, dan momen yang tak terlupakan. Wimbledon juga terkenal dengan patronase kerajaan, kode pakaian yang ketat, dan atmosfer yang unik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="mastro.sportstars">
-    <title lang="id">V-League Men</title>
-    <desc lang="id">Sorotan dan liputan langsung V-League Putra Vietnam 2025/26, menampilkan tim top, pemain, dan pertandingan penting musim ini.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="mastro.sportstars">
-    <title lang="id">Sports Today</title>
-    <desc lang="id">Program atau acara televisi yang menayangkan berita dan informasi terkini seputar olahraga.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219133000 +0000" stop="20261219153000 +0000" channel="mastro.sportstars">
-    <title lang="id">V-League Women</title>
-    <desc lang="id">Turnamen ini cukup prestisius di Korea Selatan dan sering menjadi ajang bagi pemain muda berbakat untuk unjuk gigi.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Other</category>
-  </programme>
-  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="mastro.sportstars">
-    <title lang="id">Pro Futsal League</title>
-    <desc lang="id">Liga futsal profesional yang menjadi ajang bergengsi di berbagai negara, termasuk Indonesia, untuk mempromosikan olahraga futsal di tingkat nasional.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Football</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="mastro.sportstars">
-    <title lang="id">Sports Today</title>
-    <desc lang="id">Program atau acara televisi yang menayangkan berita dan informasi terkini seputar olahraga.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="mastro.sportstars">
-    <title lang="id">iNews Sport</title>
-    <desc lang="id">Program berita yang berfokus pada informasi seputar dunia olahraga.</desc>
-    <category lang="id">News</category>
-    <category lang="id">Sports</category>
-    <category lang="id">Programmes</category>
-    <category lang="id">Reports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="mastro.sportstars">
-    <title lang="id">Best Of Badminton</title>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="mastro.sportstars">
-    <title lang="id">The Championship Wimbledon</title>
-    <desc lang="id">Diselenggarakan setiap tahun di London, turnamen ini dikenal dengan sejarah yang kaya, tradisi yang prestisius, dan lapangan rumput ikonik. Pemain dari seluruh dunia bersaing untuk merebut gelar yang didambakan, dengan pertandingan yang penuh keterampilan tingkat tinggi, persaingan sengit, dan momen yang tak terlupakan. Wimbledon juga terkenal dengan patronase kerajaan, kode pakaian yang ketat, dan atmosfer yang unik.</desc>
-    <category lang="id">Sports</category>
-    <category lang="id">Tennis</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="mastro.sportstars">
-    <title lang="id">Sports Today</title>
-    <desc lang="id">Program atau acara televisi yang menayangkan berita dan informasi terkini seputar olahraga.</desc>
-    <category lang="id">Sports</category>
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="mastro.sportstars">
-    <title lang="id">Bloopers</title>
-    <category lang="id">Sports</category>
-  </programme>
   <programme start="20261217210000 +0000" stop="20261217214500 +0000" channel="mastro.trans7">
     <title lang="id">LOL</title>
     <image>https://thumbor.prod.vidiocdn.com/VyDWgGuvUtZp5M006MXkTEIEpxw=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/734/trans7-9dade4.jpg</image>
@@ -9763,234 +8918,127 @@
     <desc lang="id">Program berita pagi yang menyajikan informasi terkini dari dalam dan luar negeri, meliputi politik, ekonomi, sosial, serta berbagai peristiwa penting.</desc>
     <category lang="id">News</category>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="mastro.visionprime">
-    <title lang="id">Posesif</title>
-    <desc lang="id">Seorang atlet loncat indah di tahun terakhir SMA-nya ketika ia bertemu dengan seorang murid pindahan. Kisah cinta awalnya bersemi, tetapi sesuatu tentangnya terungkap satu per satu.</desc>
-    <category lang="id">Movies</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="mastro.visionprime">
-    <title lang="id">Anwar Ka Ajab</title>
-    <category lang="id">Movies</category>
-    <category lang="id">Drama</category>
-    <category lang="id">Comedy</category>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="mastro.visionprime">
-    <title lang="id">Ikatan Cinta</title>
-    <desc lang="id">Mengisahkan tentang dua bersaudara, Andin (kakak) dan Elsa (adik). Tanpa mereka sadari mencintai pria yang sama, Nino. Hubungan mereka yang buruk menjadi lebih buruk ketika Elsa tahu bahwa Nino akan menikahi Andin. Pernikahan Nino dan Andin mendapat dukungan sang ayah, namun ditentang oleh sang ibu.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Children</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="mastro.visionprime">
-    <title lang="id">My Dear Guardian</title>
-    <desc lang="id">Sebuah kisah yang mengikuti seorang petugas medis militer yang hangat dan lembut serta seorang perwira militer yang dingin seperti gunung es saat mereka menjalankan tugas, hingga akhirnya menemukan cinta.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="mastro.visionprime">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
-    <desc lang="id">Cerita mengangkat kisah tentang dua klan harimau dan takdir cinta yang terhalang oleh penolakan, perbedaan, serta restu keluarga. Kehidupan Seta dan Aurell akan berubah drastis ketika berbagai rahasia masa lalu dan pertarungan antar-klan mulai terkuak.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218090000 +0000" stop="20261218120000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terikat Janji</title>
-    <desc lang="id">kisah cinta yang rumit, penuh intrik, dan pengkhianatan yang mengguncang, Terikat Janji</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="mastro.visionprime">
-    <title lang="id">Tertulis Untuk Kita</title>
-    <desc lang="id">Dua hati dipertemukan dalam sebuah takdir yang tak terduga. Namun, di balik kisah cinta mereka, tersimpan rahasia dan masa lalu yang siap mengubah segalanya</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218143000 +0000" channel="mastro.visionprime">
-    <title lang="id">Montir Cantik</title>
-    <desc lang="id">Indah, seorang mahasiswi manajemen yang menyukai dunia otomatif, harus membuktikan kepada ayahnya yang mempunyai trauma pada dunia balapan dan otomatif bahwa dirinya bisa menjadi montir profesional.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Action</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="mastro.visionprime">
-    <title lang="id">Date Gone Wrong, S1</title>
-    <desc lang="id">Kencan pertama biasanya sulit diprediksi; bisa saja berjalan lancar atau justru sangat buruk. Simak kisah-kisah aneh seputar pengalaman kencan pertama yang dibagikan oleh orang-orang ini.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Comedy</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="mastro.visionprime">
-    <title lang="id">Housefull 3</title>
-    <desc lang="id">Seorang ayah tidak ingin ketiga putrinya menikah. Sekarang, terserah tiga pria untuk mencoba dan meyakinkan sang ayah bahwa mereka cocok untuk putrinya.</desc>
-    <category lang="id">Movies</category>
-    <category lang="id">Action</category>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="mastro.visionprime">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
-    <desc lang="id">Cerita mengangkat kisah tentang dua klan harimau dan takdir cinta yang terhalang oleh penolakan, perbedaan, serta restu keluarga. Kehidupan Seta dan Aurell akan berubah drastis ketika berbagai rahasia masa lalu dan pertarungan antar-klan mulai terkuak.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="mastro.visionprime">
-    <title lang="id">My Dear Guardian</title>
-    <desc lang="id">Sebuah kisah yang mengikuti seorang petugas medis militer yang hangat dan lembut serta seorang perwira militer yang dingin seperti gunung es saat mereka menjalankan tugas, hingga akhirnya menemukan cinta.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="mastro.visionprime">
-    <title lang="id">Ikatan Cinta</title>
-    <desc lang="id">Mengisahkan tentang dua bersaudara, Andin (kakak) dan Elsa (adik). Tanpa mereka sadari mencintai pria yang sama, Nino. Hubungan mereka yang buruk menjadi lebih buruk ketika Elsa tahu bahwa Nino akan menikahi Andin. Pernikahan Nino dan Andin mendapat dukungan sang ayah, namun ditentang oleh sang ibu.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Children</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218210000 +0000" stop="20261218230000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terikat Janji</title>
-    <desc lang="id">kisah cinta yang rumit, penuh intrik, dan pengkhianatan yang mengguncang, Terikat Janji</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="mastro.visionprime">
-    <title lang="id">Tertulis Untuk Kita</title>
-    <desc lang="id">Dua hati dipertemukan dalam sebuah takdir yang tak terduga. Namun, di balik kisah cinta mereka, tersimpan rahasia dan masa lalu yang siap mengubah segalanya</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="mastro.visionprime">
-    <title lang="id">Aruna Dan Lidahnya</title>
-    <desc lang="id">Aruna, ahli wabah pencinta kuliner, ditugasi menyelidiki kasus flu burung sambil berkeliling Surabaya, Pamekasan, Pontianak, dan Singkawang bersama Bono dan Nad. Dalam perjalanan, ia bertemu Farish, pria yang pernah ia sukai. Aruna menemukan kejanggalan dan akhirnya mengungkap bahwa kasus flu burung itu direkayasa pejabat korup.</desc>
-    <category lang="id">Movies</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219040000 +0000" channel="mastro.visionprime">
-    <title lang="id">Aav Taru Kari Nakhu</title>
-    <category lang="id">Movies</category>
-    <category lang="id">Comedy</category>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="mastro.visionprime">
-    <title lang="id">Ikatan Cinta</title>
-    <desc lang="id">Mengisahkan tentang dua bersaudara, Andin (kakak) dan Elsa (adik). Tanpa mereka sadari mencintai pria yang sama, Nino. Hubungan mereka yang buruk menjadi lebih buruk ketika Elsa tahu bahwa Nino akan menikahi Andin. Pernikahan Nino dan Andin mendapat dukungan sang ayah, namun ditentang oleh sang ibu.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Children</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="mastro.visionprime">
-    <title lang="id">Oke Chef</title>
-    <desc lang="id">Acara ini dibawakan oleh chef yang merupakan juri MasterChef Indonesia, yaitu chef Juna Rorimpandey (pada musim pertama) dan chef Arnold Poernomo (pada musim kedua) bersama Lolita Agustine sebagai co-host. Pada setiap episodenya, chef Juna maupun chef Arnold akan membagikan tips dan resep masakan ditemani para selebritas sebagai bintang tamu</desc>
+  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Song Fillers</title>
     <category lang="id">Entertainment</category>
-    <category lang="id">Variety</category>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
+  <programme start="20261218020000 +0000" stop="20261218050000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Runway 34</title>
+    <desc lang="id">Film Runway 34 terinspirasi dari kisah nyata tentang seorang pilot handal, Kapten Vikrant Khanna, yang mengambil jalur penerbangan nan misterius setelah lepas landas dari bandara internasional.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Thriller</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="mastro.visionprime">
-    <title lang="id">Liontin</title>
-    <desc lang="id">Manda dan Indy adalah kakak beradik yang saling menyayangi. Ibu mereka, Rianty, meninggal saat melahirkan Indy. Sejak saat itu, Manda dan Indy hanya hidup bertiga bersama ayahnya, Indra. Manda berperan sebagai ibu bagi Indy. Suatu ketika ayah mereka mulai sakit sakitan dan masuk rumah sakit. Ternyata Indra mengidap leukemia.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="mastro.visionprime">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
-    <desc lang="id">Cerita mengangkat kisah tentang dua klan harimau dan takdir cinta yang terhalang oleh penolakan, perbedaan, serta restu keluarga. Kehidupan Seta dan Aurell akan berubah drastis ketika berbagai rahasia masa lalu dan pertarungan antar-klan mulai terkuak.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219120000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terikat Janji</title>
-    <desc lang="id">kisah cinta yang rumit, penuh intrik, dan pengkhianatan yang mengguncang, Terikat Janji</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="mastro.visionprime">
-    <title lang="id">Tertulis Untuk Kita</title>
-    <desc lang="id">Dua hati dipertemukan dalam sebuah takdir yang tak terduga. Namun, di balik kisah cinta mereka, tersimpan rahasia dan masa lalu yang siap mengubah segalanya</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="mastro.visionprime">
-    <title lang="id">Montir Cantik</title>
-    <desc lang="id">Indah, seorang mahasiswi manajemen yang menyukai dunia otomatif, harus membuktikan kepada ayahnya yang mempunyai trauma pada dunia balapan dan otomatif bahwa dirinya bisa menjadi montir profesional.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Action</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="mastro.visionprime">
-    <title lang="id">Date Gone Wrong, S1</title>
-    <desc lang="id">Kencan pertama biasanya sulit diprediksi; bisa saja berjalan lancar atau justru sangat buruk. Simak kisah-kisah aneh seputar pengalaman kencan pertama yang dibagikan oleh orang-orang ini.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Comedy</category>
-    <category lang="id">Drama</category>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="mastro.visionprime">
-    <title lang="id">Cocktail</title>
-    <desc lang="id">Veronica menyambut kedatangan kekasihnya, Gautam, dan teman barunya, Meera, di rumahnya. Namun, kebahagiaan mereka berubah menjadi rumit saat Gautam jatuh cinta dengan Meera.</desc>
+  <programme start="20261218050000 +0000" stop="20261218080000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Doctor G</title>
+    <desc lang="id">Seorang mahasiswa kedokteran dan merupakan satu-satunya laki-laki di jurusan ginekologi bernama Uday Gupta mengalami serangkaian situasi nan lucu karena kebimbangannya.</desc>
     <category lang="id">Movies</category>
     <category lang="id">Drama</category>
     <category lang="id">Comedy</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="mastro.visionprime">
-    <title lang="id">Harimau Putih Terikat Cinta</title>
-    <desc lang="id">Cerita mengangkat kisah tentang dua klan harimau dan takdir cinta yang terhalang oleh penolakan, perbedaan, serta restu keluarga. Kehidupan Seta dan Aurell akan berubah drastis ketika berbagai rahasia masa lalu dan pertarungan antar-klan mulai terkuak.</desc>
-    <category lang="id">Series</category>
+  <programme start="20261218080000 +0000" stop="20261218110000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Bareilly Ki Barfi</title>
+    <desc lang="id">Bitti bertekad menemui penulis dari buku yang ia baca. Pencariannya pun menuntunnya bertemu dengan seorang penerbit bernama Chirag dan membuatnya yakin bahwa sang penulis adalah Pritam Vidrohi.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218140000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">LoveYatri: A Journey Of Love</title>
+    <desc lang="id">Sushrut, pemilik akademi tari garba, jatuh cinta dengan seorang gadis cantik bernama Michelle. Namun, hubungan keduanya dipisahkan oleh ayah si gadis. Sushrut pun bertekad untuk mendapatkan kembali pujaan hatinya.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218170000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Gully Boy</title>
+    <desc lang="id">Gully Boy menceritakan tentang perjalanan Murad, pria berusia 22 tahun yang berasal dari daerah minoritas di Bombay, India, untuk menggapai mimpinya sebagai seorang penyanyi rap.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Musical</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="mastro.visionprime">
-    <title lang="id">Oke Chef</title>
-    <desc lang="id">Acara ini dibawakan oleh chef yang merupakan juri MasterChef Indonesia, yaitu chef Juna Rorimpandey (pada musim pertama) dan chef Arnold Poernomo (pada musim kedua) bersama Lolita Agustine sebagai co-host. Pada setiap episodenya, chef Juna maupun chef Arnold akan membagikan tips dan resep masakan ditemani para selebritas sebagai bintang tamu</desc>
+  <programme start="20261218170000 +0000" stop="20261218200000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">LoveYatri: A Journey Of Love</title>
+    <desc lang="id">Sushrut, pemilik akademi tari garba, jatuh cinta dengan seorang gadis cantik bernama Michelle. Namun, hubungan keduanya dipisahkan oleh ayah si gadis. Sushrut pun bertekad untuk mendapatkan kembali pujaan hatinya.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218230000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Gully Boy</title>
+    <desc lang="id">Gully Boy menceritakan tentang perjalanan Murad, pria berusia 22 tahun yang berasal dari daerah minoritas di Bombay, India, untuk menggapai mimpinya sebagai seorang penyanyi rap.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Musical</category>
+    <category lang="id">Drama</category>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219013000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Bareilly Ki Barfi</title>
+    <desc lang="id">Bitti bertekad menemui penulis dari buku yang ia baca. Pencariannya pun menuntunnya bertemu dengan seorang penerbit bernama Chirag dan membuatnya yakin bahwa sang penulis adalah Pritam Vidrohi.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219013000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Bareilly Ki Barfi</title>
+    <desc lang="id">Bitti bertekad menemui penulis dari buku yang ia baca. Pencariannya pun menuntunnya bertemu dengan seorang penerbit bernama Chirag dan membuatnya yakin bahwa sang penulis adalah Pritam Vidrohi.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Song Fillers</title>
     <category lang="id">Entertainment</category>
-    <category lang="id">Variety</category>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="mastro.visionprime">
-    <title lang="id">Ikatan Cinta</title>
-    <desc lang="id">Mengisahkan tentang dua bersaudara, Andin (kakak) dan Elsa (adik). Tanpa mereka sadari mencintai pria yang sama, Nino. Hubungan mereka yang buruk menjadi lebih buruk ketika Elsa tahu bahwa Nino akan menikahi Andin. Pernikahan Nino dan Andin mendapat dukungan sang ayah, namun ditentang oleh sang ibu.</desc>
-    <category lang="id">Series</category>
-    <category lang="id">Children</category>
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Sanam Teri Kasam</title>
+    <desc lang="id">Inder melawan segala rintangan demi membela Saraswati yang diusir oleh ayahnya. Hal ini pun membuat mereka akrab. Namun, takdir memiliki rencananya sendiri.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Musical</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terbaik Itu Kamu</title>
-    <desc lang="id">Satu pengkhianatan mengubah hidup selamanya, 5 tahun mendekam di penjara. Sekarang dia kembali dengan identitas baru, namun kebenaran tak mudah digenggam.</desc>
-    <category lang="id">Series</category>
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Gully Boy</title>
+    <desc lang="id">Gully Boy menceritakan tentang perjalanan Murad, pria berusia 22 tahun yang berasal dari daerah minoritas di Bombay, India, untuk menggapai mimpinya sebagai seorang penyanyi rap.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Musical</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="mastro.visionprime">
-    <title lang="id">Terikat Janji</title>
-    <desc lang="id">kisah cinta yang rumit, penuh intrik, dan pengkhianatan yang mengguncang, Terikat Janji</desc>
-    <category lang="id">Series</category>
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">LoveYatri: A Journey Of Love</title>
+    <desc lang="id">Sushrut, pemilik akademi tari garba, jatuh cinta dengan seorang gadis cantik bernama Michelle. Namun, hubungan keduanya dipisahkan oleh ayah si gadis. Sushrut pun bertekad untuk mendapatkan kembali pujaan hatinya.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Dono</title>
+    <desc lang="id">Dev melakukan perjalanan ke Thailand untuk menghadiri pernikahan sahabatnya dan kekasih masa kecilnya. Dia bertemu dengan Meghna dan tampaknya memiliki hubungan instan dengannya. Apa yang akan terjadi pada mereka?</desc>
+    <category lang="id">Movies</category>
     <category lang="id">Drama</category>
   </programme>
-  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="mastro.visionprime">
-    <title lang="id">Tertulis Untuk Kita</title>
-    <desc lang="id">Dua hati dipertemukan dalam sebuah takdir yang tak terduga. Namun, di balik kisah cinta mereka, tersimpan rahasia dan masa lalu yang siap mengubah segalanya</desc>
-    <category lang="id">Series</category>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Zindagi Na Milegi Dobara</title>
+    <desc lang="id">Tiga sahabat memutuskan untuk mewujudkan liburan impian mereka setelah salah satu teman mereka bertunangan.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Dono</title>
+    <desc lang="id">Dev melakukan perjalanan ke Thailand untuk menghadiri pernikahan sahabatnya dan kekasih masa kecilnya. Dia bertemu dengan Meghna dan tampaknya memiliki hubungan instan dengannya. Apa yang akan terjadi pada mereka?</desc>
+    <category lang="id">Movies</category>
     <category lang="id">Drama</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">Zindagi Na Milegi Dobara</title>
+    <desc lang="id">Tiga sahabat memutuskan untuk mewujudkan liburan impian mereka setelah salah satu teman mereka bertunangan.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Comedy</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220013000 +0000" channel="mastro.zeebioskop">
+    <title lang="id">LoveYatri: A Journey Of Love</title>
+    <desc lang="id">Sushrut, pemilik akademi tari garba, jatuh cinta dengan seorang gadis cantik bernama Michelle. Namun, hubungan keduanya dipisahkan oleh ayah si gadis. Sushrut pun bertekad untuk mendapatkan kembali pujaan hatinya.</desc>
+    <category lang="id">Movies</category>
+    <category lang="id">Drama</category>
+    <category lang="id">Comedy</category>
   </programme>
 </tv>
